@@ -1,5 +1,5 @@
 {
-  "last_sync_utc": "2026-11-25T13:20:14.256989+00:00",
+  "last_sync_utc": "2026-11-29T12:22:06.433801+00:00",
   "pages": {
     "402": {
       "id": 402,
@@ -6590,6 +6590,17 @@
       "modified_gmt": "2026-11-25T10:02:51",
       "link": "https://www.lastrasdecuellar.net/?p=27119",
       "path": "backups/markdown/posts/2026-11-25_primeras-bombillas-calles-lastras-de-cuellar_27119.md",
+      "elementor_json": null
+    },
+    "27123": {
+      "id": 27123,
+      "title": "Lastras de Cuéllar en cifras: población, historia demográfica, renta y apellidos (1842–2026)",
+      "slug": "lastras-de-cuellar-en-cifras-estadisticas-ine",
+      "status": "draft",
+      "date": "2026-11-29T11:44:29",
+      "modified_gmt": "2026-11-29T10:44:29",
+      "link": "https://www.lastrasdecuellar.net/?p=27123",
+      "path": "backups/markdown/posts/2026-11-29_lastras-de-cuellar-en-cifras-estadisticas-ine_27123.md",
       "elementor_json": null
     }
   }

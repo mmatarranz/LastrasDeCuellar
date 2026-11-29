@@ -1,8 +1,8 @@
 # 📚 Archivo Maestro de Contenidos en Markdown — Lastras de Cuéllar
 
-- **Última sincronización**: `2026-11-25 13:20:14 UTC`
+- **Última sincronización**: `2026-11-29 12:22:06 UTC`
 - **Total de Páginas respaldadas**: **30**
-- **Total de Entradas (Posts) respaldadas**: **569**
+- **Total de Entradas (Posts) respaldadas**: **570**
 
 ## 📄 Páginas (`backups/markdown/pages/`)
 
@@ -43,6 +43,7 @@
 
 | Fecha | ID | Título | Estado | Archivo Markdown |
 |---|---:|---|---|---|
+| `2026-11-29` | `27123` | Lastras de Cuéllar en cifras: población, historia demográfica, renta y apellidos (1842–2026) | `draft` | [2026-11-29_lastras-de-cuellar-en-cifras-estadisticas-ine_27123.md](posts/2026-11-29_lastras-de-cuellar-en-cifras-estadisticas-ine_27123.md) |
 | `2026-11-25` | `27119` | Las primeras bombillas en las calles de Lastras de Cuéllar | `draft` | [2026-11-25_primeras-bombillas-calles-lastras-de-cuellar_27119.md](posts/2026-11-25_primeras-bombillas-calles-lastras-de-cuellar_27119.md) |
 | `2026-11-24` | `27076` | Fuentes, abrevaderos y depósitos de agua en la historia de Lastras de Cuéllar | `draft` | [2026-11-24_llegada-del-agua-potable-lastras-de-cuellar_27076.md](posts/2026-11-24_llegada-del-agua-potable-lastras-de-cuellar_27076.md) |
 | `2026-11-21` | `26962` | Historia de la enseñanza en Lastras de Cuéllar | `publish` | [2026-11-21_historia-de-la-ensenanza-en-lastras-de-cuellar_26962.md](posts/2026-11-21_historia-de-la-ensenanza-en-lastras-de-cuellar_26962.md) |
