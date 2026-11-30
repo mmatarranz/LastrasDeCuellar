@@ -1,5 +1,5 @@
 {
-  "last_sync_utc": "2026-11-29T12:22:06.433801+00:00",
+  "last_sync_utc": "2026-11-30T14:11:40.970506+00:00",
   "pages": {
     "402": {
       "id": 402,
@@ -2385,7 +2385,7 @@
       "slug": "transporte-de-madera-por-el-rio-cega",
       "status": "publish",
       "date": "2018-10-11T15:50:32",
-      "modified_gmt": "2026-11-21T13:23:11",
+      "modified_gmt": "2026-11-30T09:47:33",
       "link": "https://www.lastrasdecuellar.net/transporte-de-madera-por-el-rio-cega/",
       "path": "backups/markdown/posts/2018-10-11_transporte-de-madera-por-el-rio-cega_6555.md",
       "elementor_json": null
@@ -6601,6 +6601,17 @@
       "modified_gmt": "2026-11-29T10:44:29",
       "link": "https://www.lastrasdecuellar.net/?p=27123",
       "path": "backups/markdown/posts/2026-11-29_lastras-de-cuellar-en-cifras-estadisticas-ine_27123.md",
+      "elementor_json": null
+    },
+    "27125": {
+      "id": 27125,
+      "title": "Resultados de las elecciones generales del 29N en Lastras de Cuéllar",
+      "slug": "resultados-de-las-elecciones-generales-del-29n-en-lastras-de-cuellar",
+      "status": "publish",
+      "date": "2026-11-30T10:27:42",
+      "modified_gmt": "2026-11-30T09:27:45",
+      "link": "https://www.lastrasdecuellar.net/resultados-de-las-elecciones-generales-del-29n-en-lastras-de-cuellar/",
+      "path": "backups/markdown/posts/2026-11-30_resultados-de-las-elecciones-generales-del-29n-en-lastras-de-cuellar_27125.md",
       "elementor_json": null
     }
   }

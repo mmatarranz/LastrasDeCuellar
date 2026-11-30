@@ -5,7 +5,7 @@ slug: "transporte-de-madera-por-el-rio-cega"
 type: "post"
 status: "publish"
 date: "2018-10-11T15:50:32"
-modified_gmt: "2026-11-21T13:23:11"
+modified_gmt: "2026-11-30T09:47:33"
 link: "https://www.lastrasdecuellar.net/transporte-de-madera-por-el-rio-cega/"
 featured_media_id: 26973
 builder: "gutenberg/classic"
@@ -15,10 +15,6 @@ excerpt: "Historia documentada del transporte fluvial de madera por el río Cega
 ---
 
 # Transporte fluvial de madera por el río Cega en Segovia, historia de las maderadas en Tierra de Pinares
-
-![Recreación histórica del transporte fluvial de madera por el río Cega pasando bajo el Puente Cega en Lastras de Cuéllar, Segovia, en 1902](https://www.lastrasdecuellar.net/wp-content/uploads/transporte-madera-rio-cega-1902-lastras-de-cuellar-imagen-IA.jpg)
-
-*Recreación histórica generada con inteligencia artificial a partir de la arquitectura real del Puente Cega en Lastras de Cuéllar y de las crónicas documentales sobre las maderadas de 1902.*
 
 Entre finales del siglo XIX y los primeros años del siglo XX, el cauce del **río Cega** sirvió como vía de transporte fluvial para conducir miles de troncos de pino en flotación a través de la **provincia de Segovia** hasta su encuentro con el ferrocarril en tierras de Valladolid. Aunque las maderadas suelen asociarse a grandes ríos como el Tajo, el Júcar o el Ebro, los archivos de prensa histórica y el Boletín Oficial de la Provincia de Segovia documentan con precisión cómo las aguas del Cega arrastraron expediciones de hasta **2.600 pinos** bajo el arco del Puente Cega y a través de las presas de los antiguos molinos harineros de la comarca de **Tierra de Pinares**.
 
@@ -44,7 +40,7 @@ La primera referencia oficial data del **29 de noviembre de 1865**. En esa fecha
 
 > «Conducir a flote por el río Cega diferentes maderas… a fin de facilitar este medio de conducción desconocido hasta ahora en esta provincia y que puede reportar con el tiempo grandes ventajas a su industria y comercio.»
 
-Boletín Oficial de la Provincia de Segovia, 29 de noviembre de 1865 (1)
+ Boletín Oficial de la Provincia de Segovia, 29 de noviembre de 1865 (1)
 
 Las autorizaciones gubernativas fijaban condiciones muy estrictas: detallaban el volumen exacto de madera en metros cúbicos, el número de cuadrillas, el jornal diario de los operarios, el plazo máximo de días para completar la conducción y los términos municipales de paso. Asimismo, obligaban a los promotores a responder de cualquier desperfecto en las presas, azudes, batanes y molinos hidráulicos del río, ordenando a los alcaldes de cada localidad ribereña que publicaran edictos y prestaran auxilio a las expediciones.
 
@@ -82,7 +78,7 @@ El mayor obstáculo del recorrido eran las presas de los numerosos molinos harin
 
 > «Al llegar al molino del Pino, a la Mata de Cuéllar, tenían que pasar por la presa de dicho molino, tenían que retener la marcha o camino de la madera y entonces se cuajaba todo el río hasta el término de Vallelado unos cuantos kilómetros, y los hombres que venían al cargo de la expedición andaban por encima de esa mole de maderas, igual que por un camino, con alpargatas de esparto, y con unos ganchos las iban dirigiendo, y las últimas que se quedaban paradas a las orillas del río, ponerlas en camino del agua… y allí venían con carros llenos de gente de todos los pueblos de la comarca, de la provincia de Segovia y de la de Valladolid.»
 
-Tomás de Santos, molinero en Mata de Cuéllar (3)
+ Tomás de Santos, molinero en Mata de Cuéllar (3)
 
 El paso de los troncos bajo el arco del **Puente Cega**, en Lastras de Cuéllar, y el salto por la presa del **Molino de Arriba** se convirtieron en un acontecimiento comarcal. Así lo relataba el periódico *El Porvenir Segoviano* en su edición del **9 de abril de 1902**:
 
@@ -90,7 +86,7 @@ El paso de los troncos bajo el arco del **Puente Cega**, en Lastras de Cuéllar,
 
 > «Se ha empezado a transportar por el río Cega las maderas de la propiedad de la Unión Resinera, siendo muchos los curiosos de los pueblos vecinos que acuden a presenciar estas operaciones. El domingo la concurrencia era extraordinaria en el puente del Cega, con el objeto de ver cómo pasaban las maderas por la presa del molino titulado de Arriba, elogiándose unánimemente la manera hábil de salvarse aquel obstáculo.»
 
-El Porvenir Segoviano, 9 de abril de 1902
+ El Porvenir Segoviano, 9 de abril de 1902
 
 ## La campaña de 1905 y el final del transporte fluvial
 
@@ -100,7 +96,7 @@ La última gran conducción documentada hasta la fecha quedó registrada en el p
 
 > «Ha sido concedida autorización a la sociedad Unión Resinera Española para poder conducir por vía fluvial y río Cega, con destino a Viana de Cega, las maderas procedentes de los aprovechamientos forestales del 1.º y 7.º grupo de montes públicos, sometidos a ordenación. Las citadas maderas serán impulsadas en los terrenos municipales de Aguilafuente, Lastras de Cuéllar, Vallelado, Cuéllar y Mata de Cuéllar, empleando en esta operación treinta y cinco hombres que tardarán en verificarla treinta días, a los que abonará la sociedad una peseta cincuenta céntimos por día, conduciendo aproximadamente novecientos metros cúbicos de madera.»
 
-El Defensor, 23 de marzo de 1905
+ El Defensor, 23 de marzo de 1905
 
 La dureza del recorrido entre presas y barrancos, sumada a la modernización de las comunicaciones terrestres con la conclusión de la [carretera de Aguilafuente a Lastras de Cuéllar](https://www.lastrasdecuellar.net/reportajes-especiales/la-carretera/) y la llegada de medios de transporte modernos hacia las estaciones de ferrocarril, hicieron que la flotación de maderas por el Cega dejara de resultar rentable, no habiéndose encontrado referencias documentales posteriores.
 
@@ -159,6 +155,10 @@ Las campañas de La Unión Resinera Española entre 1902 y 1905 movían entre **
 > «D. Francisco Moreno, vecino de Aguilafuente y representante de la sociedad «La Unión Resinera Española», ha solicitado de este Gobierno Civil la autorización necesaria para conducir por el río Cega, hasta Viana de Cega, las maderas procedentes de los aprovechamientos forestales concedidos a la expresada sociedad, en los planes de los productos de los montes de ordenación que forman el primer grupo de esta provincia. El transporte o conducción de las maderas por el expresado río se verificará en piezas sueltas, embarcándose en Aguilafuente un volumen de madera de 500 metros cúbicos, en Veganzones uno de doscientos, en Sauquillo uno de trescientos cincuenta y en Lastras de Cuéllar uno de doscientos cincuenta, y se proyecta hacer la conducción por el río de dichos mil trescientos metros cúbicos de madera, por medio de cincuenta hombres que emplearán cuarenta días para practicarla, pasando por los distritos municipales de Veganzones, Turégano, Sauquillo, Aguilafuente, Lastras de Cuéllar y Cuéllar. […] Segovia, 14 de marzo de 1902. LEOPOLDO SERRANO DOMÍNGUEZ.»
 
 **(3)** *Historia de Vallelado, Tierra de Cuéllar*, de Carlos Arranz Santos y Ángel Fraile de Pablo.
+
+![maderada puente cega 1902 spaced edit 1795266332020](https://www.lastrasdecuellar.net/wp-content/uploads/maderada_puente_cega_1902_spaced_edit_1795266332020-1024x765.jpg)
+
+*Recreación histórica generada con inteligencia artificial a partir de la arquitectura real del Puente Cega en Lastras de Cuéllar y de las crónicas documentales sobre las maderadas de 1902.*
 
 ### Bibliografía y enlaces
 
