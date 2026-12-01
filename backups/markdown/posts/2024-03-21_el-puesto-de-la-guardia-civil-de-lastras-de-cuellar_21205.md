@@ -5,7 +5,7 @@ slug: "el-puesto-de-la-guardia-civil-de-lastras-de-cuellar"
 type: "post"
 status: "publish"
 date: "2024-03-21T12:41:22"
-modified_gmt: "2026-11-21T13:35:38"
+modified_gmt: "2026-12-01T08:33:54"
 link: "https://www.lastrasdecuellar.net/el-puesto-de-la-guardia-civil-de-lastras-de-cuellar/"
 featured_media_id: 23785
 builder: "gutenberg/classic"

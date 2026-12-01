@@ -417,7 +417,6 @@
                 "size": "1",
                 "sizes": []
               },
-              "header_size": "h1",
               "typography_font_size_tablet": {
                 "unit": "px",
                 "size": "50",
@@ -587,38 +586,30 @@
             "settings": {
               "share_buttons": [
                 {
-                  "button": "facebook",
-                  "_id": "14da0d1",
-                  "text": ""
+                  "_id": "14da0d1"
                 },
                 {
                   "button": "twitter",
-                  "_id": "0b0aead",
-                  "text": ""
+                  "_id": "0b0aead"
                 },
                 {
                   "button": "linkedin",
-                  "_id": "6c358f4",
-                  "text": ""
+                  "_id": "6c358f4"
                 },
                 {
                   "button": "delicious",
-                  "text": "",
                   "_id": "cd9d024"
                 },
                 {
                   "button": "whatsapp",
-                  "text": "",
                   "_id": "9b808bb"
                 },
                 {
                   "button": "email",
-                  "text": "",
                   "_id": "b43c12c"
                 },
                 {
                   "button": "reddit",
-                  "text": "",
                   "_id": "cff3450"
                 }
               ],
@@ -1044,50 +1035,18 @@
                 {
                   "field_type": "select",
                   "field_label": "particular / entidad",
-                  "placeholder": "",
                   "required": "true",
                   "field_options": "Particular\nEntidades",
-                  "allow_multiple": "",
-                  "select_size": "",
-                  "inline_list": "",
-                  "field_html": "",
-                  "width": "100",
-                  "width_tablet": "",
-                  "width_mobile": "",
-                  "rows": 4,
-                  "recaptcha_size": "normal",
-                  "recaptcha_style": "light",
-                  "recaptcha_badge": "bottomright",
-                  "css_classes": "",
-                  "field_value": "",
                   "custom_id": "field_fc5339f",
-                  "_id": "fc5339f",
-                  "selected_icon": {
-                    "value": "fas fa-star",
-                    "library": "fa-solid"
-                  }
+                  "_id": "fc5339f"
                 },
                 {
                   "custom_id": "name",
-                  "field_type": "text",
                   "field_label": "Name",
                   "placeholder": "Nombre y apellidos",
-                  "width": "100",
                   "_id": "7787d69",
                   "required": "true",
-                  "field_options": "",
-                  "allow_multiple": "",
-                  "select_size": "",
-                  "inline_list": "",
-                  "field_html": "",
-                  "width_tablet": "",
-                  "width_mobile": "",
                   "rows": "4",
-                  "recaptcha_size": "normal",
-                  "recaptcha_style": "light",
-                  "recaptcha_badge": "bottomright",
-                  "css_classes": "",
-                  "field_value": "",
                   "file_sizes": "",
                   "file_types": "",
                   "allow_multiple_upload": "",
@@ -1099,37 +1058,13 @@
                   "min_date": "",
                   "max_date": "",
                   "use_native_date": "",
-                  "use_native_time": "",
-                  "selected_icon": {
-                    "value": "fas fa-star",
-                    "library": "fa-solid"
-                  }
+                  "use_native_time": ""
                 },
                 {
-                  "field_type": "text",
                   "field_label": "DNI / NIF",
                   "placeholder": "DNI / NIF",
-                  "required": "",
-                  "field_options": "",
-                  "allow_multiple": "",
-                  "select_size": "",
-                  "inline_list": "",
-                  "field_html": "",
-                  "width": "100",
-                  "width_tablet": "",
-                  "width_mobile": "",
-                  "rows": 4,
-                  "recaptcha_size": "normal",
-                  "recaptcha_style": "light",
-                  "recaptcha_badge": "bottomright",
-                  "css_classes": "",
-                  "field_value": "",
                   "custom_id": "field_bcac49d",
-                  "_id": "bcac49d",
-                  "selected_icon": {
-                    "value": "fas fa-star",
-                    "library": "fa-solid"
-                  }
+                  "_id": "bcac49d"
                 },
                 {
                   "custom_id": "field_1",
@@ -1137,20 +1072,7 @@
                   "required": "true",
                   "field_label": "Email",
                   "placeholder": "Email",
-                  "width": "100",
-                  "field_options": "",
-                  "allow_multiple": "",
-                  "select_size": "",
-                  "inline_list": "",
-                  "field_html": "",
-                  "width_tablet": "",
-                  "width_mobile": "",
                   "rows": "4",
-                  "recaptcha_size": "normal",
-                  "recaptcha_style": "light",
-                  "recaptcha_badge": "bottomright",
-                  "css_classes": "",
-                  "field_value": "",
                   "_id": "7f88b15",
                   "file_sizes": "",
                   "file_types": "",
@@ -1163,38 +1085,15 @@
                   "min_date": "",
                   "max_date": "",
                   "use_native_date": "",
-                  "use_native_time": "",
-                  "selected_icon": {
-                    "value": "fas fa-star",
-                    "library": "fa-solid"
-                  }
+                  "use_native_time": ""
                 },
                 {
                   "field_type": "acceptance",
                   "field_label": "aceptar",
-                  "placeholder": "",
                   "required": "true",
                   "acceptance_text": "Al enviar este formulario, usted acepta nuestra política de privacidad y que la información sea almacenada en nuestro servidor.",
-                  "field_options": "",
-                  "allow_multiple": "",
-                  "select_size": "",
-                  "inline_list": "",
-                  "field_html": "",
-                  "width": "100",
-                  "width_tablet": "",
-                  "width_mobile": "",
-                  "rows": 4,
-                  "recaptcha_size": "normal",
-                  "recaptcha_style": "light",
-                  "recaptcha_badge": "bottomright",
-                  "css_classes": "",
-                  "field_value": "",
                   "custom_id": "field_492e236",
-                  "_id": "492e236",
-                  "selected_icon": {
-                    "value": "fas fa-star",
-                    "library": "fa-solid"
-                  }
+                  "_id": "492e236"
                 }
               ],
               "show_labels": "",
@@ -1304,7 +1203,14 @@
               "email_reply_to_2": "mmatarranz@gmail.com",
               "custom_messages": "yes",
               "step_next_label": "Next",
-              "step_previous_label": "Previous"
+              "step_previous_label": "Previous",
+              "activecampaign_fields_map": [],
+              "convertkit_fields_map": [],
+              "drip_fields_map": [],
+              "getresponse_fields_map": [],
+              "mailchimp_fields_map": [],
+              "mailerlite_fields_map": [],
+              "server_message": "Tu envío ha fallado debido a un error del servidor."
             },
             "elements": [],
             "widgetType": "form"
@@ -1882,7 +1788,9 @@
               ],
               "posts_related_taxonomies": [],
               "classic_open_new_tab": "yes",
-              "classic_read_more_color": "#54595F"
+              "classic_read_more_color": "#54595F",
+              "text": "Cargar más",
+              "load_more_no_posts_custom_message": "No hay más entradas que mostrar"
             },
             "elements": [],
             "widgetType": "posts"

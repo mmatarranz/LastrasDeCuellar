@@ -5,7 +5,7 @@ slug: "la-torre-y-las-campanas-de-la-iglesia-de-lastras-de-cuellar"
 type: "post"
 status: "publish"
 date: "2026-11-16T19:38:17"
-modified_gmt: "2026-11-16T18:38:18"
+modified_gmt: "2026-12-01T08:42:58"
 link: "https://www.lastrasdecuellar.net/la-torre-y-las-campanas-de-la-iglesia-de-lastras-de-cuellar/"
 featured_media_id: 26945
 builder: "gutenberg/classic"

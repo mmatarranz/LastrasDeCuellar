@@ -5,11 +5,11 @@ slug: "la-carretera"
 type: "page"
 status: "publish"
 date: "2022-09-23T16:13:47"
-modified_gmt: "2026-11-04T20:31:24"
+modified_gmt: "2026-12-01T09:04:23"
 link: "https://www.lastrasdecuellar.net/reportajes-especiales/la-carretera/"
 featured_media_id: 17246
 builder: "elementor"
-excerpt: "La carretera Un recorrido histórico por la carretera de San Ildefonso a Peñafiel y Yanguas a Peñafiel Vista general de la carretera desde el Puente"
+excerpt: "La carretera Un recorrido histórico por la carretera de San Ildefonso a Peñafiel y Yanguas a Peñafiel Vista general de la carretera desde el Puente Cega dirección Lastras de Cuéllar El 25 de agosto de 1899, el Boletín Oficial de la Provincia de Segovia,  publicaba la respuesta de la Comisión Provinc"
 ---
 
 # La carretera, un recorrido histórico por la carretera de San Ildefonso a Peñafiel y Yanguas a Peñafiel

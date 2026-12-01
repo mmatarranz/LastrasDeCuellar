@@ -5,16 +5,16 @@ slug: "el-rio-cega"
 type: "page"
 status: "publish"
 date: "2021-10-25T11:31:41"
-modified_gmt: "2026-11-09T17:43:40"
+modified_gmt: "2026-12-01T09:10:50"
 link: "https://www.lastrasdecuellar.net/reportajes-especiales/el-rio-cega/"
 featured_media_id: 15370
 builder: "elementor"
-excerpt: "El Cega Mucho más que un río Presa de Garrido. Río Cega. Fran F. Garrido El Río Cega, mucho mas que un río Autor: Felipe Castilla, Carlos"
+excerpt: "El Cega Mucho más que un río Presa de Garrido. Río Cega. Fran F. Garrido El Río Cega, mucho mas que un río Autor: Felipe Castilla, Carlos Martín,  J.C. Garrido Sanz El río Cega es uno de los parajes más sorprendentes de toda la provincia de Segovia debido a la variedad de  ecosistemas que podemos en"
 ---
 
 # El río Cega
 
-## El Cega
+# El Cega
 
 ## Mucho más que un río
 

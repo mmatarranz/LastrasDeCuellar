@@ -5,11 +5,11 @@ slug: "la-arquitectura-popular"
 type: "page"
 status: "publish"
 date: "2021-09-14T12:12:43"
-modified_gmt: "2026-11-21T20:10:47"
+modified_gmt: "2026-12-01T09:37:04"
 link: "https://www.lastrasdecuellar.net/reportajes-especiales/la-arquitectura-popular/"
 featured_media_id: 0
 builder: "elementor"
-excerpt: "🏛️ Patrimonio y Arquitectura Tradicional Memoria de Barro, Cal y Madera en Lastras de Cuéllar Un recorrido riguroso por las joyas constructivas de nuestro pueblo: el arte del esgrafiado segoviano, la ingeniería hidráulica del río Cega, la piedra caliza parroquial y los antiguos oficios del pinar. Id"
+excerpt: "🏛️ Patrimonio y Arquitectura Tradicional Memoria de Barro, Cal y Madera en Lastras de Cuéllar Un recorrido riguroso por las joyas constructivas de nuestro pueblo:"
 ---
 
 # Arquitectura tradicional y Patrimonio | Lastras de Cuéllar

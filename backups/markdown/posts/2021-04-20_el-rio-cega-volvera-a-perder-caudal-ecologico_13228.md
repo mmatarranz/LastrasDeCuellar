@@ -5,7 +5,7 @@ slug: "el-rio-cega-volvera-a-perder-caudal-ecologico"
 type: "post"
 status: "publish"
 date: "2021-04-20T08:23:31"
-modified_gmt: "2026-11-15T18:28:23"
+modified_gmt: "2026-12-01T09:49:02"
 link: "https://www.lastrasdecuellar.net/el-rio-cega-volvera-a-perder-caudal-ecologico/"
 featured_media_id: 4996
 builder: "gutenberg/classic"
@@ -32,7 +32,7 @@ La **Comunidad de Regantes del Carracillo**, constituida en 1999, agrupa a más
 
 El promotor del proyecto es el **Instituto Tecnológico Agrario (Itacyl).** Su subdirector, **Rafael Sáez,** habla del caudal ecológico -el mínimo para mantener la sostenibilidad de las especies- como el meollo de la cuestión.** “No había estudios de caudales ecológicos en ese tramo. Se encargaron para tener la seguridad de que los datos eran los adecuados”.Itacyl** encargó a la empresa **Everis** un informe en 2018. **García de Jalón** y **Santiago** pusieron en duda su metodología al entender que midió el caudal de forma anual -recomendaba limitarlo al periodo de la extracción- y que la estación de muestreo estaba en una zona de mayor pendiente que el promedio del río, pero da por bueno su caudal ecológico mínimo de 953 litros por segundo, más que los 610 con los que partió el proyecto. La **Declaración de Impacto Ambiental** refrenda esa cifra; a partir de ahí, la **Confederación Hidrográfica del Duero** puede elevarlo, como hizo a 1072,44, la suma del caudal original y el abastecimiento de la **Mancomunidadde Las Lomas**.
 
-# Agua para todos
+## Agua para todos
 
 La plataforma ‘**Cega el Río que nos Une’** pide mantener el caudal anterior, 6.788 l/s. Entiende que las condiciones actuales de la recarga respetan la dinámica natural del río y avisa de los efectos a la diversidad, al abastecimiento humano, industrial y agrícola. **“No solo tiene que haber agua para el Carracillo, tiene que haberlo para todos”,** subraya su vocal **Antonio de Benito. “En algunos casos podrían llevarse hasta el 70% del caudal para el regadío. Nosotros creemos que la evaluación ambiental no ha sido correcta. Vemos un problema muy importante porque se van a sobrexplotar las aguas del Cega y el monte de Gomezserracín”**.
 
@@ -40,7 +40,7 @@ La plataforma ‘**Cega el Río que nos Une’** pide mantener el caudal anteri
 
 La plataforma cree que las tierras del pinar** “se van a utilizar como un embalse”** y teme el contraste entre el exceso de agua en invierno con la sequía de verano. **“Va a someter a un enorme estrés hídrico y la mayoría de los pinos no van a poder adaptarse”**. La **DIA** contempla un plan de seguimiento, con una serie de parcelas de muestreo.
 
-# Un caudal en descenso
+## Un caudal en descenso
 
 El caudal del **Cega** está en clara caída. En los últimos 40 años, el caudal medio ha bajado un 27% (de 3,3 a 2,8 metros cúbicos por segundo), el máximo un 36% (de 38 a 24 m/s) y los mínimos un 84% (de 0,33 a 0,5 m/s). **“Se ha comprobado que esta disminución de caudales no corresponde a una disminución similar en las precipitaciones. Por tanto, habría que pensar en otros motivos, tales como la derivación de caudales”,** sostiene el informe.
 
@@ -62,7 +62,7 @@ La plataforma alerta también sobre la huella hídrica: hay un 25% de agua que n
 
 La metáfora de la manta ilustra el dilema del **Cega. “Hay una Declaración de Impacto Ambiental que establece hasta dónde puede llegar la manta sin que nos destapemos”**, asegura la **Junta.** La plataforma valora que el río se conserva porque gran parte de su recorrido está lejos de zonas industriales o de gran población.** “Batallamos para que se mantenga vivo, limpio y con agua. Y la tercera fase de recarga del Carracillo es una gran amenaza”**. El caudal es solo una cifra, pero el agua, bien escaso, nunca sobra.
 
-# Sin rastro de lamprehuela y barbo
+## Sin rastro de lamprehuela y barbo
 
 En cuanto a la biodiversidad, el informe señala ocho poblaciones de peces.** “La situación de las comunidades fluviales del río Cega se ha degradado en las últimas dos décadas”**. De ellas, concluye que la lamprehuela y el barbo han desaparecido. De la primera, **“desconocemos las causas para ello”**; por su parte, el barbo es la más exigente en cuanto a caudales y la que más sufre el estiaje. Además, señala que la boga es **“muy ocasional”** y lo explica **“por la pérdida de condiciones del hábitat, esencialmente por la pérdida de caudal”.**
 
@@ -70,7 +70,7 @@ Por tanto, la comunidad del **Cega** se compone de tres especies autóctonas. 
 
 El tramo medio y bajo del **Cega,** hasta su desembocadura en el **Duero,** constituyen un espacio protegido por la **RedNatura 2000.** Nace en la** Sierra de Guadarrama**, a 1.900 metros, y recorre 135 kilómetros. Tiene cuatro estaciones de aforo (Pajares de Pedraza, Aguilafuente, Lastras de Cuéllar y Megeces, en Valladolid).
 
-# “Los vertidos no paran”
+## “Los vertidos no paran”
 
 Los vertidos son básicamente urbanos, según el inventario de la **Comisaría de Aguas de la Confederación Hidrográfica del Duero. “Existen escasos vertidos industriales o agropecuarios, si bien hemos podido detectar la existencia de algunos colectores que emitían aguas residuales de granjas, posiblemente de modo furtivo”**, sostiene el informe.
 

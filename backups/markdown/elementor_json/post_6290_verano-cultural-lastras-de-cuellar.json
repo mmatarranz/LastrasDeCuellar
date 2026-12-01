@@ -18,7 +18,8 @@
               "marker": "underline_zigzag",
               "before_text": "Verano cultural",
               "highlighted_text": "Lastras 2018",
-              "rotating_text": "Better\nBigger\nFaster"
+              "rotating_text": "Better\nBigger\nFaster",
+              "tag": "h1"
             },
             "elements": [],
             "widgetType": "animated-headline"
@@ -72,13 +73,11 @@
                 {
                   "item_text": "Del 30 de julio al 10 de agosto",
                   "item_icon": "fa fa-check-circle",
-                  "_id": "059370f",
-                  "item_icon_color": ""
+                  "_id": "059370f"
                 },
                 {
                   "item_text": "Desde 4 años",
                   "item_icon": "fa fa-check-circle",
-                  "item_icon_color": "",
                   "_id": "1c64f45"
                 }
               ],
@@ -144,8 +143,7 @@
                 {
                   "item_text": "Estreno mundial del video realizado por los niños@s de Lastras",
                   "item_icon": "fa fa-check-circle",
-                  "_id": "059370f",
-                  "item_icon_color": ""
+                  "_id": "059370f"
                 }
               ],
               "button_text": "Asociación Cultural",
@@ -201,13 +199,11 @@
                 {
                   "item_text": "A cargo de la Asociación. Hespérides del espinar",
                   "item_icon": "fa fa-check-circle",
-                  "item_icon_color": "",
                   "_id": "1c64f45"
                 },
                 {
                   "item_text": "Quedamos en la puerta de  la Asocacion. Hay que ir abrigados, llevad una manta, colchoneta o similar para tumbarse y linterna con luz roja.",
                   "item_icon": "fa fa-check-circle",
-                  "item_icon_color": "",
                   "_id": "900406b"
                 }
               ],
@@ -263,13 +259,11 @@
                 {
                   "item_text": "Grupo de danzas aires serranos ",
                   "item_icon": "fa fa-check",
-                  "item_icon_color": "",
                   "_id": "1c64f45"
                 },
                 {
                   "item_text": "Grupo de danzas y paloteos de Lastras",
                   "item_icon": "fa fa-check",
-                  "item_icon_color": "",
                   "_id": "900406b"
                 }
               ],
@@ -331,13 +325,11 @@
                 {
                   "item_text": "Grupo Semilla Viva , Lastras de Cuéllar",
                   "item_icon": "fa fa-check-circle",
-                  "_id": "059370f",
-                  "item_icon_color": ""
+                  "_id": "059370f"
                 },
                 {
                   "item_text": "Grupo Fuenteblanca, Hontalbilla",
                   "item_icon": "fa fa-check-circle",
-                  "item_icon_color": "",
                   "_id": "b229f53"
                 }
               ],
@@ -394,7 +386,6 @@
                 {
                   "item_text": "Estreno mundial del video realizado por los niños@s de Lastras",
                   "item_icon": "fa fa-check-circle",
-                  "item_icon_color": "",
                   "_id": "1c64f45"
                 }
               ],
@@ -450,13 +441,11 @@
                 {
                   "item_text": "El pueblo saharaui",
                   "item_icon": "fa fa-check",
-                  "item_icon_color": "",
                   "_id": "1c64f45"
                 },
                 {
                   "item_text": "Centro cultural",
                   "item_icon": "fa fa-check-circle",
-                  "item_icon_color": "",
                   "_id": "9c73434"
                 }
               ],
@@ -518,8 +507,7 @@
                 {
                   "item_text": "Salida centro cultural",
                   "item_icon": "fa fa-check-circle",
-                  "_id": "059370f",
-                  "item_icon_color": ""
+                  "_id": "059370f"
                 }
               ],
               "button_text": "Asociación Cultural",
@@ -575,7 +563,6 @@
                 {
                   "item_text": "Precio 3€ socios / 8€ no socios",
                   "item_icon": "fa fa-check-circle",
-                  "item_icon_color": "",
                   "_id": "1c64f45"
                 }
               ],
@@ -631,7 +618,6 @@
                 {
                   "item_text": "los interesados hablar con Manolo o cualquier persona de la junta directiva",
                   "item_icon": "fa fa-check",
-                  "item_icon_color": "",
                   "_id": "1c64f45"
                 }
               ],

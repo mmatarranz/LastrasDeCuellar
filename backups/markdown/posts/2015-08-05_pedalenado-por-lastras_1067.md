@@ -5,7 +5,7 @@ slug: "pedalenado-por-lastras"
 type: "post"
 status: "publish"
 date: "2015-08-05T09:36:26"
-modified_gmt: "2018-01-29T16:43:49"
+modified_gmt: "2026-12-01T09:52:48"
 link: "https://www.lastrasdecuellar.net/pedalenado-por-lastras/"
 featured_media_id: 1065
 builder: "gutenberg/classic"
@@ -41,8 +41,6 @@ La guía muestra otras 12 rutas para descubrir la provincia de Segovia dirigida 
 
 Para los apasionados de este deporte a los que se les queda pequeño nuestro término municipal recomendamos páginas como wikiloc donde pueden encontrar rutas subidas por otros usuarios con descripciones del tiempo, distancia y recomendaciones para realizarlas.
 
-#
-
-# Ver rutas por Lastras [wikiloc](http://es.wikiloc.com/wikiloc/find.do?t=&d=&lfr=&lto=&src=&act=2%2C&q=lastras+de+cuellar)
+## Ver rutas por Lastras [wikiloc](http://es.wikiloc.com/wikiloc/find.do?t=&d=&lfr=&lto=&src=&act=2%2C&q=lastras+de+cuellar)
 
 Si quieres compartir nuevas rutas, fotografías o experiencias envíalas a [info@lastrasdecuellar.net](mailto:info@lastrasdecuellar.net) y las compartiremos con todos nuestros visitantes.

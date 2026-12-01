@@ -5,7 +5,7 @@ slug: "recuerdos-de-los-estudiantes-de-lastras-de-cuellar-entre-la-tiza-y-los-ca
 type: "post"
 status: "publish"
 date: "2026-11-17T14:04:47"
-modified_gmt: "2026-11-21T13:38:36"
+modified_gmt: "2026-12-01T08:42:39"
 link: "https://www.lastrasdecuellar.net/recuerdos-de-los-estudiantes-de-lastras-de-cuellar-entre-la-tiza-y-los-caminos/"
 featured_media_id: 26950
 builder: "gutenberg/classic"

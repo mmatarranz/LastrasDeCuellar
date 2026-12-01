@@ -5,7 +5,7 @@ slug: "historia-de-un-pueblo-y-sus-gentes"
 type: "page"
 status: "publish"
 date: "2020-02-29T16:53:48"
-modified_gmt: "2026-11-04T20:31:34"
+modified_gmt: "2026-12-01T09:40:46"
 link: "https://www.lastrasdecuellar.net/reportajes-especiales/historia-de-un-pueblo-y-sus-gentes/"
 featured_media_id: 20048
 builder: "elementor"
@@ -14,7 +14,7 @@ excerpt: "Historia de un pueblo y sus gentes Lastras de Cuéllar Casi 500 imáge
 
 # Historia de un pueblo y sus gentes
 
-### Historia de un pueblo y sus gentes
+# Historia de un pueblo y sus gentes
 
 ### Lastras de Cuéllar
 

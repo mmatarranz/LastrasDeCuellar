@@ -5,18 +5,18 @@ slug: "verano-cultural-lastras-de-cuellar"
 type: "post"
 status: "publish"
 date: "2018-07-24T16:25:56"
-modified_gmt: "2026-11-15T18:30:26"
+modified_gmt: "2026-12-01T09:47:56"
 link: "https://www.lastrasdecuellar.net/verano-cultural-lastras-de-cuellar/"
 featured_media_id: 0
 builder: "elementor"
 categories: ["Actualidad"]
 tags: ["verano cultural"]
-excerpt: "Verano cultural Campamento La vuelta al mundo en 80 dias 30 julio – 10 agosto Del 30 de julio al 10 de agosto Desde 4 años Asociación Cultural Cine de verano en el barrio de arriba Martes 7 de agosto 22:30h Estreno mundial del video realizado por los niños@s de Lastras Asociación Cultural Observació"
+excerpt: "Verano cultural Lastras 2018 Campamento La vuelta al mundo en 80 dias 30 julio – 10 agosto Del 30 de julio al 10 de agosto Desde 4 años Asociación Cultural Cine de verano en el barrio de arriba Martes 7 de agosto 22:30h Estreno mundial del video realizado por los niños@s de Lastras Asociación Cultur"
 ---
 
 # Verano Cultural Lastras de Cuéllar
 
-###  Verano cultural  Lastras 2018
+#  Verano cultural  Lastras 2018
 
 ###  Campamento
 

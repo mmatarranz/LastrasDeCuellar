@@ -1,6 +1,6 @@
 # 📚 Archivo Maestro de Contenidos en Markdown — Lastras de Cuéllar
 
-- **Última sincronización**: `2026-11-30 14:11:40 UTC`
+- **Última sincronización**: `2026-12-01 21:47:56 UTC`
 - **Total de Páginas respaldadas**: **30**
 - **Total de Entradas (Posts) respaldadas**: **571**
 
@@ -10,43 +10,43 @@
 |---:|---|---|---|---|---|
 | `21704` | Actualidad de Lastras de Cuéllar \| Gaceta y Noticias | `publish` | `2026-11-12T09:07` | [actualidad_21704.md](pages/actualidad_21704.md) | [JSON](elementor_json/page_21704_actualidad.json) |
 | `26499` | Alfareros y Tejeros de Lastras de Cuéllar: Historia, Barro y Fuego | `publish` | `2026-11-21T20:34` | [alfareros-y-tejeros-lastras-de-cuellar_26499.md](pages/alfareros-y-tejeros-lastras-de-cuellar_26499.md) | [JSON](elementor_json/page_26499_alfareros-y-tejeros-lastras-de-cuellar.json) |
-| `11962` | Arquitectura tradicional y Patrimonio \| Lastras de Cuéllar | `publish` | `2026-11-21T20:10` | [la-arquitectura-popular_11962.md](pages/la-arquitectura-popular_11962.md) | [JSON](elementor_json/page_11962_la-arquitectura-popular.json) |
-| `6055` | Ayuntamiento | `publish` | `2026-11-09T17:28` | [ayuntamiento_6055.md](pages/ayuntamiento_6055.md) | [JSON](elementor_json/page_6055_ayuntamiento.json) |
+| `11962` | Arquitectura tradicional y Patrimonio \| Lastras de Cuéllar | `publish` | `2026-12-01T09:37` | [la-arquitectura-popular_11962.md](pages/la-arquitectura-popular_11962.md) | [JSON](elementor_json/page_11962_la-arquitectura-popular.json) |
+| `6055` | Ayuntamiento | `publish` | `2026-12-01T09:38` | [ayuntamiento_6055.md](pages/ayuntamiento_6055.md) | [JSON](elementor_json/page_6055_ayuntamiento.json) |
 | `8979` | Cartografía, Lastras en los mapas | `publish` | `2026-11-09T17:43` | [cartografia-lastras-de-cuellar_8979.md](pages/cartografia-lastras-de-cuellar_8979.md) | [JSON](elementor_json/page_8979_cartografia-lastras-de-cuellar.json) |
 | `402` | Cultura y tradiciones | `publish` | `2026-11-21T20:10` | [cultura-y-tradicion_402.md](pages/cultura-y-tradicion_402.md) | [JSON](elementor_json/page_402_cultura-y-tradicion.json) |
 | `26389` | El Proyecto · Valores, Trayectoria y Comunidad de Lastrasdecuellar.net | `publish` | `2026-11-21T20:10` | [el-proyecto_26389.md](pages/el-proyecto_26389.md) | [JSON](elementor_json/page_26389_el-proyecto.json) |
-| `15251` | El río Cega | `publish` | `2026-11-09T17:43` | [el-rio-cega_15251.md](pages/el-rio-cega_15251.md) | [JSON](elementor_json/page_15251_el-rio-cega.json) |
-| `5459` | Historia de Lastras de Cuéllar \| Desde el Medievo hasta el Siglo XX | `publish` | `2026-11-21T20:10` | [historia-de-lastras-de-cuellar_5459.md](pages/historia-de-lastras-de-cuellar_5459.md) | [JSON](elementor_json/page_5459_historia-de-lastras-de-cuellar.json) |
-| `9069` | Historia de un pueblo y sus gentes | `publish` | `2026-11-04T20:31` | [historia-de-un-pueblo-y-sus-gentes_9069.md](pages/historia-de-un-pueblo-y-sus-gentes_9069.md) | [JSON](elementor_json/page_9069_historia-de-un-pueblo-y-sus-gentes.json) |
+| `15251` | El río Cega | `publish` | `2026-12-01T09:10` | [el-rio-cega_15251.md](pages/el-rio-cega_15251.md) | [JSON](elementor_json/page_15251_el-rio-cega.json) |
+| `5459` | Historia de Lastras de Cuéllar \| Desde el Medievo hasta el Siglo XX | `publish` | `2026-12-01T09:35` | [historia-de-lastras-de-cuellar_5459.md](pages/historia-de-lastras-de-cuellar_5459.md) | [JSON](elementor_json/page_5459_historia-de-lastras-de-cuellar.json) |
+| `9069` | Historia de un pueblo y sus gentes | `publish` | `2026-12-01T09:40` | [historia-de-un-pueblo-y-sus-gentes_9069.md](pages/historia-de-un-pueblo-y-sus-gentes_9069.md) | [JSON](elementor_json/page_9069_historia-de-un-pueblo-y-sus-gentes.json) |
 | `26530` | inicio | `draft` | `2026-11-09T18:02` | [lastras-de-cuellar_26530.md](pages/lastras-de-cuellar_26530.md) | [JSON](elementor_json/page_26530_lastras-de-cuellar.json) |
 | `26507` | Inicio Compacto (Versión de Prueba) | `draft` | `2026-11-09T13:12` | [inicio-compacto-prueba_26507.md](pages/inicio-compacto-prueba_26507.md) | [JSON](elementor_json/page_26507_inicio-compacto-prueba.json) |
-| `17189` | La carretera, un recorrido histórico por la carretera de San Ildefonso a Peñafiel y Yanguas a Peñafiel | `publish` | `2026-11-04T20:31` | [la-carretera_17189.md](pages/la-carretera_17189.md) | [JSON](elementor_json/page_17189_la-carretera.json) |
+| `17189` | La carretera, un recorrido histórico por la carretera de San Ildefonso a Peñafiel y Yanguas a Peñafiel | `publish` | `2026-12-01T09:04` | [la-carretera_17189.md](pages/la-carretera_17189.md) | [JSON](elementor_json/page_17189_la-carretera.json) |
 | `26397` | La Huella Resinera y Oficios Tradicionales \| Lastras de Cuéllar | `publish` | `2026-11-21T20:34` | [la-huella-resinera_26397.md](pages/la-huella-resinera_26397.md) | [JSON](elementor_json/page_26397_la-huella-resinera.json) |
-| `11397` | Lagunas de Lastras de Cuéllar | `publish` | `2026-11-09T17:43` | [lagunas-de-lastras-de-cuellar_11397.md](pages/lagunas-de-lastras-de-cuellar_11397.md) | [JSON](elementor_json/page_11397_lagunas-de-lastras-de-cuellar.json) |
+| `11397` | Lagunas de Lastras de Cuéllar | `publish` | `2026-12-01T09:11` | [lagunas-de-lastras-de-cuellar_11397.md](pages/lagunas-de-lastras-de-cuellar_11397.md) | [JSON](elementor_json/page_11397_lagunas-de-lastras-de-cuellar.json) |
 | `26169` | Lastras de Cuéllar \| Actualidad, Historia y Patrimonio | `publish` | `2026-11-21T20:10` | [inicio_26169.md](pages/inicio_26169.md) | [JSON](elementor_json/page_26169_inicio.json) |
-| `11511` | Lastras potable ya | `publish` | `2026-11-04T20:31` | [lastras-potable-ya_11511.md](pages/lastras-potable-ya_11511.md) | [JSON](elementor_json/page_11511_lastras-potable-ya.json) |
+| `11511` | Lastras potable ya | `publish` | `2026-12-01T09:37` | [lastras-potable-ya_11511.md](pages/lastras-potable-ya_11511.md) | [JSON](elementor_json/page_11511_lastras-potable-ya.json) |
 | `392` | Lastras y su entorno, naturaleza en estado puro | `publish` | `2026-11-21T20:10` | [lastras-de-cuellar-y-su-entorno_392.md](pages/lastras-de-cuellar-y-su-entorno_392.md) | [JSON](elementor_json/page_392_lastras-de-cuellar-y-su-entorno.json) |
 | `12821` | Literatura | `publish` | `2026-11-04T20:30` | [literatura_12821.md](pages/literatura_12821.md) | [JSON](elementor_json/page_12821_literatura.json) |
 | `26524` | Login Customizer | `publish` | `2026-11-09T17:22` | [login-customizer_26524.md](pages/login-customizer_26524.md) | — |
-| `10037` | Manifiesto por el agua | `publish` | `2026-11-04T20:31` | [manifiesto-por-el-agua_10037.md](pages/manifiesto-por-el-agua_10037.md) | [JSON](elementor_json/page_10037_manifiesto-por-el-agua.json) |
+| `10037` | Manifiesto por el agua | `publish` | `2026-12-01T09:38` | [manifiesto-por-el-agua_10037.md](pages/manifiesto-por-el-agua_10037.md) | [JSON](elementor_json/page_10037_manifiesto-por-el-agua.json) |
 | `2215` | Más información sobre las cookies | `publish` | `2023-11-19T16:00` | [mas-informacion-sobre-las-cookies_2215.md](pages/mas-informacion-sobre-las-cookies_2215.md) | — |
-| `27078` | Oficios tradicionales y pequeña industria en Lastras de Cuéllar (1523–2025) | `publish` | `2026-11-21T20:34` | [oficios-tradicionales-industria-lastras-de-cuellar_27078.md](pages/oficios-tradicionales-industria-lastras-de-cuellar_27078.md) | [JSON](elementor_json/page_27078_oficios-tradicionales-industria-lastras-de-cuellar.json) |
+| `27078` | Oficios tradicionales y pequeña industria en Lastras de Cuéllar (1523–2025) | `publish` | `2026-12-01T09:36` | [oficios-tradicionales-industria-lastras-de-cuellar_27078.md](pages/oficios-tradicionales-industria-lastras-de-cuellar_27078.md) | [JSON](elementor_json/page_27078_oficios-tradicionales-industria-lastras-de-cuellar.json) |
 | `21690` | Personajes | `publish` | `2026-11-09T18:02` | [personajes_21690.md](pages/personajes_21690.md) | [JSON](elementor_json/page_21690_personajes.json) |
 | `2216` | Política de cookies | `publish` | `2023-11-19T16:00` | [politica-de-cookies_2216.md](pages/politica-de-cookies_2216.md) | — |
 | `370` | Privacidad, Nota legal y Condiciones de uso | `publish` | `2026-11-09T17:28` | [nota-legal_370.md](pages/nota-legal_370.md) | [JSON](elementor_json/page_370_nota-legal.json) |
 | `15218` | Reportajes especiales | `publish` | `2026-11-21T20:10` | [reportajes-especiales_15218.md](pages/reportajes-especiales_15218.md) | [JSON](elementor_json/page_15218_reportajes-especiales.json) |
 | `21644` | Reportajes Históricos de Lastras de Cuéllar \| Archivo y Memoria | `publish` | `2026-11-09T18:02` | [reportajes-historicos-de-lastras-de-cuellar_21644.md](pages/reportajes-historicos-de-lastras-de-cuellar_21644.md) | [JSON](elementor_json/page_21644_reportajes-historicos-de-lastras-de-cuellar.json) |
-| `21678` | Reportajes sobre Naturaleza en Lastras de Cuéllar \| Río Cega y Pinares | `publish` | `2026-11-09T18:02` | [naturaleza_21678.md](pages/naturaleza_21678.md) | [JSON](elementor_json/page_21678_naturaleza.json) |
+| `21678` | Reportajes sobre Naturaleza en Lastras de Cuéllar \| Río Cega y Pinares | `publish` | `2026-12-01T09:35` | [naturaleza_21678.md](pages/naturaleza_21678.md) | [JSON](elementor_json/page_21678_naturaleza.json) |
 | `21734` | Videos de Lastras de Cuéllar | `publish` | `2026-11-09T18:02` | [videos_21734.md](pages/videos_21734.md) | [JSON](elementor_json/page_21734_videos.json) |
 
 ## 📰 Entradas del Blog (`backups/markdown/posts/`)
 
 | Fecha | ID | Título | Estado | Archivo Markdown |
 |---|---:|---|---|---|
+| `2026-12-01` | `27076` | Fuentes, abrevaderos y depósitos de agua en la historia de Lastras de Cuéllar | `draft` | [2026-12-01_llegada-del-agua-potable-lastras-de-cuellar_27076.md](posts/2026-12-01_llegada-del-agua-potable-lastras-de-cuellar_27076.md) |
+| `2026-12-01` | `27119` | Las primeras bombillas en las calles de Lastras de Cuéllar | `draft` | [2026-12-01_primeras-bombillas-calles-lastras-de-cuellar_27119.md](posts/2026-12-01_primeras-bombillas-calles-lastras-de-cuellar_27119.md) |
+| `2026-12-01` | `27123` | Lastras de Cuéllar en cifras: población, historia demográfica, renta y apellidos (1842–2026) | `draft` | [2026-12-01_lastras-de-cuellar-en-cifras-estadisticas-ine_27123.md](posts/2026-12-01_lastras-de-cuellar-en-cifras-estadisticas-ine_27123.md) |
 | `2026-11-30` | `27125` | Resultados de las elecciones generales del 29N en Lastras de Cuéllar | `publish` | [2026-11-30_resultados-de-las-elecciones-generales-del-29n-en-lastras-de-cuellar_27125.md](posts/2026-11-30_resultados-de-las-elecciones-generales-del-29n-en-lastras-de-cuellar_27125.md) |
-| `2026-11-29` | `27123` | Lastras de Cuéllar en cifras: población, historia demográfica, renta y apellidos (1842–2026) | `draft` | [2026-11-29_lastras-de-cuellar-en-cifras-estadisticas-ine_27123.md](posts/2026-11-29_lastras-de-cuellar-en-cifras-estadisticas-ine_27123.md) |
-| `2026-11-25` | `27119` | Las primeras bombillas en las calles de Lastras de Cuéllar | `draft` | [2026-11-25_primeras-bombillas-calles-lastras-de-cuellar_27119.md](posts/2026-11-25_primeras-bombillas-calles-lastras-de-cuellar_27119.md) |
-| `2026-11-24` | `27076` | Fuentes, abrevaderos y depósitos de agua en la historia de Lastras de Cuéllar | `draft` | [2026-11-24_llegada-del-agua-potable-lastras-de-cuellar_27076.md](posts/2026-11-24_llegada-del-agua-potable-lastras-de-cuellar_27076.md) |
 | `2026-11-21` | `26962` | Historia de la enseñanza en Lastras de Cuéllar | `publish` | [2026-11-21_historia-de-la-ensenanza-en-lastras-de-cuellar_26962.md](posts/2026-11-21_historia-de-la-ensenanza-en-lastras-de-cuellar_26962.md) |
 | `2026-11-19` | `26960` | De la vieja panera al grupo escolar: historia de la educación en Lastras de Cuéllar | `draft` | [2026-11-19_id-26960_26960.md](posts/2026-11-19_id-26960_26960.md) |
 | `2026-11-19` | `26541` | Lastras de Cuéllar hace cien años, tiendas y oficios del pueblo en 1926 | `publish` | [2026-11-19_lastras-de-cuellar-en-1926-foto-fija-hace-cien-anos_26541.md](posts/2026-11-19_lastras-de-cuellar-en-1926-foto-fija-hace-cien-anos_26541.md) |

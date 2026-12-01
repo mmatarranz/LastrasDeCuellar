@@ -130,7 +130,8 @@
               "typography_font_size_mobile": {
                 "unit": "px",
                 "size": 45
-              }
+              },
+              "header_size": "h1"
             },
             "elements": [],
             "widgetType": "heading"

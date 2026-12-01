@@ -23,7 +23,8 @@
                 "size": 49
               },
               "typography_font_weight": "700",
-              "text_shadow_text_shadow_type": "yes"
+              "text_shadow_text_shadow_type": "yes",
+              "header_size": "h1"
             },
             "elements": [],
             "widgetType": "heading"
@@ -131,7 +132,10 @@
                 "date",
                 "comments"
               ],
-              "posts_orderby": "menu_order"
+              "posts_orderby": "menu_order",
+              "full_content_meta_separator": "///",
+              "text": "Cargar más",
+              "load_more_no_posts_custom_message": "No hay más entradas que mostrar"
             },
             "elements": [],
             "widgetType": "posts"

@@ -4,8 +4,8 @@ title: "Lastras de Cuéllar en cifras: población, historia demográfica, renta 
 slug: "lastras-de-cuellar-en-cifras-estadisticas-ine"
 type: "post"
 status: "draft"
-date: "2026-11-29T11:44:29"
-modified_gmt: "2026-11-29T10:44:29"
+date: "2026-12-01T09:50:59"
+modified_gmt: "2026-12-01T08:50:59"
 link: "https://www.lastrasdecuellar.net/?p=27123"
 featured_media_id: 0
 builder: "gutenberg/classic"

@@ -5,7 +5,7 @@ slug: "el-esgrafiado-la-piel-geometrica-de-lastras-de-cuellar"
 type: "post"
 status: "publish"
 date: "2026-11-07T17:10:07"
-modified_gmt: "2026-11-21T13:38:38"
+modified_gmt: "2026-12-01T08:34:17"
 link: "https://www.lastrasdecuellar.net/el-esgrafiado-la-piel-geometrica-de-lastras-de-cuellar/"
 featured_media_id: 26475
 builder: "gutenberg/classic"

@@ -5,7 +5,7 @@ slug: "resultados-de-las-elecciones-generales-del-29n-en-lastras-de-cuellar"
 type: "post"
 status: "publish"
 date: "2026-11-30T10:27:42"
-modified_gmt: "2026-11-30T09:27:45"
+modified_gmt: "2026-12-01T08:41:12"
 link: "https://www.lastrasdecuellar.net/resultados-de-las-elecciones-generales-del-29n-en-lastras-de-cuellar/"
 featured_media_id: 27126
 builder: "gutenberg/classic"

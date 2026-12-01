@@ -5,7 +5,7 @@ slug: "bodegas-de-lastras"
 type: "post"
 status: "publish"
 date: "2025-10-07T21:35:55"
-modified_gmt: "2026-11-21T13:35:26"
+modified_gmt: "2026-12-01T09:05:38"
 link: "https://www.lastrasdecuellar.net/bodegas-de-lastras/"
 featured_media_id: 25274
 builder: "elementor"

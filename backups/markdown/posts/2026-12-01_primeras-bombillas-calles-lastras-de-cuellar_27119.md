@@ -4,12 +4,13 @@ title: "Las primeras bombillas en las calles de Lastras de Cuéllar"
 slug: "primeras-bombillas-calles-lastras-de-cuellar"
 type: "post"
 status: "draft"
-date: "2026-11-25T11:02:51"
-modified_gmt: "2026-11-25T10:02:51"
+date: "2026-12-01T09:51:35"
+modified_gmt: "2026-12-01T08:51:35"
 link: "https://www.lastrasdecuellar.net/?p=27119"
 featured_media_id: 0
 builder: "gutenberg/classic"
 categories: ["Historia", "Historia, Oficios & Patrimonio"]
+tags: ["alumbrado público"]
 excerpt: "Crónica de la llegada del alumbrado público a las calles de Lastras de Cuéllar a través de sus expedientes municipales: desde el concurso pionero de 1923 y las 70 bombillas de 1934, hasta la conexión del reloj consistorial y las fuentes en 1951, y el alumbrado fluorescente de 1958."
 ---
 

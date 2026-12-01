@@ -5,7 +5,7 @@ slug: "miguel-de-la-torre-ibarra-el-ingeniero-que-ayudo-a-transformar-los-montes
 type: "post"
 status: "publish"
 date: "2026-07-13T11:59:09"
-modified_gmt: "2026-11-21T13:38:35"
+modified_gmt: "2026-12-01T09:05:15"
 link: "https://www.lastrasdecuellar.net/miguel-de-la-torre-ibarra-el-ingeniero-que-ayudo-a-transformar-los-montes-de-lastras-de-cuellar/"
 featured_media_id: 26121
 builder: "gutenberg/classic"

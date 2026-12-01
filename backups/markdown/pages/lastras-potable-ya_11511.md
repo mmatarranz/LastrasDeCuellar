@@ -5,7 +5,7 @@ slug: "lastras-potable-ya"
 type: "page"
 status: "publish"
 date: "2020-08-25T18:33:49"
-modified_gmt: "2026-11-04T20:31:30"
+modified_gmt: "2026-12-01T09:37:12"
 link: "https://www.lastrasdecuellar.net/reportajes-especiales/lastras-potable-ya/"
 featured_media_id: 0
 builder: "elementor"

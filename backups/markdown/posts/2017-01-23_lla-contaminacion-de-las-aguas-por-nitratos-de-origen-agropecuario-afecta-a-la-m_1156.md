@@ -5,7 +5,7 @@ slug: "lla-contaminacion-de-las-aguas-por-nitratos-de-origen-agropecuario-afecta
 type: "post"
 status: "publish"
 date: "2017-01-23T18:02:33"
-modified_gmt: "2026-11-15T18:31:32"
+modified_gmt: "2026-12-01T09:52:09"
 link: "https://www.lastrasdecuellar.net/lla-contaminacion-de-las-aguas-por-nitratos-de-origen-agropecuario-afecta-a-la-mitad-de-la-provincia/"
 featured_media_id: 1271
 builder: "gutenberg/classic"
@@ -30,7 +30,7 @@ FUENTE: [www.eladelantado.com](http://www.eladelantado.com)
 
  
 
-# Mas informacion:
+## Mas informacion:
 
 **Ivan Gonzalez Tejero** [Los acuiferos de la provincia de Segovia](http://lan.inea.org:8010/web/materiales/web/riego/anuncios/trabajos/webs/Iván%20Gonzalo%20Tejero/los_acu%C3%ADferos_de_la_provincia_de.htm)
 

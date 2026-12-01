@@ -5,7 +5,7 @@ slug: "el-vuelo-americano-lastras-en-1956"
 type: "post"
 status: "publish"
 date: "2018-10-29T18:47:38"
-modified_gmt: "2026-11-21T13:38:58"
+modified_gmt: "2026-12-01T09:09:33"
 link: "https://www.lastrasdecuellar.net/el-vuelo-americano-lastras-en-1956/"
 featured_media_id: 5245
 builder: "gutenberg/classic"
@@ -44,9 +44,7 @@ Por ejemplo La Ley del Suelo española aprobada en 1956 se ayudó de estas imág
 
 Hoy en día ya podemos disfrutar de estas ortoimágenes desde los enlaces dispuestos por muchas Comunidades Autónomas y Confederaciones Hidrográficas, que se han prestado a dar soporte a todas estas imágenes digitalizadas, eso sí, en blanco y negro.
 
-#  
-
-# Archivos originales
+## Archivos originales
 
 - [Hojas 430 Cantalejo 1](http://ftp.itacyl.es/cartografia/03_FotogramasAereos/Vuelo-Americano_1956-57/Fotogramas_PNOA-H/H-0430/PNOA-H_AMS_1956-57_33k_ES_PAN_21mic_H50_0430_fot_46A-10370_E.tif)
 
@@ -54,13 +52,14 @@ Hoy en día ya podemos disfrutar de estas ortoimágenes desde los enlaces dispue
 
 - [Directorio de archivos el vuelo americano Junta de Castilla y Leon](http://ftp.itacyl.es/cartografia/03_FotogramasAereos/Vuelo-Americano_1956-57/)
 
-#  
-
 ---
 
 ### Ficha documental y contexto en la provincia de Segovia
 
 - **Ámbito geográfico y comarcal:** Lastras de Cuéllar, Cuéllar, Cantalejo (Tierra de Pinares, provincia de Segovia, Comunidad de Villa y Tierra de Cuéllar).
+
 - **Marco cronológico:** Desde 1945 hasta 2011 (referencias documentadas: 1945, 1956, 1957, 2011).
+
 - **Aspectos principales abordados:** El proyecto «España», Comparación entre las series del año 1945 y 1956.
+
 - **Síntesis documental:** Tras la primera experiencia fotogramétrica realizada en España con cobertura nacional en 1945, Vuelo Americano serie A el ejército norteamericano realizó entre marzo de 1956 y Septiembre de 1957 una nueva serie de vuelos denominados ”Vuelo Americano serie B”.

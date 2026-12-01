@@ -5,13 +5,13 @@ slug: "las-cortes-de-cyl-instan-a-avanzar-en-el-proyecto-de-abastecimiento-de-ag
 type: "post"
 status: "publish"
 date: "2020-11-12T16:35:53"
-modified_gmt: "2026-11-15T18:28:38"
+modified_gmt: "2026-12-01T09:50:07"
 link: "https://www.lastrasdecuellar.net/las-cortes-de-cyl-instan-a-avanzar-en-el-proyecto-de-abastecimiento-de-agua-en-lastras/"
 featured_media_id: 11535
 builder: "gutenberg/classic"
 categories: ["Actualidad"]
 tags: ["agua", "agua potable", "Arsenico", "nitratos"]
-excerpt: "Ciudadanos y Partido Popular para instan a la Junta a avanzar lo máximo posible para asegurar el abastecimiento de agua potable de Lastras de Cuéllar El PSOE lamenta el “oportunismo” de PP y Ciudadanos La plataforma LASTRA POTABLE YA! ve insuficiente la Propuesta No de Ley (PNL) aprobada ayer en las"
+excerpt: "La Comisión de Fomento y Medio Ambiente de las Cortes de Castilla y León ha aprobado una Proposición No de Ley, presentada por los Grupos Parlamentarios de . La iniciativa ha contado con el apoyo unánime. En su propuesta de resolución, la PNL recoge que las Cortes solicitan al Ejecutivo a que, una v"
 ---
 
 # Las Cortes de CyL instan a avanzar en el proyecto de abastecimiento de agua en Lastras
@@ -32,7 +32,7 @@ Sin embargo, esta preocupación no es nueva tanto para **Cs** como para el **
 
 En concreto, el Ejecutivo autonómico certificó la viabilidad del proyecto en marzo del pasado año – a través del estudio ‘03-SG-449/E Lastras de Cuéllar. Aforo del manantial de Aguilafuente y estimación del sobrante de dicho manantial’ – y en julio de este año se ha iniciado la contratación del proyecto ‘21-SG-452 LASTRAS DE CUÉLLAR. Abastecimiento desde el manantial del Aguilafuente’.
 
-# Oportunismo
+## Oportunismo
 
 Por su parte, el PSOE, a través del procurador por Segovia **José Luis Vázquez**, lamenta el **“oportunismo”** de PP y Ciudadanos presentando una iniciativa sobre el abastecimiento de agua potable en Lastras de Cuéllar “cuando la Junta lleva a años dando la espalda a los vecinos y mirando hacia otro lado, sin llevar a cabo ninguna acción para solventar este grave problema”, y señala que la presión vecinal y el eco mediático “les ha hecho avergonzarse de su situación anterior.
 

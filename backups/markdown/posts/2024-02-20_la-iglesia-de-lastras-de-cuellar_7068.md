@@ -5,7 +5,7 @@ slug: "la-iglesia-de-lastras-de-cuellar"
 type: "post"
 status: "publish"
 date: "2024-02-20T19:31:56"
-modified_gmt: "2026-11-21T13:38:47"
+modified_gmt: "2026-12-01T08:33:19"
 link: "https://www.lastrasdecuellar.net/la-iglesia-de-lastras-de-cuellar/"
 featured_media_id: 18481
 builder: "gutenberg/classic"

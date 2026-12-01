@@ -5,7 +5,7 @@ slug: "la-chimenea-de-cuchifre-y-las-fabricas-de-resina"
 type: "post"
 status: "publish"
 date: "2022-08-28T18:13:48"
-modified_gmt: "2026-11-21T13:38:38"
+modified_gmt: "2026-12-01T09:12:42"
 link: "https://www.lastrasdecuellar.net/la-chimenea-de-cuchifre-y-las-fabricas-de-resina/"
 featured_media_id: 23781
 builder: "elementor"
@@ -15,7 +15,7 @@ excerpt: "Su esbelta figura, visible desde decenas de kilometros alrededor, cons
 
 # La chimenea de cuchifre
 
-## La chimenea de Cuchifre
+# La chimenea de Cuchifre
 
 ## Las fabricas de resinas de Lastras
 

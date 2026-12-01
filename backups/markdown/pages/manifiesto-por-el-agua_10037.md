@@ -5,28 +5,20 @@ slug: "manifiesto-por-el-agua"
 type: "page"
 status: "publish"
 date: "2020-05-23T16:10:07"
-modified_gmt: "2026-11-04T20:31:32"
+modified_gmt: "2026-12-01T09:38:59"
 link: "https://www.lastrasdecuellar.net/reportajes-especiales/manifiesto-por-el-agua/"
 featured_media_id: 0
 builder: "elementor"
-excerpt: "FACEBOOK INSTAGRAM Manifiesto por el agua potable, en Lastras de cuéllar Manifiesto por el agua potable en Lastras de Cuéllar Hemos perdido la cuenta de"
+excerpt: "Manifiesto por el agua potable, en Lastras de cuéllar Manifiesto por el agua potable en Lastras de Cuéllar Hemos perdido la cuenta de los años"
 ---
 
 # Manifiesto por el agua
 
-!
-
--  [ FACEBOOK
- ](#)
-
--  [ INSTAGRAM
- ](#)
-
 # Manifiesto por el agua potable, **en Lastras de cuéllar**
 
-![manifiesto por el agua potable lastras de cuellar](https://www.lastrasdecuellar.net/wp-content/uploads/manifiesto_agua_lastras_de_cuellar.jpg)
+![manifiesto agua lastras de cuellar](https://www.lastrasdecuellar.net/wp-content/uploads/manifiesto_agua_lastras_de_cuellar.jpg)
 
-# Manifiesto por el agua potable** en Lastras de Cuéllar**
+## Manifiesto por el agua potable** en Lastras de Cuéllar**
 
 Hemos perdido la cuenta de los años que Lastras de Cuéllar lleva sin agua potable. Sabemos que los arsénicos y los nitritos tienen la culpa. Pero, tras el diagnóstico, cabría esperar soluciones. 
 
@@ -44,19 +36,16 @@ Queremos agua potable en nuestros grifos. Y la queremos ya. 
 
 Lastras de Cuéllar. Mayo, 2020. 
 
- Share on facebook
  Facebook
- Share on twitter
+
  Twitter
- Share on linkedin
+
  LinkedIn
- Share on delicious
- Delicious
- Share on whatsapp
+
  WhatsApp
- Share on email
+
  Email
- Share on reddit
+
  Reddit
 
 ##### Adhiérete al manifiesto 
@@ -97,27 +86,3 @@ En cumplimiento de lo establecido en la Ley 34/2002 de 11 de Julio, de Servicios
 - [El Norte de Castilla.  A perro flaco…](https://www.elnortedecastilla.es/segovia/lastras-cuellar-perro-20200502093228-nt.html)
 
  Noticias ** Relacionadas**
- [
- Facebook-f
- ](https://www.facebook.com/lastrasdecuellar/)
- [
- Twitter
- ](https://twitter.com/lastras)
- [
- Youtube
- ](https://www.youtube.com/user/Lastrasdecuellar)
- [
- Instagram
- ](https://www.instagram.com/lastrasdecuellar/)
-
-#### Enlaces
-
-- [Paginas de inicio](https://www.lastrasdecuellar.es)
-
-- [Historia de Lastras](https://www.lastrasdecuellar.net/historia-de-lastras-de-cuellar/)
-
-- [Ayuntamiento](https://www.lastrasdecuellar.net/ayuntamiento/)
-
-- [Lastras vive](https://www.lastrasdecuellar.net/lastras-vive-historia-de-un-pueblo-que-no-quiere-morir/)
-
-## Ⓒ 2020 – All Rights Are Reserved – Alojada en Avantys.com

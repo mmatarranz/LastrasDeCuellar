@@ -134,7 +134,8 @@
                 "left": "0",
                 "isLinked": false
               },
-              "title_color": "#FFFFFF"
+              "title_color": "#FFFFFF",
+              "header_size": "h1"
             },
             "elements": [],
             "widgetType": "heading"

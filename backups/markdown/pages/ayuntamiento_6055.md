@@ -5,7 +5,7 @@ slug: "ayuntamiento"
 type: "page"
 status: "publish"
 date: "2018-05-16T17:55:09"
-modified_gmt: "2026-11-09T17:28:14"
+modified_gmt: "2026-12-01T09:38:18"
 link: "https://www.lastrasdecuellar.net/reportajes-especiales/ayuntamiento/"
 featured_media_id: 20765
 builder: "elementor"
@@ -14,7 +14,7 @@ excerpt: "Ayuntamiento Página NO oficial del Ayuntamiento de Lastras de Cuélla
 
 # Ayuntamiento
 
-## Ayuntamiento
+# Ayuntamiento
 
 Página NO oficial del Ayuntamiento de Lastras de Cuéllar. 
 

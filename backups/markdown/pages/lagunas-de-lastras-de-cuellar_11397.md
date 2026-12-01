@@ -5,16 +5,16 @@ slug: "lagunas-de-lastras-de-cuellar"
 type: "page"
 status: "publish"
 date: "2021-02-01T17:07:41"
-modified_gmt: "2026-11-09T17:43:42"
+modified_gmt: "2026-12-01T09:11:38"
 link: "https://www.lastrasdecuellar.net/reportajes-especiales/lagunas-de-lastras-de-cuellar/"
 featured_media_id: 11402
 builder: "elementor"
-excerpt: "Las lagunas de Lastras Las lagunas de Lastras de Cuéllar y Hontalbilla (Segovia) forman parte del conjunto de humedales asociados al sistema dunar que cubre"
+excerpt: "Las lagunas de Lastras Las lagunas de Lastras de Cuéllar y Hontalbilla (Segovia) forman parte del conjunto de humedales asociados al sistema dunar que cubre parte de la llamada Tierra de Pinares segoviana. En la actualidad se conservan tres lagunas, denominadas Laguna Tenca, Laguna del Carrizal (loc"
 ---
 
 # Lagunas de Lastras de Cuéllar
 
-## Las lagunas de Lastras
+# Las lagunas de Lastras
 
 Las lagunas de Lastras de Cuéllar y Hontalbilla (Segovia) forman parte del conjunto de humedales asociados al sistema dunar que cubre parte de la llamada Tierra de Pinares segoviana. En la actualidad se conservan tres lagunas, denominadas Laguna Tenca, Laguna del Carrizal (localizadas en el municipio de Lastras de Cuéllar) y Laguna Lucia (en el vecino término de Hontalbilla). Están incluidas en la Catálogo de Zonas Húmedas de Castilla y León con calificación de Zona de Especial Conservación (ZEC).
 

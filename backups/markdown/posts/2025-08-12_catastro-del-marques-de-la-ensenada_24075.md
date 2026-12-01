@@ -5,7 +5,7 @@ slug: "catastro-del-marques-de-la-ensenada"
 type: "post"
 status: "publish"
 date: "2025-08-12T17:00:47"
-modified_gmt: "2026-11-21T13:38:40"
+modified_gmt: "2026-12-01T08:35:09"
 link: "https://www.lastrasdecuellar.net/catastro-del-marques-de-la-ensenada/"
 featured_media_id: 25130
 builder: "gutenberg/classic"
