@@ -1,5 +1,5 @@
 {
-  "last_sync_utc": "2026-12-01T21:47:56.114890+00:00",
+  "last_sync_utc": "2026-12-04T04:41:38.929344+00:00",
   "pages": {
     "402": {
       "id": 402,
@@ -6612,6 +6612,39 @@
       "modified_gmt": "2026-12-01T08:41:12",
       "link": "https://www.lastrasdecuellar.net/resultados-de-las-elecciones-generales-del-29n-en-lastras-de-cuellar/",
       "path": "backups/markdown/posts/2026-11-30_resultados-de-las-elecciones-generales-del-29n-en-lastras-de-cuellar_27125.md",
+      "elementor_json": null
+    },
+    "27195": {
+      "id": 27195,
+      "title": "De Carrión y Saldaña al Cega: los primeros pobladores de Santiestevan",
+      "slug": "familia-colona-norte-nacimiento-santiestevan-lastras-de-cuellar",
+      "status": "draft",
+      "date": "2026-12-03T19:08:22",
+      "modified_gmt": "2026-12-03T18:08:22",
+      "link": "https://www.lastrasdecuellar.net/?p=27195",
+      "path": "backups/markdown/posts/2026-12-03_familia-colona-norte-nacimiento-santiestevan-lastras-de-cuellar_27195.md",
+      "elementor_json": null
+    },
+    "27193": {
+      "id": 27193,
+      "title": "Los pueblos que desaparecieron para que naciera Lastras de Cuéllar: Salcedón, La Serreta, Santiestevan y El Escobar",
+      "slug": "origen-lastras-de-cuellar-santiestevan-salcedon-serreta-escobar",
+      "status": "draft",
+      "date": "2026-12-03T18:06:33",
+      "modified_gmt": "2026-12-03T17:06:33",
+      "link": "https://www.lastrasdecuellar.net/?p=27193",
+      "path": "backups/markdown/posts/2026-12-03_origen-lastras-de-cuellar-santiestevan-salcedon-serreta-escobar_27193.md",
+      "elementor_json": null
+    },
+    "27191": {
+      "id": 27191,
+      "title": "Pedro Ansúrez, el gran olvidado que levantó Cuéllar y puso en marcha los pueblos de la Tierra de Pinares",
+      "slug": "pedro-ansurez-repoblacion-tierra-de-cuellar-alfonso-vi",
+      "status": "draft",
+      "date": "2026-12-03T18:05:35",
+      "modified_gmt": "2026-12-03T17:05:35",
+      "link": "https://www.lastrasdecuellar.net/?p=27191",
+      "path": "backups/markdown/posts/2026-12-03_pedro-ansurez-repoblacion-tierra-de-cuellar-alfonso-vi_27191.md",
       "elementor_json": null
     }
   }
