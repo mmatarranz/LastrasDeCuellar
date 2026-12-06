@@ -1,20 +1,20 @@
 ---
 id: 27119
-title: "Las primeras bombillas en las calles de Lastras de Cuéllar"
+title: "Las primeras bombillas en las calles de Lastras"
 slug: "primeras-bombillas-calles-lastras-de-cuellar"
 type: "post"
 status: "draft"
-date: "2026-12-01T09:51:35"
-modified_gmt: "2026-12-01T08:51:35"
+date: "2026-12-06T13:12:46"
+modified_gmt: "2026-12-06T12:12:46"
 link: "https://www.lastrasdecuellar.net/?p=27119"
-featured_media_id: 0
+featured_media_id: 27204
 builder: "gutenberg/classic"
 categories: ["Historia", "Historia, Oficios & Patrimonio"]
-tags: ["alumbrado público"]
-excerpt: "Crónica de la llegada del alumbrado público a las calles de Lastras de Cuéllar a través de sus expedientes municipales: desde el concurso pionero de 1923 y las 70 bombillas de 1934, hasta la conexión del reloj consistorial y las fuentes en 1951, y el alumbrado fluorescente de 1958."
+tags: ["alumbrado público", "fabricas de luz"]
+excerpt: "Crónica de la llegada de la electricidad y el alumbrado público a Lastras de Cuéllar a través de sus expedientes municipales y prensa histórica: desde las primeras acometidas particulares hacia 1910–1912 y el concurso municipal de 1923, pasando por las 70 bombillas y las tarifas domésticas de 1934,"
 ---
 
-# Las primeras bombillas en las calles de Lastras de Cuéllar
+# Las primeras bombillas en las calles de Lastras
 
 Durante siglos, al caer la noche, las calles de Lastras de Cuéllar se quedaban en una oscuridad casi absoluta. El vecindario se recogía con el anochecer y quien tenía que salir a deshoras lo hacía guiándose por la luna o con un candil de carburo o de aceite en la mano. La iluminación pública en los pueblos castellanos de principios del siglo XX era un servicio testimonial: cuatro o cinco faroles de petróleo colgados en las esquinas principales que el sereno o el alguacil encendía y apagaba a mano, sujetos al viento y a la escasez de combustible.
 
@@ -30,11 +30,23 @@ Sin embargo, en el campo la realidad era muy distinta. La inmensa mayoría de lo
 
 Más llamativa aún fue la evolución en la posguerra. En los años cuarenta y cincuenta, toda España padeció las célebres restricciones eléctricas y la falta de materiales. La mayoría de los pueblos segovianos sobrevivieron hasta mediados de los sesenta con un alumbrado mortecino de bombillas incandescentes. Que el Ayuntamiento de Lastras redactara en 1958 un proyecto técnico integral para sustituir todas sus lámparas por tubos fluorescentes de última generación situó al pueblo por delante de buena parte de las localidades de su comarca.
 
+## Primero en las casas, después en las calles (1910–1923)
+
+La electrificación de Lastras siguió el patrón habitual de la España rural: la luz llegó primero a las casas particulares, comercios, tabernas y talleres que podían costear la acometida y el abono mensual, más de una década antes de que el Ayuntamiento pudiera financiar el alumbrado estable de las vías públicas.
+
+Con el rigor que exigen las fuentes, conviene aclarar que no se conserva en el archivo ningún acta ni recibo que registre el día exacto o el nombre de la primera vivienda lastreña que encendió una bombilla. Sin embargo, los boletines oficiales y padrones comerciales sí permiten acotar la llegada de la corriente eléctrica al pueblo **entre 1910 y 1911–1912**:
+
+- **Los primeros proyectos (1908–1909):** En noviembre de 1908 (*Boletín Oficial de la Provincia de Segovia*, n.º 134), el vecino de Cantalejo Agustín de Frías y Pérez solicitó electrificar el Molino de Arriba para distribuir energía a Cantalejo, Cabezuela y Lastras de Cuéllar. Apenas dos meses después, en enero de 1909 (*BOP de Segovia*, n.º 5), **Francisco de Frutos** (Fuentepelayo) tramitó la solicitud de la fábrica de electricidad del **Molino del Ladrón**, un proyecto mucho más concreto que ya detallaba la línea aérea trifásica de alta tensión a **3.000 voltios** directa a Lastras (con derivación hacia Hontalbilla), transformadores de **3.000 a 120 voltios** y una red urbana de hilos de cobre sobre aisladores de porcelana en postes y palomillas.
+
+- **La autorización y el plazo de obra (1910–1911):** El **25 de abril de 1910**, la *Gaceta de Madrid* (n.º 115) publicó la concesión oficial del Ministerio de Fomento para el Molino del Ladrón, imponiendo la obligación de iniciar los trabajos en el plazo de un mes y **dejar las obras terminadas en un máximo de un año** (es decir, entre 1910 y la primavera de 1911).
+
+- **Implantación en el pueblo:** Mientras en el anuario comercial de 1911 todavía no figuraba el servicio eléctrico, los cuadros locales de *Comercios (1900–1932)* ya recogen plenamente asentada la «Fábrica de electricidad (50 kW)» de Francisco Frutos Gilsanz en el Molino del Ladrón antes de que Matías de Frutos tomara el relevo en 1923. Todo apunta, por tanto, a que las primeras bombillas privadas lucieron en Lastras en torno a 1910–1912, con más de diez años de ventaja sobre las farolas municipales.
+
 ## El pliego fundacional de 1923
 
-El primer paso administrativo formal para desterrar los faroles de petróleo en Lastras data de noviembre de 1923. El alcalde Pedro Berzal mandó fijar en los «sitios de costumbre» un edicto informando a los vecinos de que se abría a concurso la contratación del servicio de alumbrado público por medio de la electricidad.
+El primer paso administrativo formal para desterrar los faroles de petróleo de las calles de Lastras data de noviembre de 1923. El alcalde **Plácido Berzal** mandó fijar en los «sitios de costumbre» un edicto informando a los vecinos de que se abría a concurso la contratación del servicio de alumbrado público por medio de la electricidad.
 
-El contrato se proyectó para diez años de duración. Aquella primera red tendió los primeros cables sobre aisladores de porcelana clavados en las fachadas de mampostería y adobe, marcando la despedida definitiva de las mechas de combustible en el casco urbano.
+El contrato se proyectó para diez años de duración. Aquella primera contrata municipal extendió de forma estable el alumbrado eléctrico a las vías públicas, tendiendo cables sobre aisladores de porcelana clavados en las fachadas de mampostería y adobe y marcando la despedida definitiva de las mechas de combustible en las esquinas del casco urbano.
 
 ## Las 70 bombillas de 1934 y la «Central» en el pueblo
 
@@ -53,6 +65,31 @@ A cambio de cobrar por trimestres vencidos, el contratista asumió obligaciones 
 - El Ayuntamiento se reservaba el derecho de ampliar el número de lámparas pagando el precio proporcional.
 
 - La empresa quedaba obligada a mantener abierto un local en el propio pueblo destinado a «Central», donde debía existir un cuadro de mando con las palancas de conmutación, fusibles de regulación y la distribución de las líneas hacia los distintos barrios.
+
+## ¿Cuánto costaba tener luz en casa en los años treinta?
+
+Si el pliego municipal de 1934 permite saber cuánto pagaba el Ayuntamiento por iluminar las calles, la prensa provincial de ese mismo año desvela con exactitud qué pagaba una familia de Lastras por tener luz en su vivienda.
+
+El **23 de febrero de 1934**, *El Adelantado de Segovia* (n.º 9.409, pág. 3) publicó el cuadro oficial de tarifas vigentes de la **Fábrica de Electricidad «Ladrón»**, firmado en Lastras de Cuéllar por **Matías de Frutos** el 19 de febrero en cumplimiento del artículo 83 del Reglamento de Verificación Eléctrica. Aquellos precios regían por igual para Lastras, Hontalbilla, Adrados, Perosillo, Olombrada, Moraleja, Frumales, Navalmanzano, San Martín y Mudrián y Pinarejos.
+
+Como entonces no había contadores individuales en las casas de estos pueblos, el suministro se cobraba **a tanto alzado mensual** por cada lámpara fija instalada y según su potencia medida en bujías:
+
+ | Potencia de la lámpara fija | Tarifa mensual (1934)
+ | 5 bujías | 1,50 pesetas
+ | 10 bujías | 2,50 pesetas
+ | 16 bujías | 3,25 pesetas
+ | 25 bujías | 5,00 pesetas
+ | 32 bujías | 6,50 pesetas
+
+En la misma lista figuraba aparte **Cozuelos de Fuentidueña**, donde las lámparas ya se tarificaban en vatios (10 W a unas 1,75 pesetas y 15 W a 2,60 pesetas al mes). En todos los casos, el anuncio advertía que **los impuestos legales quedaban excluidos y corrían siempre por cuenta del abonado** —un recargo estatal para Hacienda que en las tarifas coetáneas de la provincia alcanzaba el **17 %**—.
+
+Tres comparaciones ayudan a poner estas cifras en perspectiva:
+
+- **Casa particular frente a farola municipal:** Un vecino de Lastras pagaba **2,50 pesetas al mes** (más impuestos) por una sola bombilla fija de 10 bujías en casa. En cambio, en la subasta municipal de agosto de 1934, el Ayuntamiento logró contratar cada una de las 70 farolas públicas de 10 bujías por **1,19 pesetas al mes** (1.000 pesetas anuales en total), menos de la mitad.
+
+- **Lastras frente a otros pueblos de Segovia:** En esa misma página de *El Adelantado* de febrero de 1934 se anunciaban otras centrales segovianas. En **Cuéllar** (Felipe Suárez Íscar) ya coexistía el tanto alzado (1,25 pesetas por lámpara fija de 15 W) con el **contador**, a **0,60 pesetas/kWh** en los primeros 30 kWh y **0,25 pesetas/kWh** para fuerza motriz (+17 % de impuesto). En **Bernardos** el contador costaba 0,75 pesetas/kWh; en **Aldea Real**, 0,80 pesetas/kWh (tras 3,00 pesetas el primer kilovatio), y en **Villacastín**, 1,00 peseta/kWh a partir de un mínimo mensual de 7 pesetas.
+
+- **El peso en la economía doméstica:** Según los anuncios comerciales del mismo ejemplar del 23 de febrero de 1934, un kilo de merluza en Segovia costaba **2,00 pesetas** (la pescadilla, **1,00 peseta**), un par de medias de seda **3,50 pesetas** y un cubierto completo en un restaurante de Madrid **5,00 pesetas**. Mantener encendidas **dos bombillas de 10 bujías** en casa (5,00 pesetas más el 17 % de impuesto, unas **5,85 pesetas al mes**) equivalía a casi tres kilos de merluza o alrededor de un jornal agrícola diario de la época; por eso, muchas familias modestas se conformaban con contratar una única bombilla de 5 o 10 bujías para la cocina o la pieza principal.
 
 ## El contrato de 1951: el reloj consistorial y el agua de las fuentes
 
@@ -87,6 +124,10 @@ Se instalaron 57 puntos de luz completos distribuidos por todo el casco urbano. 
 - Un brazo mural de acero galvanizado sujeto a las fachadas.
 
 - Dos tubos Philips TIC de 20 vatios (114 tubos en total en el pueblo), equipados con sus correspondientes parejas de cebadores, estabilizadores y portalámparas estancos.
+
+![plano puntos deluz 1958](https://www.lastrasdecuellar.net/wp-content/uploads/plano-puntos-deluz-1958-1024x795.png)
+
+*Plano puntos de luz proyecto 1958*
 
 En octubre de 1958, con motivo de la visita a la villa del gobernador civil Andrés Marín Martín y tras la bendición de las nuevas instalaciones por parte del cura párroco, se encendieron a la vez las 57 luminarias. Por primera vez en la historia de Lastras, la luz blanca iluminó las plazas y esquinas del pueblo, dejando atrás para siempre la penumbra de las bujías.
 
@@ -126,10 +167,20 @@ De aquel murmullo constante de agua cayendo sobre los álabes de las turbinas na
 
 - *Proyecto V-589 de Alumbrado Público Fluorescente en Lastras de Cuéllar* — Perito Vicente Álvarez Moraleda (julio–octubre de 1958).
 
+- *Cuadros históricos de Comercios (1900–1932)* y registro de alcaldes municipales.
+
+**Hemeroteca y Boletines Oficiales:**
+
+- *Boletín Oficial de la Provincia de Segovia* (n.º 134, 6 de noviembre de 1908 — solicitud de Agustín de Frías en el Molino de Arriba; n.º 5, 11 de enero de 1909 — solicitud y proyecto técnico de Francisco de Frutos para el Molino del Ladrón).
+
+- *Gaceta de Madrid* (n.º 115, 25 de abril de 1910 — concesión oficial del salto del Molino del Ladrón y plazo de ejecución).
+
+- *El Adelantado de Segovia* (Año XXXIV, n.º 9.409, 23 de febrero de 1934, pág. 3 — Tarifas oficiales de la Fábrica de Electricidad «Ladrón», otras centrales segovianas y precios de consumo).
+
 **Fondo Histórico y Documental de Obras Hidráulicas:**
 
 - *Concesión hidroeléctrica del Bodón de la Ibienza* — Ingeniero Julio Gutiérrez (1915–1922).
 
 - *Proyecto de Presa y Central Hidroeléctrica de la Ibienza* — Ingeniero Carlos Alarcón Sanz (1956–1967).
 
-- *Boletín Oficial de la Provincia de Segovia* y *Boletín Oficial del Estado*.
+*Nota de transparencia: la imagen de cabecera de este artículo es una recreación visual generada mediante inteligencia artificial con fines estrictamente ilustrativos y divulgativos, basada en la documentación conservada en el Archivo Municipal, y no corresponde a una fotografía histórica original.*
