@@ -1,20 +1,20 @@
 ---
 id: 27119
-title: "Las primeras bombillas en las calles de Lastras"
+title: "La llegada de la luz eléctrica a Lastras de Cuéllar"
 slug: "primeras-bombillas-calles-lastras-de-cuellar"
 type: "post"
-status: "draft"
-date: "2026-12-06T13:12:46"
-modified_gmt: "2026-12-06T12:12:46"
-link: "https://www.lastrasdecuellar.net/?p=27119"
+status: "publish"
+date: "2026-12-06T17:57:17"
+modified_gmt: "2026-12-06T17:09:01"
+link: "https://www.lastrasdecuellar.net/primeras-bombillas-calles-lastras-de-cuellar/"
 featured_media_id: 27204
 builder: "gutenberg/classic"
 categories: ["Historia", "Historia, Oficios & Patrimonio"]
 tags: ["alumbrado público", "fabricas de luz"]
-excerpt: "Crónica de la llegada de la electricidad y el alumbrado público a Lastras de Cuéllar a través de sus expedientes municipales y prensa histórica: desde las primeras acometidas particulares hacia 1910–1912 y el concurso municipal de 1923, pasando por las 70 bombillas y las tarifas domésticas de 1934,"
+excerpt: "Historia de la luz eléctrica en Lastras de Cuéllar y el río Cega (Segovia): casas en 1910, alumbrado de 1923, tarifas de 1934 y fluorescentes de 1958."
 ---
 
-# Las primeras bombillas en las calles de Lastras
+# La llegada de la luz eléctrica a Lastras de Cuéllar
 
 Durante siglos, al caer la noche, las calles de Lastras de Cuéllar se quedaban en una oscuridad casi absoluta. El vecindario se recogía con el anochecer y quien tenía que salir a deshoras lo hacía guiándose por la luna o con un candil de carburo o de aceite en la mano. La iluminación pública en los pueblos castellanos de principios del siglo XX era un servicio testimonial: cuatro o cinco faroles de petróleo colgados en las esquinas principales que el sereno o el alguacil encendía y apagaba a mano, sujetos al viento y a la escasez de combustible.
 

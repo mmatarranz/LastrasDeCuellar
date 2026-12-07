@@ -1,5 +1,5 @@
 {
-  "last_sync_utc": "2026-12-06T12:21:57.761378+00:00",
+  "last_sync_utc": "2026-12-07T13:59:06.119768+00:00",
   "pages": {
     "402": {
       "id": 402,
@@ -6583,12 +6583,12 @@
     },
     "27119": {
       "id": 27119,
-      "title": "Las primeras bombillas en las calles de Lastras",
+      "title": "La llegada de la luz eléctrica a Lastras de Cuéllar",
       "slug": "primeras-bombillas-calles-lastras-de-cuellar",
-      "status": "draft",
-      "date": "2026-12-06T13:12:46",
-      "modified_gmt": "2026-12-06T12:12:46",
-      "link": "https://www.lastrasdecuellar.net/?p=27119",
+      "status": "publish",
+      "date": "2026-12-06T17:57:17",
+      "modified_gmt": "2026-12-06T17:09:01",
+      "link": "https://www.lastrasdecuellar.net/primeras-bombillas-calles-lastras-de-cuellar/",
       "path": "backups/markdown/posts/2026-12-06_primeras-bombillas-calles-lastras-de-cuellar_27119.md",
       "elementor_json": null
     },
