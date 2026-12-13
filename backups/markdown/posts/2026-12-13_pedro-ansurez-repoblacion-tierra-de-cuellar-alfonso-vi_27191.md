@@ -3,11 +3,11 @@ id: 27191
 title: "Pedro Ansúrez, el gran olvidado que levantó Cuéllar y puso en marcha los pueblos de la Tierra de Pinares"
 slug: "pedro-ansurez-repoblacion-tierra-de-cuellar-alfonso-vi"
 type: "post"
-status: "draft"
-date: "2026-12-03T18:05:35"
-modified_gmt: "2026-12-03T17:05:35"
-link: "https://www.lastrasdecuellar.net/?p=27191"
-featured_media_id: 27187
+status: "publish"
+date: "2026-12-13T10:17:05"
+modified_gmt: "2026-12-13T09:49:45"
+link: "https://www.lastrasdecuellar.net/pedro-ansurez-repoblacion-tierra-de-cuellar-alfonso-vi/"
+featured_media_id: 27216
 builder: "gutenberg/classic"
 categories: ["Historia", "Historia, Oficios & Patrimonio", "Reportajes Especiales"]
 tags: ["Alfonso VI", "historia", "Lastras de Cuéllar", "Pedro Ansúrez", "repoblación", "río Cega", "Sexmo de Hontalbilla", "Tierra de Cuéllar"]
@@ -16,15 +16,16 @@ excerpt: "Si uno pregunta hoy en cualquier plaza de la provincia de Segovia qui�
 
 # Pedro Ansúrez, el gran olvidado que levantó Cuéllar y puso en marcha los pueblos de la Tierra de Pinares
 
-![El conde Pedro Ansúrez observando las obras de Cuéllar y los pinares hacia el río Cega a finales del siglo XI](https://www.lastrasdecuellar.net/wp-content/uploads/pedro-ansurez-repoblacion-cuellar-cega.jpg)
-
-*El conde Pedro Ansúrez (c. 1037–1118), hombre de confianza de Alfonso VI y organizador de la repoblación de Cuéllar y de las tierras del río Cega.*
-
 Si uno pregunta hoy en cualquier plaza de la provincia de Segovia quién fue el Cid Campeador, casi todo el mundo sabe responder. Si menciona a Alfonso VI, también suena. Pero si saca a colación a **Pedro Ansúrez**, lo habitual es encontrarse con un encogimiento de hombros.
 
 En Valladolid lo tienen muy presente, con su estatua de bronce en mitad de la Plaza Mayor. Al sur del Duero, en cambio, su nombre ha quedado relegado a los libros de historia local. Y resulta llamativo, porque buena parte del mapa que hoy forman Cuéllar y los pueblos del entorno del río Cega —entre ellos **Lastras de Cuéllar**— arrancó precisamente con las decisiones que tomó este conde a finales del siglo XI.
 
 A diferencia de otros nobles de su tiempo, Pedro Ansúrez no pasó a la posteridad por grandes gestas militares ni protagonizó cantares. Su papel fue más discreto, aunque mucho más duradero: organizar la administración de una tierra despoblada, atraer familias del norte y levantar concejos estables donde apenas había pinares, arenales y frontera abierta.
+
+![100 1 Valladolid Conde Ansurez 1606 Ayto de Valladolid](https://www.lastrasdecuellar.net/wp-content/uploads/100-1-Valladolid-Conde-Ansurez-1606-Ayto-de-Valladolid.jpg)
+
+*Retrato idealizado del conde Ansúrez por [Pedro Díaz Minaya](https://es.wikipedia.org/wiki/Pedro_D%C3%ADaz_Minaya?action=edit&redlink=1), 1608.
+Sala de Recepciones del Ayuntamiento de Valladolid.*
 
 ## El hombre de confianza de Alfonso VI
 
@@ -81,3 +82,5 @@ De todas las aldeas que surgieron entonces en nuestro término, solo una llegó 
 - Juan Armindo Hernández Montero, *La arquitectura de la Casa de Alburquerque en el Marquesado de Cuéllar* (Tesis doctoral, 1994).
 
 - Archivo local: [El Palacio y Bosque de la Serreta](/palacio-bosque-la-serreta/) y [La Virgen de Salcedón](/la-virgen-de-salcedon/).
+
+- Wikipedia. [El Conde Pedro Ansúrez](https://es.wikipedia.org/wiki/Pedro_Ansúrez)
