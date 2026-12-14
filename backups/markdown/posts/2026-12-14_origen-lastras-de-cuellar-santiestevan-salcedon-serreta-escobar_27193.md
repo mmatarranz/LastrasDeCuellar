@@ -4,8 +4,8 @@ title: "Los pueblos que desaparecieron para que naciera Lastras de Cuéllar: Sal
 slug: "origen-lastras-de-cuellar-santiestevan-salcedon-serreta-escobar"
 type: "post"
 status: "draft"
-date: "2026-12-03T18:06:33"
-modified_gmt: "2026-12-03T17:06:33"
+date: "2026-12-14T18:14:52"
+modified_gmt: "2026-12-14T17:14:52"
 link: "https://www.lastrasdecuellar.net/?p=27193"
 featured_media_id: 27190
 builder: "gutenberg/classic"
@@ -15,10 +15,6 @@ excerpt: "Quien pasea sin prisa por el término de Lastras de Cuéllar todavía 
 ---
 
 # Los pueblos que desaparecieron para que naciera Lastras de Cuéllar: Salcedón, La Serreta, Santiestevan y El Escobar
-
-![La Ermita de Nuestra Señora de Salcedón en la pradera junto a los chopos y sauces del río Cega](https://www.lastrasdecuellar.net/wp-content/uploads/ermita-virgen-salcedon-lastras-de-cuellar.jpg)
-
-*La Ermita de Nuestra Señora de Salcedón, antigua iglesia de la villa donada por Alfonso VII en el siglo XII, es hoy el vestigio más vivo de las aldeas medievales del término.*
 
 Quien pasea sin prisa por el término de Lastras de Cuéllar todavía encuentra huellas de pueblos que hace tiempo desaparecieron de los mapas: una fuente de agua fresca en mitad de un prado, una ermita blanca junto al río, un palacio rodeado de pinos o el nombre antiguo de un pago que siguen repitiendo los mayores.
 
@@ -46,7 +42,7 @@ Hoy cuesta imaginarlo, pero durante siglos el núcleo principal de este término
 
 Su primera mención segura data de 1247, en el reparto de rentas del obispado de Segovia ordenado por el cardenal Gil Torres. Durante la Baja Edad Media y buena parte del siglo XVI creció hasta superar los doscientos habitantes. Tenía tanto peso que en varios documentos del XVI nuestro pueblo aparece subordinado a él bajo la fórmula **«Santiesteban y su anejo La Lastra»**.
 
-El inconveniente estaba en el propio emplazamiento. Las lagunas y los prados encharcados favorecían los mosquitos y las **fiebres tercianas (paludismo)**. Cuando a esas calenturas recurrentes de verano se sumaron las malas cosechas, la presión fiscal y el retroceso demográfico de Castilla en el primer tercio del siglo XVII, San Esteban acabó vaciándose. Los vecinos cerraron sus casas y subieron a La Lastra, llevándose en carros los enseres, las tallas y hasta las campanas para la parroquia de Santa María Magdalena.
+El inconveniente estaba en el propio emplazamiento. Las lagunas y los prados encharcados favorecían los mosquitos y las **fiebres tercianas (paludismo)**. Cuando a esas calenturas recurrentes de verano se sumaron las malas cosechas, la presión fiscal y el retroceso demográfico de Castilla en el primer tercio del siglo XVII, San Esteban acabó vaciándose. Los vecinos cerraron sus casas y se fueron a los pueblos de alrededor, llevándose en carros los enseres, las tallas y hasta las campanas que acabaron en la parroquia de Santa María Magdalena, en la Lastra.
 
 ![Éxodo de los vecinos de San Esteban hacia el cotarro de La Lastra a principios del siglo XVII](https://www.lastrasdecuellar.net/wp-content/uploads/exodo-san-esteban-hacia-la-lastra-siglo-xvii.jpg)
 

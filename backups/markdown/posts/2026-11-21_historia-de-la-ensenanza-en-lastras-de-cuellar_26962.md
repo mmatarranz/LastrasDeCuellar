@@ -5,13 +5,13 @@ slug: "historia-de-la-ensenanza-en-lastras-de-cuellar"
 type: "post"
 status: "publish"
 date: "2026-11-21T18:57:59"
-modified_gmt: "2026-12-01T08:41:43"
+modified_gmt: "2026-12-14T19:08:58"
 link: "https://www.lastrasdecuellar.net/historia-de-la-ensenanza-en-lastras-de-cuellar/"
 featured_media_id: 27086
 builder: "gutenberg/classic"
 categories: ["Historia", "Historia, Oficios & Patrimonio"]
 tags: ["archivo municipal", "censos historicos", "educacion", "el adelantado de segovia", "escuela rural", "historia de lastras de cuellar"]
-excerpt: "Crónica documental de la educación en Lastras de Cuéllar (Segovia): de la escuela de la panera (1780) al Grupo Escolar de 1961-1962, la calefacción Roca, la matrícula récord de 212 alumnos en 1970 y su cierre en 2021."
+excerpt: "Historia documentada de la enseñanza y los maestros en Lastras de Cuéllar (Segovia) de 1780 a 2021: igualas en trigo, la panera, el Grupo Escolar de 1962, 212 alumnos en 1970 y su cierre."
 ---
 
 # Historia de la enseñanza en Lastras de Cuéllar
@@ -176,6 +176,41 @@ El **13 de septiembre de 2021**, al inicio del curso escolar, las aulas cerraron
 - **Emiliano de Lucas:** *Donde beben los caballos*, recuerdos escolares de la panera y el grupo escolar.
 
 ---
+
+## Cronología resumida de la enseñanza en Lastras de Cuéllar (1780–2021)
+
+ | Año / Periodo | Hito educativo y documental | Datos y protagonistas clave
+ | **1780** | Primer maestro documentado | Francisco Cabrero (el menor), certificado ante el Obispado de Segovia.
+ | **1808–1809** | Pago en grano y «Limosna del Lobo» | Alonso Martínez contratado por 31 fanegas de trigo (12 del Ayuntamiento y 19 de las familias).
+ | **1845** | Escuela mixta en el Diccionario de Madoz | 50 alumnos (40 niños y 10 niñas) con un maestro dotado con 1.100 reales.
+ | **1855** | Desamortización de la escuela de la calle de la Rosa | Subastada por la Ley Madoz y adjudicada a Basilio Matarranz por 852 reales.
+ | **1858–1874** | Escuelas separadas y censo oficial | Primera maestra en 1858; en 1874 constan 62 niños (Mariano Muñoz) y 26 niñas (Carmen Echevarría).
+ | **1900** | Inauguración de la escuela nocturna de adultos | Dirigida por Tomás Gómez Mayo con 72 jóvenes trabajadores matriculados.
+ | **1948–1951** | Casas de maestros (Calle del Sol y Parque) | Proyectos de Facundo Barredo (4 viviendas) y Pedro Escorial Escorial (2 viviendas junto al frontón).
+ | **1961–1962** | Nuevo Grupo Escolar de la carretera de Segovia | 7 aulas para 280 alumnos, calefacción central Roca e inauguración oficial el 2 de abril de 1962.
+ | **1970** | Máximo histórico de matrícula | 212 alumnos en la Escuela Graduada y subasta de 4 nuevas viviendas de maestros.
+ | **1980** | Pista polideportiva escolar | Licitada en el BOE n.º 170 por 1.250.000 pesetas bajo la alcaldía de José María Arribas Martín.
+ | **2021** | Cierre definitivo del colegio rural | 13 de septiembre de 2021: cierre tras 241 años de historia y traslado del alumnado a Fuentepelayo.
+
+## Preguntas frecuentes sobre la escuela y los maestros de Lastras de Cuéllar
+
+### ¿Cuándo cerró definitivamente el colegio de Lastras de Cuéllar?
+
+El colegio rural de Lastras de Cuéllar (Segovia) cerró el **13 de septiembre de 2021** al no alcanzarse el mínimo de cuatro alumnos exigido por la Junta de Castilla y León. Desde entonces, los escolares del municipio acuden a clase al colegio de Fuentepelayo.
+
+### ¿Dónde estaban las antiguas escuelas antes del Grupo Escolar de 1962?
+
+En el siglo XIX existió un local comunal en la calle de la Rosa (actual calle Ramón y Cajal), subastado en 1855. Durante la primera mitad del siglo XX, las aulas funcionaron en la planta alta de la Casa Consistorial (Ayuntamiento) y, posteriormente, en la antigua panera municipal de la calle del Sol para descongestionar las clases.
+
+### ¿Cómo se pagaba a los maestros en Lastras de Cuéllar en el siglo XIX?
+
+Antes de la Ley Moyano de 1857, el salario se acordaba mediante el sistema vecinal de igualas en especie: en 1808 el maestro Alonso Martínez cobraba 31 fanegas de trigo anuales (12 aportadas por el Ayuntamiento —luego cubiertas por la obra pía «Limosna del Lobo»— y 19 repartidas entre las familias).
+
+### ¿Cuál fue el año con más alumnos en la escuela de Lastras de Cuéllar?
+
+El máximo documentado corresponde al cuestionario oficial del **11 de junio de 1970**, con **212 alumnos matriculados** en la Escuela Graduada (83 niños, 95 niñas y 34 párvulos), además de 29 estudiantes cursando bachillerato.
+
+**Lecturas relacionadas en lastrasdecuellar.net:** [Recuerdos de los estudiantes de Lastras de Cuéllar, entre la tiza y los caminos](https://www.lastrasdecuellar.net/recuerdos-de-los-estudiantes-de-lastras-de-cuellar-entre-la-tiza-y-los-caminos/) · [Igualas, servicios públicos y la Sociedad de Socorros Mutuos en Lastras](https://www.lastrasdecuellar.net/servicios-publicos/).
 
 ### Ficha documental y contexto histórico en la provincia de Segovia
 
