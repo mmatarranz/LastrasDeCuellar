@@ -5,11 +5,11 @@ slug: "la-torre-y-las-campanas-de-la-iglesia-de-lastras-de-cuellar"
 type: "post"
 status: "publish"
 date: "2026-11-16T19:38:17"
-modified_gmt: "2026-12-01T08:42:58"
+modified_gmt: "2026-12-15T11:00:46"
 link: "https://www.lastrasdecuellar.net/la-torre-y-las-campanas-de-la-iglesia-de-lastras-de-cuellar/"
 featured_media_id: 26945
 builder: "gutenberg/classic"
-categories: ["Historia", "Historia, Oficios & Patrimonio", "reportajes"]
+categories: ["Actualidad", "Historia", "Historia, Oficios & Patrimonio", "reportajes"]
 tags: ["arquitectura", "campanas", "iglesia", "Lastras de Cuéllar", "san esteban", "torre"]
 excerpt: "Tras recordar en nuestra última entrega los rayos que golpearon el campanario entre 1914 y 1922, repasamos cuándo se levantó la torre de la iglesia de Santa María Magdalena, de dónde vinieron sus campanas y por qué su tejado sigue esperando reparación."
 ---

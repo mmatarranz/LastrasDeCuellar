@@ -5,11 +5,11 @@ slug: "historia-de-la-ensenanza-en-lastras-de-cuellar"
 type: "post"
 status: "publish"
 date: "2026-11-21T18:57:59"
-modified_gmt: "2026-12-14T19:08:58"
+modified_gmt: "2026-12-15T11:00:39"
 link: "https://www.lastrasdecuellar.net/historia-de-la-ensenanza-en-lastras-de-cuellar/"
 featured_media_id: 27086
 builder: "gutenberg/classic"
-categories: ["Historia", "Historia, Oficios & Patrimonio"]
+categories: ["Actualidad", "Historia", "Historia, Oficios & Patrimonio"]
 tags: ["archivo municipal", "censos historicos", "educacion", "el adelantado de segovia", "escuela rural", "historia de lastras de cuellar"]
 excerpt: "Historia documentada de la enseñanza y los maestros en Lastras de Cuéllar (Segovia) de 1780 a 2021: igualas en trigo, la panera, el Grupo Escolar de 1962, 212 alumnos en 1970 y su cierre."
 ---

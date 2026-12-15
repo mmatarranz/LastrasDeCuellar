@@ -5,11 +5,11 @@ slug: "primeras-bombillas-calles-lastras-de-cuellar"
 type: "post"
 status: "publish"
 date: "2026-12-06T17:57:17"
-modified_gmt: "2026-12-06T17:09:01"
+modified_gmt: "2026-12-15T11:00:28"
 link: "https://www.lastrasdecuellar.net/primeras-bombillas-calles-lastras-de-cuellar/"
 featured_media_id: 27204
 builder: "gutenberg/classic"
-categories: ["Historia", "Historia, Oficios & Patrimonio"]
+categories: ["Actualidad", "Historia", "Historia, Oficios & Patrimonio"]
 tags: ["alumbrado público", "fabricas de luz"]
 excerpt: "Historia de la luz eléctrica en Lastras de Cuéllar y el río Cega (Segovia): casas en 1910, alumbrado de 1923, tarifas de 1934 y fluorescentes de 1958."
 ---
