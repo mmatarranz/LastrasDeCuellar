@@ -1,6 +1,6 @@
 # 📚 Archivo Maestro de Contenidos en Markdown — Lastras de Cuéllar
 
-- **Última sincronización**: `2026-12-15 23:38:22 UTC`
+- **Última sincronización**: `2026-12-16 14:43:40 UTC`
 - **Total de Páginas respaldadas**: **30**
 - **Total de Entradas (Posts) respaldadas**: **574**
 
@@ -43,7 +43,7 @@
 
 | Fecha | ID | Título | Estado | Archivo Markdown |
 |---|---:|---|---|---|
-| `2026-12-14` | `27193` | Los pueblos que desaparecieron para que naciera Lastras de Cuéllar: Salcedón, La Serreta, Santiestevan y El Escobar | `draft` | [2026-12-14_origen-lastras-de-cuellar-santiestevan-salcedon-serreta-escobar_27193.md](posts/2026-12-14_origen-lastras-de-cuellar-santiestevan-salcedon-serreta-escobar_27193.md) |
+| `2026-12-16` | `27193` | Los pueblos que desaparecieron para que naciera Lastras de Cuéllar: Salcedón, La Serreta, Santiestevan y El Escobar | `publish` | [2026-12-16_origen-lastras-de-cuellar-santiestevan-salcedon-serreta-escobar_27193.md](posts/2026-12-16_origen-lastras-de-cuellar-santiestevan-salcedon-serreta-escobar_27193.md) |
 | `2026-12-13` | `27191` | Pedro Ansúrez, el gran olvidado que levantó Cuéllar y puso en marcha los pueblos de la Tierra de Pinares | `publish` | [2026-12-13_pedro-ansurez-repoblacion-tierra-de-cuellar-alfonso-vi_27191.md](posts/2026-12-13_pedro-ansurez-repoblacion-tierra-de-cuellar-alfonso-vi_27191.md) |
 | `2026-12-06` | `27119` | La llegada de la luz eléctrica a Lastras de Cuéllar | `publish` | [2026-12-06_primeras-bombillas-calles-lastras-de-cuellar_27119.md](posts/2026-12-06_primeras-bombillas-calles-lastras-de-cuellar_27119.md) |
 | `2026-12-03` | `27195` | De Carrión y Saldaña al Cega: los primeros pobladores de Santiestevan | `draft` | [2026-12-03_familia-colona-norte-nacimiento-santiestevan-lastras-de-cuellar_27195.md](posts/2026-12-03_familia-colona-norte-nacimiento-santiestevan-lastras-de-cuellar_27195.md) |

@@ -3,20 +3,20 @@ id: 27193
 title: "Los pueblos que desaparecieron para que naciera Lastras de Cuéllar: Salcedón, La Serreta, Santiestevan y El Escobar"
 slug: "origen-lastras-de-cuellar-santiestevan-salcedon-serreta-escobar"
 type: "post"
-status: "draft"
-date: "2026-12-14T18:14:52"
-modified_gmt: "2026-12-14T17:14:52"
-link: "https://www.lastrasdecuellar.net/?p=27193"
+status: "publish"
+date: "2026-12-16T10:50:57"
+modified_gmt: "2026-12-16T09:50:59"
+link: "https://www.lastrasdecuellar.net/origen-lastras-de-cuellar-santiestevan-salcedon-serreta-escobar/"
 featured_media_id: 27190
 builder: "gutenberg/classic"
 categories: ["Historia", "Historia, Oficios & Patrimonio", "Reportajes Especiales"]
 tags: ["despoblados", "El Escobar", "historia", "La Serreta", "Lastras de Cuéllar", "Salcedón", "san esteban", "Santiestevan", "Sexmo de Hontalbilla"]
-excerpt: "Quien pasea sin prisa por el término de Lastras de Cuéllar todavía encuentra huellas de pueblos que hace tiempo desaparecieron de los mapas: una fuente de agua fresca en mitad de un prado, una ermita blanca junto al río, un palacio rodeado de pinos o el nombre antiguo de un pago que siguen repitiend"
+excerpt: "Quien pasea sin prisa por el término de Lastras de Cuéllar todavía encuentra huellas de pueblos que hace tiempo desaparecieron de los mapas: una fuente de agua fresca en mitad de un prado, una ermita junto al río, un palacio rodeado de pinos o el nombre antiguo de un pago que siguen repitiendo los m"
 ---
 
 # Los pueblos que desaparecieron para que naciera Lastras de Cuéllar: Salcedón, La Serreta, Santiestevan y El Escobar
 
-Quien pasea sin prisa por el término de Lastras de Cuéllar todavía encuentra huellas de pueblos que hace tiempo desaparecieron de los mapas: una fuente de agua fresca en mitad de un prado, una ermita blanca junto al río, un palacio rodeado de pinos o el nombre antiguo de un pago que siguen repitiendo los mayores.
+Quien pasea sin prisa por el término de Lastras de Cuéllar todavía encuentra huellas de pueblos que hace tiempo desaparecieron de los mapas: una fuente de agua fresca en mitad de un prado, una ermita junto al río, un palacio rodeado de pinos o el nombre antiguo de un pago que siguen repitiendo los mayores.
 
 En la [primera entrega](/pedro-ansurez-repoblacion-tierra-de-cuellar-alfonso-vi/) vimos cómo la repoblación impulsada por Alfonso VI y el conde Pedro Ansúrez llenó el Sexmo de Hontalbilla de pequeñas aldeas junto al río Cega. Pero aquel mapa aguantó mal el paso de los siglos. De todos los núcleos que existieron en el término actual de Lastras (**Salcedón**, **La Serreta**, **Santiestevan** y el recordado **El Escobar**), solo **La Lastra** llegó entera hasta nuestros días. El resto se fue vaciando poco a poco, golpeado por las fiebres de las zonas húmedas, las malas cosechas y los cotos señoriales.
 
@@ -42,13 +42,13 @@ Hoy cuesta imaginarlo, pero durante siglos el núcleo principal de este término
 
 Su primera mención segura data de 1247, en el reparto de rentas del obispado de Segovia ordenado por el cardenal Gil Torres. Durante la Baja Edad Media y buena parte del siglo XVI creció hasta superar los doscientos habitantes. Tenía tanto peso que en varios documentos del XVI nuestro pueblo aparece subordinado a él bajo la fórmula **«Santiesteban y su anejo La Lastra»**.
 
-El inconveniente estaba en el propio emplazamiento. Las lagunas y los prados encharcados favorecían los mosquitos y las **fiebres tercianas (paludismo)**. Cuando a esas calenturas recurrentes de verano se sumaron las malas cosechas, la presión fiscal y el retroceso demográfico de Castilla en el primer tercio del siglo XVII, San Esteban acabó vaciándose. Los vecinos cerraron sus casas y se fueron a los pueblos de alrededor, llevándose en carros los enseres, las tallas y hasta las campanas que acabaron en la parroquia de Santa María Magdalena, en la Lastra.
+El inconveniente estaba en el propio emplazamiento. Las lagunas y los prados encharcados favorecían los mosquitos y las **fiebres tercianas (paludismo)**. Cuando a esas calenturas recurrentes de verano se sumaron las malas cosechas, la presión fiscal y el retroceso demográfico de Castilla en el primer tercio del siglo XVII, San Esteban acabó vaciándose. Los vecinos fueron cerraron sus casas y se transladaron a los pueblos de alrededor, llevándose en carros los enseres, las tallas y hasta las campanas que acabaron en la parroquia de Santa María Magdalena, en la Lastra.
 
 ![Éxodo de los vecinos de San Esteban hacia el cotarro de La Lastra a principios del siglo XVII](https://www.lastrasdecuellar.net/wp-content/uploads/exodo-san-esteban-hacia-la-lastra-siglo-xvii.jpg)
 
 *En el primer tercio del siglo XVII, las fiebres de los prados bajos y la crisis castellana empujaron a los vecinos de Santiestevan a subir con sus enseres y campanas al cotarro de La Lastra.*
 
-En 1845, Pascual Madoz anotó en su *[Diccionario](/lastras-de-cuellar-en-el-diccionario-madoz/)* que el término incluía *«un despoblado titulado San Esteban»*. Un resto de la torre de su iglesia aguantó en pie hasta mediados del siglo XX; hoy sigue manando la **fuente de San Esteban**, bien conocida por todos en el pueblo.
+En 1845, Pascual Madoz anotó en su *[Diccionario](/lastras-de-cuellar-en-el-diccionario-madoz/)* que el término incluía *«un despoblado titulado San Esteban»*. Un resto de la torre de su iglesia aguantó en pie hasta mediados del siglo XX; hoy sigue manando la **fuente de San Esteban**, y se pueden apreciar los restos de la ermita.
 
 ## El Escobar: lo que recuerda el pueblo y lo que calla el papel
 
@@ -92,3 +92,5 @@ Así, entre la fuente de San Esteban, los pinares de La Serreta y la ermita de S
 - Pascual Madoz, *Diccionario Geográfico-Estadístico-Histórico de España* (1845–1850) — [versión local en el portal](/lastras-de-cuellar-en-el-diccionario-madoz/).
 
 - Aula de Cultura / Asociación de Mujeres: [Historia de Lastras de Cuéllar. Capítulo 1](/historia-de-lastras-de-cuellar-capitulo-1-lastras-y-su-entorno/).
+
+El recorrido por Salcedón, La Serreta, Santiestevan y El Escobar permite reconstruir cómo la despoblación transformó el territorio y concentró a sus habitantes en Lastras de Cuéllar. La memoria de estos asentamientos pervive en caminos, parajes y construcciones religiosas que aún conservan sus nombres. Sus vestigios revelan una historia de abandono y continuidad, marcada por el traslado de familias, cultos y bienes hacia un nuevo centro de vida.
