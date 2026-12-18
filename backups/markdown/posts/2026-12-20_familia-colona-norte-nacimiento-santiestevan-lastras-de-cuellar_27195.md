@@ -3,9 +3,9 @@ id: 27195
 title: "De Carrión y Saldaña al Cega: los primeros pobladores de Santiestevan"
 slug: "familia-colona-norte-nacimiento-santiestevan-lastras-de-cuellar"
 type: "post"
-status: "draft"
-date: "2026-12-03T19:08:22"
-modified_gmt: "2026-12-03T18:08:22"
+status: "future"
+date: "2026-12-20T20:57:12"
+modified_gmt: "2026-12-17T19:57:15"
 link: "https://www.lastrasdecuellar.net/?p=27195"
 featured_media_id: 27185
 builder: "gutenberg/classic"
@@ -16,17 +16,13 @@ excerpt: "Crónica documentada de una familia llegada del norte tras la repoblac
 
 # De Carrión y Saldaña al Cega: los primeros pobladores de Santiestevan
 
-**Crónica documentada de una familia llegada del norte tras la repoblación de Pedro Ansúrez en 1094, desde las primeras chozas junto al manantial hasta la mudanza definitiva al cotarro de La Lastra en el siglo XVII.**
+**Crónica de una familia llegada del norte tras la repoblación de Pedro Ansúrez en 1094, desde las primeras chozas junto al manantial hasta la mudanza definitiva al cotarro de La Lastra en el siglo XVII.**
 
 *Nota del autor: Nuño, Sancha y sus hijos son personajes inventados, pero su viaje desde las tierras de Pedro Ansúrez, los caminos, los oficios, la vida en los prados de Santiestevan y la mudanza final de sus descendientes al cotarro de La Lastra se apoyan en la documentación histórica y la memoria de la Tierra de Cuéllar.*
 
 ---
 
 ## Otoño de 1094: detrás del polvo de Cuéllar
-
-![Familia colona del norte deteniendo su carro de bueyes junto al manantial de San Esteban en otoño de 1094](https://www.lastrasdecuellar.net/wp-content/uploads/familia-colona-norte-manantial-san-esteban-1094.jpg)
-
-*A finales del siglo XI, familias procedentes de Carrión, Saldaña y Tierra de Campos cruzaron el Duero buscando tierra propia y agua limpia en la Tierra de Cuéllar.*
 
 Nuño apretó la coyunda de los bueyes antes de meterse en el vado del Duero y miró atrás por última vez. Dejaba en el norte las tierras pardas de Carrión y Saldaña, donde su padre se había dejado la espalda toda la vida labrando parcelas ajenas. En el carro de ruedas macizas traía lo imprescindible para empezar de nuevo: dos sacos de centeno para simiente, una reja de hierro envuelta en lana vieja, azadas, un caldero de cobre remendado, cuatro pieles curtidas y un arcón de roble donde Sancha guardaba la ropa de abrigo y la sal. Detrás caminaban Martín, el hijo mayor, arreando media docena de ovejas churras, y la pequeña Elvira, pegada a la saya de su madre.
 

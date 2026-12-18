@@ -4,14 +4,14 @@ title: "Los pueblos que desaparecieron para que naciera Lastras de Cuéllar: Sal
 slug: "origen-lastras-de-cuellar-santiestevan-salcedon-serreta-escobar"
 type: "post"
 status: "publish"
-date: "2026-12-16T10:50:57"
-modified_gmt: "2026-12-16T09:50:59"
+date: "2026-12-15T20:57:00"
+modified_gmt: "2026-12-18T08:32:19"
 link: "https://www.lastrasdecuellar.net/origen-lastras-de-cuellar-santiestevan-salcedon-serreta-escobar/"
 featured_media_id: 27190
 builder: "gutenberg/classic"
-categories: ["Historia", "Historia, Oficios & Patrimonio", "Reportajes Especiales"]
+categories: ["Actualidad", "Historia", "Historia, Oficios & Patrimonio", "Reportajes Especiales"]
 tags: ["despoblados", "El Escobar", "historia", "La Serreta", "Lastras de Cuéllar", "Salcedón", "san esteban", "Santiestevan", "Sexmo de Hontalbilla"]
-excerpt: "Quien pasea sin prisa por el término de Lastras de Cuéllar todavía encuentra huellas de pueblos que hace tiempo desaparecieron de los mapas: una fuente de agua fresca en mitad de un prado, una ermita junto al río, un palacio rodeado de pinos o el nombre antiguo de un pago que siguen repitiendo los m"
+excerpt: "Historia de los pueblos desaparecidos en el término de Lastras de Cuéllar tras la repoblación medieval: Salcedón, La Serreta, Santiestevan y El Escobar."
 ---
 
 # Los pueblos que desaparecieron para que naciera Lastras de Cuéllar: Salcedón, La Serreta, Santiestevan y El Escobar

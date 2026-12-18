@@ -5,13 +5,13 @@ slug: "pedro-ansurez-repoblacion-tierra-de-cuellar-alfonso-vi"
 type: "post"
 status: "publish"
 date: "2026-12-13T10:17:05"
-modified_gmt: "2026-12-15T11:00:06"
+modified_gmt: "2026-12-17T18:20:38"
 link: "https://www.lastrasdecuellar.net/pedro-ansurez-repoblacion-tierra-de-cuellar-alfonso-vi/"
 featured_media_id: 27216
 builder: "gutenberg/classic"
 categories: ["Actualidad", "Historia", "Historia, Oficios & Patrimonio", "Reportajes Especiales"]
 tags: ["Alfonso VI", "historia", "Lastras de Cuéllar", "Pedro Ansúrez", "repoblación", "Rio Cega", "Sexmo de Hontalbilla", "Tierra de Cuéllar"]
-excerpt: "Si uno pregunta hoy en cualquier plaza de la provincia de Segovia quién fue el Cid Campeador, casi todo el mundo sabe responder. Si menciona a Alfonso VI, también suena. Pero si saca a colación a Pedro Ansúrez, lo habitual es encontrarse con un encogimiento de hombros. En Valladolid lo tienen muy pr"
+excerpt: "El conde Pedro Ansúrez fue clave en la repoblación de Cuéllar y los pueblos de la Tierra de Pinares y el Sexmo de Hontalbilla a finales del siglo XI."
 ---
 
 # Pedro Ansúrez, el gran olvidado que levantó Cuéllar y puso en marcha los pueblos de la Tierra de Pinares

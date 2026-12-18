@@ -1,5 +1,5 @@
 {
-  "last_sync_utc": "2026-12-16T14:43:40.984000+00:00",
+  "last_sync_utc": "2026-12-18T09:56:33.289504+00:00",
   "pages": {
     "402": {
       "id": 402,
@@ -6618,11 +6618,11 @@
       "id": 27195,
       "title": "De Carrión y Saldaña al Cega: los primeros pobladores de Santiestevan",
       "slug": "familia-colona-norte-nacimiento-santiestevan-lastras-de-cuellar",
-      "status": "draft",
-      "date": "2026-12-03T19:08:22",
-      "modified_gmt": "2026-12-03T18:08:22",
+      "status": "future",
+      "date": "2026-12-20T20:57:12",
+      "modified_gmt": "2026-12-17T19:57:15",
       "link": "https://www.lastrasdecuellar.net/?p=27195",
-      "path": "backups/markdown/posts/2026-12-03_familia-colona-norte-nacimiento-santiestevan-lastras-de-cuellar_27195.md",
+      "path": "backups/markdown/posts/2026-12-20_familia-colona-norte-nacimiento-santiestevan-lastras-de-cuellar_27195.md",
       "elementor_json": null
     },
     "27193": {
@@ -6630,10 +6630,10 @@
       "title": "Los pueblos que desaparecieron para que naciera Lastras de Cuéllar: Salcedón, La Serreta, Santiestevan y El Escobar",
       "slug": "origen-lastras-de-cuellar-santiestevan-salcedon-serreta-escobar",
       "status": "publish",
-      "date": "2026-12-16T10:50:57",
-      "modified_gmt": "2026-12-16T09:50:59",
+      "date": "2026-12-15T20:57:00",
+      "modified_gmt": "2026-12-18T08:32:19",
       "link": "https://www.lastrasdecuellar.net/origen-lastras-de-cuellar-santiestevan-salcedon-serreta-escobar/",
-      "path": "backups/markdown/posts/2026-12-16_origen-lastras-de-cuellar-santiestevan-salcedon-serreta-escobar_27193.md",
+      "path": "backups/markdown/posts/2026-12-15_origen-lastras-de-cuellar-santiestevan-salcedon-serreta-escobar_27193.md",
       "elementor_json": null
     },
     "27191": {
@@ -6642,7 +6642,7 @@
       "slug": "pedro-ansurez-repoblacion-tierra-de-cuellar-alfonso-vi",
       "status": "publish",
       "date": "2026-12-13T10:17:05",
-      "modified_gmt": "2026-12-15T11:00:06",
+      "modified_gmt": "2026-12-17T18:20:38",
       "link": "https://www.lastrasdecuellar.net/pedro-ansurez-repoblacion-tierra-de-cuellar-alfonso-vi/",
       "path": "backups/markdown/posts/2026-12-13_pedro-ansurez-repoblacion-tierra-de-cuellar-alfonso-vi_27191.md",
       "elementor_json": null
