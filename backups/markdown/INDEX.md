@@ -1,7 +1,7 @@
 # 📚 Archivo Maestro de Contenidos en Markdown — Lastras de Cuéllar
 
-- **Última sincronización**: `2026-12-18 09:56:33 UTC`
-- **Total de Páginas respaldadas**: **30**
+- **Última sincronización**: `2026-12-19 09:31:55 UTC`
+- **Total de Páginas respaldadas**: **31**
 - **Total de Entradas (Posts) respaldadas**: **574**
 
 ## 📄 Páginas (`backups/markdown/pages/`)
@@ -13,6 +13,7 @@
 | `11962` | Arquitectura tradicional y Patrimonio \| Lastras de Cuéllar | `publish` | `2026-12-01T09:37` | [la-arquitectura-popular_11962.md](pages/la-arquitectura-popular_11962.md) | [JSON](elementor_json/page_11962_la-arquitectura-popular.json) |
 | `6055` | Ayuntamiento | `publish` | `2026-12-01T09:38` | [ayuntamiento_6055.md](pages/ayuntamiento_6055.md) | [JSON](elementor_json/page_6055_ayuntamiento.json) |
 | `8979` | Cartografía, Lastras en los mapas | `publish` | `2026-11-09T17:43` | [cartografia-lastras-de-cuellar_8979.md](pages/cartografia-lastras-de-cuellar_8979.md) | [JSON](elementor_json/page_8979_cartografia-lastras-de-cuellar.json) |
+| `27231` | Contacto \| Lastras de Cuéllar | `publish` | `2026-12-18T16:48` | [contacto_27231.md](pages/contacto_27231.md) | — |
 | `402` | Cultura y tradiciones | `publish` | `2026-11-21T20:10` | [cultura-y-tradicion_402.md](pages/cultura-y-tradicion_402.md) | [JSON](elementor_json/page_402_cultura-y-tradicion.json) |
 | `26389` | El Proyecto · Valores, Trayectoria y Comunidad de Lastrasdecuellar.net | `publish` | `2026-11-21T20:10` | [el-proyecto_26389.md](pages/el-proyecto_26389.md) | [JSON](elementor_json/page_26389_el-proyecto.json) |
 | `15251` | El río Cega | `publish` | `2026-12-01T09:10` | [el-rio-cega_15251.md](pages/el-rio-cega_15251.md) | [JSON](elementor_json/page_15251_el-rio-cega.json) |

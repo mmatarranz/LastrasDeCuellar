@@ -1,5 +1,5 @@
 {
-  "last_sync_utc": "2026-12-18T09:56:33.289504+00:00",
+  "last_sync_utc": "2026-12-19T09:31:55.426771+00:00",
   "pages": {
     "402": {
       "id": 402,
@@ -330,6 +330,17 @@
       "link": "https://www.lastrasdecuellar.net/oficios-tradicionales-industria-lastras-de-cuellar/",
       "path": "backups/markdown/pages/oficios-tradicionales-industria-lastras-de-cuellar_27078.md",
       "elementor_json": "backups/markdown/elementor_json/page_27078_oficios-tradicionales-industria-lastras-de-cuellar.json"
+    },
+    "27231": {
+      "id": 27231,
+      "title": "Contacto | Lastras de Cuéllar",
+      "slug": "contacto",
+      "status": "publish",
+      "date": "2026-12-18T17:27:35",
+      "modified_gmt": "2026-12-18T16:48:30",
+      "link": "https://www.lastrasdecuellar.net/contacto/",
+      "path": "backups/markdown/pages/contacto_27231.md",
+      "elementor_json": null
     }
   },
   "posts": {
