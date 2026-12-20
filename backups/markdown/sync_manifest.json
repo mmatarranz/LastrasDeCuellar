@@ -1,5 +1,5 @@
 {
-  "last_sync_utc": "2026-12-19T09:31:55.426771+00:00",
+  "last_sync_utc": "2026-12-20T09:39:39.721028+00:00",
   "pages": {
     "402": {
       "id": 402,
@@ -227,7 +227,7 @@
       "slug": "inicio",
       "status": "publish",
       "date": "2026-09-21T11:25:16",
-      "modified_gmt": "2026-11-21T20:10:35",
+      "modified_gmt": "2026-12-19T17:17:06",
       "link": "https://www.lastrasdecuellar.net/",
       "path": "backups/markdown/pages/inicio_26169.md",
       "elementor_json": "backups/markdown/elementor_json/page_26169_inicio.json"
