@@ -1,12 +1,12 @@
 ---
 id: 27195
-title: "De Carrión y Saldaña al Cega: los primeros pobladores de Santiestevan"
+title: "De Carrión y Saldaña a Santiestevan: los primeros y últimos pobladores."
 slug: "familia-colona-norte-nacimiento-santiestevan-lastras-de-cuellar"
 type: "post"
-status: "future"
+status: "publish"
 date: "2026-12-20T20:57:12"
-modified_gmt: "2026-12-17T19:57:15"
-link: "https://www.lastrasdecuellar.net/?p=27195"
+modified_gmt: "2026-12-21T12:51:49"
+link: "https://www.lastrasdecuellar.net/familia-colona-norte-nacimiento-santiestevan-lastras-de-cuellar/"
 featured_media_id: 27185
 builder: "gutenberg/classic"
 categories: ["Historia", "Historia, Oficios & Patrimonio", "Reportajes Especiales"]
@@ -14,7 +14,7 @@ tags: ["historia", "Lastras de Cuéllar", "Pedro Ansúrez", "relato histórico",
 excerpt: "Crónica documentada de una familia llegada del norte tras la repoblación de Pedro Ansúrez en 1094, desde las primeras chozas junto al manantial hasta la mudanza definitiva al cotarro de La Lastra en el siglo XVII."
 ---
 
-# De Carrión y Saldaña al Cega: los primeros pobladores de Santiestevan
+# De Carrión y Saldaña a Santiestevan: los primeros y últimos pobladores.
 
 **Crónica de una familia llegada del norte tras la repoblación de Pedro Ansúrez en 1094, desde las primeras chozas junto al manantial hasta la mudanza definitiva al cotarro de La Lastra en el siglo XVII.**
 
@@ -50,13 +50,13 @@ Cuando en 1112 corrió la noticia de que el viejo conde Pedro Ansúrez, su mujer
 
 La aldea siguió creciendo. En 1247, cuando los enviados del cardenal Gil Torres tasaron las rentas de cada parroquia para la catedral de Segovia, **Santiestevan** ya figuraba como un núcleo consolidado. Tres siglos más tarde, en tiempos de Felipe II, aquel puñado de chozas superaba los doscientos vecinos y encabezaba los papeles oficiales de la zona bajo el nombre de *«Santiesteban y su anejo La Lastra»*.
 
-## Primavera de 1621: la última mudanza
+## Primavera de 1607: la última mudanza
 
 ![Última mudanza desde los prados bajos de Santiestevan hacia el cotarro de La Lastra en 1621](https://www.lastrasdecuellar.net/wp-content/uploads/ultima-mudanza-santiestevan-la-lastra-1621.jpg)
 
 *En el primer tercio del siglo XVII, los últimos vecinos de Santiestevan subieron al cotarro seco de La Lastra dejando atrás la vieja torre en la bruma y el chorro solitario de la fuente.*
 
-Quinientos años después de aquel otoño de 1094, otro carro espera frente a una casa de piedra y adobe junto a la iglesia de San Esteban. El hombre que ata las sogas no se llama Nuño, pero arrastra el mismo cansancio de quienes trabajan la tierra contra corriente.
+Quinientos años después de aquel otoño de 1094, otro carro espera frente a una casa de piedra y adobe junto a la iglesia de San Esteban. El hombre que ata las sogas no se llama Nuño, sino **Sebastián de Yagüe** —junto a su mujer, **Isabel Galindo**, y sus hijas pequeñas, Catalina y María—. Poco después de bautizar a María en **1606** —en el que sería el **último bautizo registrado en la pila de San Esteban**—, decidieron abandonar definitivamente la aldea y subir a La Lastra, cerrando así cinco siglos de historia en los prados bajos.
 
 El pueblo apenas se reconoce. Media calle tiene las puertas clavadas con tablas y la hierba crece entre los cantos. La misma humedad que había atraído a los primeros pobladores acabó pasándoles factura: cada verano, el agua estancada de las lagunas y los arroyos trae las **tercianas**, esas fiebres que tumban a los segadores en julio y se ceban con los críos antes de octubre. Tres malas cosechas seguidas y los impuestos de la Corona han hecho el resto.
 
@@ -65,6 +65,8 @@ Uno tras otro, los de San Esteban han ido cargando sus carros. Dos kilómetros a
 Antes de azuzar a los bueyes, el hombre echa una última mirada a la torre de San Esteban. Pronto bajarán también las campanas y las imágenes rumbo a la parroquia de Santa María Magdalena, en lo alto de La Lastra.
 
 El carro toma el camino de tierra cuesta arriba hacia el cotarro. Abajo, en el silencio del Prado de Abajo, solo queda el mismo ruido que oyeron Sancha y Nuño cinco siglos atrás: el chorro fino y frío de la **fuente de San Esteban** cayendo sobre la piedra.
+
+***Nota documental sobre la veracidad de los datos:** Aunque los nombres de los repobladores del siglo XI (Sancha y Nuño) son una recreación literaria al no conservarse registros parroquiales de esa época, la presencia y el traslado de la familia **De Yagüe – Galindo** están plenamente documentados en los libros sacramentales: ambos apellidos figuran en San Esteban desde la década de 1570, y el matrimonio de **Sebastián de Yagüe** e **Isabel Galindo** protagoniza allí los bautizos de Catalina (1604) y de María (1606, último bautizo de San Esteban, apadrinado por el alcalde Domingo García), para reaparecer en **La Lastra (1616)** bautizando a su hija Juana y dejando descendencia durante más de siglo y medio.*
 
 ---
 
