@@ -5,7 +5,7 @@ slug: "bisontes-en-lastras-de-cuellar"
 type: "post"
 status: "publish"
 date: "2021-05-26T16:43:07"
-modified_gmt: "2026-11-21T13:35:25"
+modified_gmt: "2026-12-23T16:48:37"
 link: "https://www.lastrasdecuellar.net/bisontes-en-lastras-de-cuellar/"
 featured_media_id: 13534
 builder: "gutenberg/classic"
@@ -16,23 +16,23 @@ excerpt: "La reintroducción del bisonte europeo (Bison bonasus) en Lastras de C
 
 # Bisontes europeos en Lastras de Cuéllar, reintroducción del bisonte en la provincia de Segovia
 
-**Lastras de Cuéllar se convierte en un referente de la reintroducción en España de esta imponente especie, desaparecida en la península hace miles de años y que estuvo a punto de extinguirse.**
+**Lastras de Cuéllar se ha convertido en uno de los principales puntos de reintroducción del bisonte europeo (*Bison bonasus*) en España y en el gran referente de esta especie en la provincia de Segovia.** Más de treinta ejemplares viven en semilibertad en las fincas ribereñas del río Cega, en plena Tierra de Pinares.
 
-El pasado 22 de mayo la publicación digital [w](https://www.elsaltodiario.com/biodiversidad/bisonte-europeo-bison-bonasus-vuelto-peninsula)[ww.elsaltodiario.com](https://www.elsaltodiario.com/biodiversidad/bisonte-europeo-bison-bonasus-vuelto-peninsula) reproducía un magnifico reportaje sobre la reintroducción del bisonte europeo en España y su estrecha relación con nuestra localidad.
+## Dónde están los bisontes en Segovia
 
-El artículo relata el empeño personal, alejado del interés de las instituciones oficiales, de varios particulares que a través de diferente iniciativas han conseguido que la familia «hispana» de los bisontes vaya creciendo.
+En el término municipal de Lastras de Cuéllar, los bisontes europeos se reparten entre dos grandes fincas privadas junto al río Cega: la dehesa de [Los Porretales](https://www.lastrasdecuellar.net/los-porretales/) y el [Bosque de La Serreta](https://www.lastrasdecuellar.net/palacio-bosque-la-serreta/). Entre ambas suman más de treinta animales adaptados a un entorno de fresnedas, monte mediterráneo y pinar.
 
-Esta publicación se suma a otra aparecida, el pasado mes de febrero, en el [diario Expansión](https://www.expansion.com/fueradeserie/personajes/2021/02/03/600ea03ce5fdea910b8b4665.html) donde se hacía eco del interés del empresario Venezolano, afincado en España y propietario de la Finca la Serreta, en la cría de estos ejemplares.
+## Cómo llegaron los bisontes a Lastras de Cuéllar
 
-En Lastras de Cuéllar los bisontes han encontrado dos auténticos «paraísos». Las fincas de los porretales y de la Serreta albérgan en total más de treinta ejemplares.
+La llegada de estos ejemplares a la provincia de Segovia fue fruto de iniciativas privadas dedicadas a la recuperación de una especie que desapareció de la península hace miles de años y que estuvo al borde de la extinción en Europa a principios del siglo XX.
 
-**Bisontes en los porretales: **[elsaltodiario.com](https://www.elsaltodiario.com/biodiversidad/bisonte-europeo-bison-bonasus-vuelto-peninsula)
+En mayo de 2021, el medio digital [El Salto Diario](https://www.elsaltodiario.com/biodiversidad/bisonte-europeo-bison-bonasus-vuelto-peninsula) publicó un amplio reportaje sobre el regreso del bisonte europeo a España y su estrecha relación con Lastras de Cuéllar. Meses antes, en febrero de 2021, el diario [Expansión](https://www.expansion.com/fueradeserie/personajes/2021/02/03/600ea03ce5fdea910b8b4665.html) también recogió el proyecto de cría impulsado en la finca de La Serreta.
 
-**Bisontes en la Serreta** [Expansión.com](https://www.expansion.com/fueradeserie/personajes/2021/02/03/600ea03ce5fdea910b8b4665.html)
+**Reportajes de referencia:** [Bisontes en Los Porretales (El Salto)](https://www.elsaltodiario.com/biodiversidad/bisonte-europeo-bison-bonasus-vuelto-peninsula) · [Bisontes en La Serreta (Expansión)](https://www.expansion.com/fueradeserie/personajes/2021/02/03/600ea03ce5fdea910b8b4665.html)
 
 ---
 
-### Claves sobre el bisonte europeo en Lastras de Cuéllar (Segovia)
+## Claves sobre el bisonte europeo en Lastras de Cuéllar
 
 - **Especie:** Bisonte europeo (*Bison bonasus*), el mayor mamífero terrestre de Europa, catalogado como especie amenazada en recuperación.
 
@@ -42,7 +42,13 @@ En Lastras de Cuéllar los bisontes han encontrado dos auténticos «paraísos»
 
 - **Función ecológica:** Desbroce natural del sotobosque, prevención de incendios forestales y fomento de la biodiversidad en la cuenca del río Cega.
 
-### Preguntas frecuentes sobre los bisontes en Segovia
+## Preguntas frecuentes sobre los bisontes en Segovia
 
 **¿Dónde hay bisontes europeos en la provincia de Segovia?**
-En el término municipal de Lastras de Cuéllar (Segovia), donde las fincas de Los Porretales y del Bosque de la Serreta, junto a la ribera del río Cega, albergan más de treinta ejemplares de bisonte europeo (*Bison bonasus*) dentro de proyectos de conservación de la especie en España.
+En el término municipal de Lastras de Cuéllar (Segovia), en las fincas de Los Porretales y del Bosque de La Serreta, junto a la ribera del río Cega.
+
+**¿Se pueden visitar los bisontes en Lastras de Cuéllar?**
+Los ejemplares viven en fincas privadas con acceso restringido para garantizar su tranquilidad y conservación, por lo que no es un recinto de acceso libre. Antes de desplazarse, conviene comprobar si existe alguna visita concertada o actividad organizada en la zona.
+
+**¿Por qué se reintrodujo el bisonte europeo en Tierra de Pinares?**
+Por su papel como herbívoro de gran porte: al ramonear y abrir claros en el monte, reduce la maleza seca, ayuda a prevenir incendios y favorece la recuperación de pastos y fauna local.

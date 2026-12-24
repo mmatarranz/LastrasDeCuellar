@@ -5,7 +5,7 @@ slug: "servicios-publicos"
 type: "post"
 status: "publish"
 date: "2019-04-29T16:52:24"
-modified_gmt: "2026-11-21T13:38:53"
+modified_gmt: "2026-12-23T16:48:39"
 link: "https://www.lastrasdecuellar.net/servicios-publicos/"
 featured_media_id: 15775
 builder: "gutenberg/classic"
@@ -17,6 +17,8 @@ excerpt: "Al amanecer del 28 de septiembre de 1810 se reunieron en Concejo los v
 # Igualas, servicios públicos y la Sociedad de Socorros Mutuos en Lastras
 
 *Félix Martín Galicia y Santos López de las Heras*
+
+**¿Qué era la iguala médica?** En los pueblos de Segovia, la iguala era el contrato anual mediante el cual las familias pagaban una cuota fija (en dinero o en especie, como fanegas de trigo) al médico, cirujano o practicante para tener asegurada la asistencia sanitaria durante todo el año. En Lastras de Cuéllar este sistema funcionó desde al menos el siglo XIX y fue desapareciendo en la segunda mitad del siglo XX con la implantación generalizada de la Seguridad Social.
 
 Al amanecer del 28 de septiembre de 1810 se reunieron en Concejo los vecinos de la Lastra de Cuellar como era costumbre y como dice el libro de acuerdos, “murien*do la noche de antes y a son de campana tañida”* con el objeto de contratar como cirujano a Francisco Mellado de la Repera. El cirujano se obligó a visitar a los enfermos siempre que fuera avisado y a curarlos en caso necesario. Como sueldo se le da una fanega de trigo, limpio, seco y de buena calidad por cada vecino, esto es, por cada unidad familiar. Las viudas aportarán media fanega. Cada menor que *“que ande sirviendo”*, un celemín de centeno. Los menores que viven con sus padres pagarán un celemín por todos los hijos que tengan. El contrato tiene una duración de ocho años, aunque no se cumplirá ya que Francisco morirá tres años más tarde. Este será uno de los asuntos más importantes de los que se ocupará el Concejo ese año.
 

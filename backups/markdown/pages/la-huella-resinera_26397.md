@@ -5,11 +5,11 @@ slug: "la-huella-resinera"
 type: "page"
 status: "publish"
 date: "2026-11-03T22:54:11"
-modified_gmt: "2026-11-21T20:34:47"
+modified_gmt: "2026-12-23T17:45:59"
 link: "https://www.lastrasdecuellar.net/la-huella-resinera/"
 featured_media_id: 0
 builder: "elementor"
-excerpt: "Página en construcción…"
+excerpt: "Monográfico sobre la huella resinera en Lastras de Cuéllar (Segovia): el oficio tradicional del pinar, herramientas del resinero, hornos pegueros y fábricas de resina."
 ---
 
 # La Huella Resinera y Oficios Tradicionales | Lastras de Cuéllar

@@ -5,10 +5,11 @@ slug: "alfareros-y-tejeros-lastras-de-cuellar"
 type: "page"
 status: "publish"
 date: "2026-11-08T20:25:40"
-modified_gmt: "2026-11-21T20:34:55"
+modified_gmt: "2026-12-23T17:46:02"
 link: "https://www.lastrasdecuellar.net/alfareros-y-tejeros-lastras-de-cuellar/"
 featured_media_id: 0
 builder: "elementor"
+excerpt: "Historia de los alfareros y tejeros en Lastras de Cuéllar (Segovia): barreros de Los Terreros, tejeras comunales, hornos y tradición del barro desde el siglo XVI."
 ---
 
 # Alfareros y Tejeros de Lastras de Cuéllar: Historia, Barro y Fuego

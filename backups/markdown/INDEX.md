@@ -1,6 +1,6 @@
 # 📚 Archivo Maestro de Contenidos en Markdown — Lastras de Cuéllar
 
-- **Última sincronización**: `2026-12-22 10:37:53 UTC`
+- **Última sincronización**: `2026-12-24 10:48:06 UTC`
 - **Total de Páginas respaldadas**: **31**
 - **Total de Entradas (Posts) respaldadas**: **574**
 
@@ -9,7 +9,7 @@
 | ID | Título | Estado | Última Modificación (GMT) | Archivo Markdown | JSON Elementor |
 |---:|---|---|---|---|---|
 | `21704` | Actualidad de Lastras de Cuéllar \| Gaceta y Noticias | `publish` | `2026-11-12T09:07` | [actualidad_21704.md](pages/actualidad_21704.md) | [JSON](elementor_json/page_21704_actualidad.json) |
-| `26499` | Alfareros y Tejeros de Lastras de Cuéllar: Historia, Barro y Fuego | `publish` | `2026-11-21T20:34` | [alfareros-y-tejeros-lastras-de-cuellar_26499.md](pages/alfareros-y-tejeros-lastras-de-cuellar_26499.md) | [JSON](elementor_json/page_26499_alfareros-y-tejeros-lastras-de-cuellar.json) |
+| `26499` | Alfareros y Tejeros de Lastras de Cuéllar: Historia, Barro y Fuego | `publish` | `2026-12-23T17:46` | [alfareros-y-tejeros-lastras-de-cuellar_26499.md](pages/alfareros-y-tejeros-lastras-de-cuellar_26499.md) | [JSON](elementor_json/page_26499_alfareros-y-tejeros-lastras-de-cuellar.json) |
 | `11962` | Arquitectura tradicional y Patrimonio \| Lastras de Cuéllar | `publish` | `2026-12-01T09:37` | [la-arquitectura-popular_11962.md](pages/la-arquitectura-popular_11962.md) | [JSON](elementor_json/page_11962_la-arquitectura-popular.json) |
 | `6055` | Ayuntamiento | `publish` | `2026-12-01T09:38` | [ayuntamiento_6055.md](pages/ayuntamiento_6055.md) | [JSON](elementor_json/page_6055_ayuntamiento.json) |
 | `8979` | Cartografía, Lastras en los mapas | `publish` | `2026-11-09T17:43` | [cartografia-lastras-de-cuellar_8979.md](pages/cartografia-lastras-de-cuellar_8979.md) | [JSON](elementor_json/page_8979_cartografia-lastras-de-cuellar.json) |
@@ -22,7 +22,7 @@
 | `26530` | inicio | `draft` | `2026-11-09T18:02` | [lastras-de-cuellar_26530.md](pages/lastras-de-cuellar_26530.md) | [JSON](elementor_json/page_26530_lastras-de-cuellar.json) |
 | `26507` | Inicio Compacto (Versión de Prueba) | `draft` | `2026-11-09T13:12` | [inicio-compacto-prueba_26507.md](pages/inicio-compacto-prueba_26507.md) | [JSON](elementor_json/page_26507_inicio-compacto-prueba.json) |
 | `17189` | La carretera, un recorrido histórico por la carretera de San Ildefonso a Peñafiel y Yanguas a Peñafiel | `publish` | `2026-12-01T09:04` | [la-carretera_17189.md](pages/la-carretera_17189.md) | [JSON](elementor_json/page_17189_la-carretera.json) |
-| `26397` | La Huella Resinera y Oficios Tradicionales \| Lastras de Cuéllar | `publish` | `2026-11-21T20:34` | [la-huella-resinera_26397.md](pages/la-huella-resinera_26397.md) | [JSON](elementor_json/page_26397_la-huella-resinera.json) |
+| `26397` | La Huella Resinera y Oficios Tradicionales \| Lastras de Cuéllar | `publish` | `2026-12-23T17:45` | [la-huella-resinera_26397.md](pages/la-huella-resinera_26397.md) | [JSON](elementor_json/page_26397_la-huella-resinera.json) |
 | `11397` | Lagunas de Lastras de Cuéllar | `publish` | `2026-12-01T09:11` | [lagunas-de-lastras-de-cuellar_11397.md](pages/lagunas-de-lastras-de-cuellar_11397.md) | [JSON](elementor_json/page_11397_lagunas-de-lastras-de-cuellar.json) |
 | `26169` | Lastras de Cuéllar \| Actualidad, Historia y Patrimonio | `publish` | `2026-12-19T17:17` | [inicio_26169.md](pages/inicio_26169.md) | [JSON](elementor_json/page_26169_inicio.json) |
 | `11511` | Lastras potable ya | `publish` | `2026-12-01T09:37` | [lastras-potable-ya_11511.md](pages/lastras-potable-ya_11511.md) | [JSON](elementor_json/page_11511_lastras-potable-ya.json) |
@@ -114,7 +114,7 @@
 | `2025-07-01` | `24568` | ¡Ven a la Marcha Nórdica Nocturna en Lastras de Cuéllar! | `publish` | [2025-07-01_ven-a-la-marcha-nordica-nocturna-en-lastras-de-cuellar_24568.md](posts/2025-07-01_ven-a-la-marcha-nordica-nocturna-en-lastras-de-cuellar_24568.md) |
 | `2025-06-20` | `24429` | Premio periodismo medioambiental | `publish` | [2025-06-20_premio-periodismo-medioambiental_24429.md](posts/2025-06-20_premio-periodismo-medioambiental_24429.md) |
 | `2025-06-11` | `24254` | Romería de Lastras, 1927 | `publish` | [2025-06-11_romeria-lastras-1927_24254.md](posts/2025-06-11_romeria-lastras-1927_24254.md) |
-| `2025-06-04` | `24180` | El Camping El Calonge da la bienvenida al verano con la apertura escalonada de sus instalaciones | `publish` | [2025-06-04_camping-el-calonge-temporada-2025_24180.md](posts/2025-06-04_camping-el-calonge-temporada-2025_24180.md) |
+| `2025-06-04` | `24180` | Camping El Calonge en Lastras de Cuéllar: instalaciones, entorno y reservas | `publish` | [2025-06-04_camping-el-calonge-temporada-2025_24180.md](posts/2025-06-04_camping-el-calonge-temporada-2025_24180.md) |
 | `2025-06-01` | `24166` | Ignacio Sanz presenta"Memoria de Lastras", un homenaje literario a su pueblo natal. | `publish` | [2025-06-01_ignacio-sanz-memoria-de-lastras_24166.md](posts/2025-06-01_ignacio-sanz-memoria-de-lastras_24166.md) |
 | `2025-06-01` | `24163` | Vuelve el campamento de verano a Lastras de Cuéllar | `publish` | [2025-06-01_vuelve-el-campamento-de-verano-a-lastras-de-cuellar_24163.md](posts/2025-06-01_vuelve-el-campamento-de-verano-a-lastras-de-cuellar_24163.md) |
 | `2025-05-25` | `24147` | Romería 2025 | `publish` | [2025-05-25_romeria-2025_24147.md](posts/2025-05-25_romeria-2025_24147.md) |

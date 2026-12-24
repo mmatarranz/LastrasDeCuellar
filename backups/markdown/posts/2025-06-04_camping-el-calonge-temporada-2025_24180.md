@@ -1,35 +1,38 @@
 ---
 id: 24180
-title: "El Camping El Calonge da la bienvenida al verano con la apertura escalonada de sus instalaciones"
+title: "Camping El Calonge en Lastras de Cuéllar: instalaciones, entorno y reservas"
 slug: "camping-el-calonge-temporada-2025"
 type: "post"
 status: "publish"
 date: "2025-06-04T12:03:27"
-modified_gmt: "2026-11-15T18:25:17"
+modified_gmt: "2026-12-23T17:02:21"
 link: "https://www.lastrasdecuellar.net/camping-el-calonge-temporada-2025/"
 featured_media_id: 24184
 builder: "gutenberg/classic"
 categories: ["Actualidad"]
 tags: ["camping"]
-excerpt: "Lastras de Cuéllar (Segovia), junio de 2025 – El Camping El Calonge, situado en el corazón de la naturaleza segoviana, anuncia la apertura progresiva de sus instalaciones para la temporada de verano, invitando a vecinos, visitantes y amantes del camping a disfrutar de un entorno único en plena Tierr"
+excerpt: "El Camping El Calonge está situado en el pinar de Lastras de Cuéllar (Segovia), en plena Tierra de Pinares. Es el principal alojamiento de acampada del municipio y abre cada año en temporada de primavera y verano para campistas, caravanas y visitantes de la comarca. Instalaciones y servicios del Cam"
 ---
 
-# El Camping El Calonge da la bienvenida al verano con la apertura escalonada de sus instalaciones
+# Camping El Calonge en Lastras de Cuéllar: instalaciones, entorno y reservas
 
-*Lastras de Cuéllar (Segovia), junio de 2025* – [El Camping El Calonge](https://campingelcalonge.es), situado en el corazón de la naturaleza segoviana, anuncia la apertura progresiva de sus instalaciones para la temporada de verano, invitando a vecinos, visitantes y amantes del camping a disfrutar de un entorno único en plena Tierra de Pinares.
+El [Camping El Calonge](https://www.campingelcalonge.es) está situado en el pinar de Lastras de Cuéllar (Segovia), en plena Tierra de Pinares. Es el principal alojamiento de acampada del municipio y abre cada año en temporada de primavera y verano para campistas, caravanas y visitantes de la comarca.
 
-- **Desde el 30 de mayo**, ya está abierta la **zona de acampada**, lista para acoger a campistas y caravanas en un espacio tranquilo y rodeado de naturaleza.
+## Instalaciones y servicios del Camping El Calonge
 
-- **El 13 de junio** abrirá sus puertas el **bar del camping**, un punto de encuentro perfecto para refrescarse, relajarse y disfrutar de un ambiente familiar.
+- **Zona de acampada y caravanas:** parcelas amplias entre pinos en un entorno tranquilo, a pocos minutos del casco urbano de Lastras de Cuéllar.
 
-- **El 21 de junio**, coincidiendo con la llegada oficial del verano, se inaugurará la **piscina** y el **restaurante**, ofreciendo a los visitantes un espacio ideal para el ocio y la buena gastronomía local.
+- **Piscina de verano:** operativa durante los meses estivales para campistas y visitantes.
 
-Desde la dirección del camping se invita a todos a descubrir o redescubrir este rincón de Segovia, perfecto para desconectar del estrés, conectar con el entorno natural y compartir momentos inolvidables.
+- **Bar y restaurante:** servicio de comidas, bebidas y terraza en ambiente familiar durante la temporada de apertura.
 
-Para más información, reservas o consultas, puedes seguirnos en nuestras redes sociales o visitar nuestra web oficial.
+## Entorno y qué ver cerca
 
-**Contacto prensa:**
-Camping El Calonge
+Desde el camping se accede fácilmente a los caminos de [Lastras de Cuéllar y su entorno natural](https://www.lastrasdecuellar.net/reportajes-especiales/lastras-de-cuellar-y-su-entorno/), las lagunas de Tierra de Pinares y la ribera del río Cega.
 
-[www.campingelcalonge.es](https://www.campingelcalonge.es)
-[info@campingelcalonge.es]
+## Contacto, horarios y reservas
+
+Las fechas exactas de apertura de cada temporada (zona de acampada, bar, piscina y restaurante) se actualizan en la web oficial del camping:
+
+**Web oficial:** [www.campingelcalonge.es](https://www.campingelcalonge.es)
+**Correo electrónico:** info@campingelcalonge.es
