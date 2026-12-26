@@ -1,8 +1,8 @@
 # 📚 Archivo Maestro de Contenidos en Markdown — Lastras de Cuéllar
 
-- **Última sincronización**: `2026-12-24 10:48:06 UTC`
-- **Total de Páginas respaldadas**: **31**
-- **Total de Entradas (Posts) respaldadas**: **574**
+- **Última sincronización**: `2026-12-26 10:28:50 UTC`
+- **Total de Páginas respaldadas**: **32**
+- **Total de Entradas (Posts) respaldadas**: **575**
 
 ## 📄 Páginas (`backups/markdown/pages/`)
 
@@ -21,6 +21,7 @@
 | `9069` | Historia de un pueblo y sus gentes | `publish` | `2026-12-01T09:40` | [historia-de-un-pueblo-y-sus-gentes_9069.md](pages/historia-de-un-pueblo-y-sus-gentes_9069.md) | [JSON](elementor_json/page_9069_historia-de-un-pueblo-y-sus-gentes.json) |
 | `26530` | inicio | `draft` | `2026-11-09T18:02` | [lastras-de-cuellar_26530.md](pages/lastras-de-cuellar_26530.md) | [JSON](elementor_json/page_26530_lastras-de-cuellar.json) |
 | `26507` | Inicio Compacto (Versión de Prueba) | `draft` | `2026-11-09T13:12` | [inicio-compacto-prueba_26507.md](pages/inicio-compacto-prueba_26507.md) | [JSON](elementor_json/page_26507_inicio-compacto-prueba.json) |
+| `27262` | Inicio · Amanecer en el pinar (Prueba 2026) | `draft` | `2026-12-25T19:19` | [inicio-amanecer-prueba_27262.md](pages/inicio-amanecer-prueba_27262.md) | [JSON](elementor_json/page_27262_inicio-amanecer-prueba.json) |
 | `17189` | La carretera, un recorrido histórico por la carretera de San Ildefonso a Peñafiel y Yanguas a Peñafiel | `publish` | `2026-12-01T09:04` | [la-carretera_17189.md](pages/la-carretera_17189.md) | [JSON](elementor_json/page_17189_la-carretera.json) |
 | `26397` | La Huella Resinera y Oficios Tradicionales \| Lastras de Cuéllar | `publish` | `2026-12-23T17:45` | [la-huella-resinera_26397.md](pages/la-huella-resinera_26397.md) | [JSON](elementor_json/page_26397_la-huella-resinera.json) |
 | `11397` | Lagunas de Lastras de Cuéllar | `publish` | `2026-12-01T09:11` | [lagunas-de-lastras-de-cuellar_11397.md](pages/lagunas-de-lastras-de-cuellar_11397.md) | [JSON](elementor_json/page_11397_lagunas-de-lastras-de-cuellar.json) |
@@ -44,6 +45,7 @@
 
 | Fecha | ID | Título | Estado | Archivo Markdown |
 |---|---:|---|---|---|
+| `2026-12-25` | `27267` | Médicos, botica y sanidad en la historia de Lastras de Cuéllar | `draft` | [2026-12-25_medicos-botica-y-salud-publica-en-lastras-de-cuellar_27267.md](posts/2026-12-25_medicos-botica-y-salud-publica-en-lastras-de-cuellar_27267.md) |
 | `2026-12-20` | `27195` | De Carrión y Saldaña a Santiestevan: los primeros y últimos pobladores. | `publish` | [2026-12-20_familia-colona-norte-nacimiento-santiestevan-lastras-de-cuellar_27195.md](posts/2026-12-20_familia-colona-norte-nacimiento-santiestevan-lastras-de-cuellar_27195.md) |
 | `2026-12-15` | `27193` | Los pueblos que desaparecieron para que naciera Lastras de Cuéllar: Salcedón, La Serreta, Santiestevan y El Escobar | `publish` | [2026-12-15_origen-lastras-de-cuellar-santiestevan-salcedon-serreta-escobar_27193.md](posts/2026-12-15_origen-lastras-de-cuellar-santiestevan-salcedon-serreta-escobar_27193.md) |
 | `2026-12-13` | `27191` | Pedro Ansúrez, el gran olvidado que levantó Cuéllar y puso en marcha los pueblos de la Tierra de Pinares | `publish` | [2026-12-13_pedro-ansurez-repoblacion-tierra-de-cuellar-alfonso-vi_27191.md](posts/2026-12-13_pedro-ansurez-repoblacion-tierra-de-cuellar-alfonso-vi_27191.md) |

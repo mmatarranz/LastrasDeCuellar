@@ -1,5 +1,5 @@
 {
-  "last_sync_utc": "2026-12-24T10:48:06.221063+00:00",
+  "last_sync_utc": "2026-12-26T10:28:50.630268+00:00",
   "pages": {
     "402": {
       "id": 402,
@@ -341,6 +341,17 @@
       "link": "https://www.lastrasdecuellar.net/contacto/",
       "path": "backups/markdown/pages/contacto_27231.md",
       "elementor_json": null
+    },
+    "27262": {
+      "id": 27262,
+      "title": "Inicio · Amanecer en el pinar (Prueba 2026)",
+      "slug": "inicio-amanecer-prueba",
+      "status": "draft",
+      "date": "2026-12-25T20:19:40",
+      "modified_gmt": "2026-12-25T19:19:40",
+      "link": "https://www.lastrasdecuellar.net/?page_id=27262",
+      "path": "backups/markdown/pages/inicio-amanecer-prueba_27262.md",
+      "elementor_json": "backups/markdown/elementor_json/page_27262_inicio-amanecer-prueba.json"
     }
   },
   "posts": {
@@ -6656,6 +6667,17 @@
       "modified_gmt": "2026-12-17T18:20:38",
       "link": "https://www.lastrasdecuellar.net/pedro-ansurez-repoblacion-tierra-de-cuellar-alfonso-vi/",
       "path": "backups/markdown/posts/2026-12-13_pedro-ansurez-repoblacion-tierra-de-cuellar-alfonso-vi_27191.md",
+      "elementor_json": null
+    },
+    "27267": {
+      "id": 27267,
+      "title": "Médicos, botica y sanidad en la historia de Lastras de Cuéllar",
+      "slug": "medicos-botica-y-salud-publica-en-lastras-de-cuellar",
+      "status": "draft",
+      "date": "2026-12-25T20:16:47",
+      "modified_gmt": "2026-12-25T19:16:47",
+      "link": "https://www.lastrasdecuellar.net/?p=27267",
+      "path": "backups/markdown/posts/2026-12-25_medicos-botica-y-salud-publica-en-lastras-de-cuellar_27267.md",
       "elementor_json": null
     }
   }
