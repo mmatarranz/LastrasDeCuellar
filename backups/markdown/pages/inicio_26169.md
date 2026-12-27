@@ -3,10 +3,10 @@ id: 26169
 title: "Lastras de Cuéllar | Actualidad, Historia y Patrimonio"
 slug: "inicio"
 type: "page"
-status: "publish"
+status: "draft"
 date: "2026-09-21T11:25:16"
-modified_gmt: "2026-12-19T17:17:06"
-link: "https://www.lastrasdecuellar.net/"
+modified_gmt: "2026-12-26T17:20:10"
+link: "https://www.lastrasdecuellar.net/?page_id=26169"
 featured_media_id: 26509
 builder: "elementor"
 excerpt: "Lastras de Cuéllar TIERRA DE PINARES • SEGOVIA Inicio Historia Naturaleza Cultura Personajes Actualidad Vídeos Galería Colaborar MENÚ PRINCIPAL ✕ 🏛️ Inicio 📜 Historia y Archivo 🌲 Naturaleza y Rutas 🍷 Cultura y Tradición 👥 Personajes Ilustres 📰 Actualidad 🎬 Vídeos 📸 Galería de Fotos 🤝 Colaborar con e"

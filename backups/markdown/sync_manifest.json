@@ -1,5 +1,5 @@
 {
-  "last_sync_utc": "2026-12-26T10:28:50.630268+00:00",
+  "last_sync_utc": "2026-12-27T10:37:34.303035+00:00",
   "pages": {
     "402": {
       "id": 402,
@@ -7,7 +7,7 @@
       "slug": "cultura-y-tradicion",
       "status": "publish",
       "date": "2008-08-08T23:32:45",
-      "modified_gmt": "2026-11-21T20:10:51",
+      "modified_gmt": "2026-12-26T20:03:55",
       "link": "https://www.lastrasdecuellar.net/lastras-de-cuellar/cultura-y-tradicion/",
       "path": "backups/markdown/pages/cultura-y-tradicion_402.md",
       "elementor_json": "backups/markdown/elementor_json/page_402_cultura-y-tradicion.json"
@@ -18,7 +18,7 @@
       "slug": "lastras-de-cuellar-y-su-entorno",
       "status": "publish",
       "date": "2008-08-12T16:50:48",
-      "modified_gmt": "2026-11-21T20:10:50",
+      "modified_gmt": "2026-12-26T20:03:52",
       "link": "https://www.lastrasdecuellar.net/lastras-de-cuellar/lastras-de-cuellar-y-su-entorno/",
       "path": "backups/markdown/pages/lastras-de-cuellar-y-su-entorno_392.md",
       "elementor_json": "backups/markdown/elementor_json/page_392_lastras-de-cuellar-y-su-entorno.json"
@@ -29,7 +29,7 @@
       "slug": "historia-de-lastras-de-cuellar",
       "status": "publish",
       "date": "2018-04-15T14:31:10",
-      "modified_gmt": "2026-12-01T09:35:31",
+      "modified_gmt": "2026-12-26T20:03:50",
       "link": "https://www.lastrasdecuellar.net/lastras-de-cuellar/historia-de-lastras-de-cuellar/",
       "path": "backups/markdown/pages/historia-de-lastras-de-cuellar_5459.md",
       "elementor_json": "backups/markdown/elementor_json/page_5459_historia-de-lastras-de-cuellar.json"
@@ -139,7 +139,7 @@
       "slug": "la-huella-resinera",
       "status": "publish",
       "date": "2026-11-03T22:54:11",
-      "modified_gmt": "2026-12-23T17:45:59",
+      "modified_gmt": "2026-12-26T19:54:02",
       "link": "https://www.lastrasdecuellar.net/la-huella-resinera/",
       "path": "backups/markdown/pages/la-huella-resinera_26397.md",
       "elementor_json": "backups/markdown/elementor_json/page_26397_la-huella-resinera.json"
@@ -150,7 +150,7 @@
       "slug": "el-proyecto",
       "status": "publish",
       "date": "2026-11-03T21:53:30",
-      "modified_gmt": "2026-11-21T20:10:44",
+      "modified_gmt": "2026-12-26T20:03:47",
       "link": "https://www.lastrasdecuellar.net/el-proyecto/",
       "path": "backups/markdown/pages/el-proyecto_26389.md",
       "elementor_json": "backups/markdown/elementor_json/page_26389_el-proyecto.json"
@@ -194,7 +194,7 @@
       "slug": "reportajes-especiales",
       "status": "publish",
       "date": "2021-10-21T22:58:41",
-      "modified_gmt": "2026-11-21T20:10:45",
+      "modified_gmt": "2026-12-26T20:03:58",
       "link": "https://www.lastrasdecuellar.net/reportajes-especiales/",
       "path": "backups/markdown/pages/reportajes-especiales_15218.md",
       "elementor_json": "backups/markdown/elementor_json/page_15218_reportajes-especiales.json"
@@ -205,7 +205,7 @@
       "slug": "alfareros-y-tejeros-lastras-de-cuellar",
       "status": "publish",
       "date": "2026-11-08T20:25:40",
-      "modified_gmt": "2026-12-23T17:46:02",
+      "modified_gmt": "2026-12-26T20:10:37",
       "link": "https://www.lastrasdecuellar.net/alfareros-y-tejeros-lastras-de-cuellar/",
       "path": "backups/markdown/pages/alfareros-y-tejeros-lastras-de-cuellar_26499.md",
       "elementor_json": "backups/markdown/elementor_json/page_26499_alfareros-y-tejeros-lastras-de-cuellar.json"
@@ -216,7 +216,7 @@
       "slug": "la-arquitectura-popular",
       "status": "publish",
       "date": "2021-09-14T12:12:43",
-      "modified_gmt": "2026-12-01T09:37:04",
+      "modified_gmt": "2026-12-26T20:10:35",
       "link": "https://www.lastrasdecuellar.net/reportajes-especiales/la-arquitectura-popular/",
       "path": "backups/markdown/pages/la-arquitectura-popular_11962.md",
       "elementor_json": "backups/markdown/elementor_json/page_11962_la-arquitectura-popular.json"
@@ -225,10 +225,10 @@
       "id": 26169,
       "title": "Lastras de Cuéllar | Actualidad, Historia y Patrimonio",
       "slug": "inicio",
-      "status": "publish",
+      "status": "draft",
       "date": "2026-09-21T11:25:16",
-      "modified_gmt": "2026-12-19T17:17:06",
-      "link": "https://www.lastrasdecuellar.net/",
+      "modified_gmt": "2026-12-26T17:20:10",
+      "link": "https://www.lastrasdecuellar.net/?page_id=26169",
       "path": "backups/markdown/pages/inicio_26169.md",
       "elementor_json": "backups/markdown/elementor_json/page_26169_inicio.json"
     },
@@ -326,7 +326,7 @@
       "slug": "oficios-tradicionales-industria-lastras-de-cuellar",
       "status": "publish",
       "date": "2026-11-21T21:02:34",
-      "modified_gmt": "2026-12-01T09:36:35",
+      "modified_gmt": "2026-12-26T20:10:40",
       "link": "https://www.lastrasdecuellar.net/oficios-tradicionales-industria-lastras-de-cuellar/",
       "path": "backups/markdown/pages/oficios-tradicionales-industria-lastras-de-cuellar_27078.md",
       "elementor_json": "backups/markdown/elementor_json/page_27078_oficios-tradicionales-industria-lastras-de-cuellar.json"
@@ -344,14 +344,14 @@
     },
     "27262": {
       "id": 27262,
-      "title": "Inicio · Amanecer en el pinar (Prueba 2026)",
-      "slug": "inicio-amanecer-prueba",
-      "status": "draft",
-      "date": "2026-12-25T20:19:40",
-      "modified_gmt": "2026-12-25T19:19:40",
-      "link": "https://www.lastrasdecuellar.net/?page_id=27262",
-      "path": "backups/markdown/pages/inicio-amanecer-prueba_27262.md",
-      "elementor_json": "backups/markdown/elementor_json/page_27262_inicio-amanecer-prueba.json"
+      "title": "Lastras de Cuéllar | Actualidad, Historia y Patrimonio",
+      "slug": "inicio-2026",
+      "status": "publish",
+      "date": "2026-12-26T17:33:48",
+      "modified_gmt": "2026-12-26T16:33:48",
+      "link": "https://www.lastrasdecuellar.net/",
+      "path": "backups/markdown/pages/inicio-2026_27262.md",
+      "elementor_json": "backups/markdown/elementor_json/page_27262_inicio-2026.json"
     }
   },
   "posts": {

@@ -5,7 +5,7 @@ slug: "historia-de-lastras-de-cuellar"
 type: "page"
 status: "publish"
 date: "2018-04-15T14:31:10"
-modified_gmt: "2026-12-01T09:35:31"
+modified_gmt: "2026-12-26T20:03:50"
 link: "https://www.lastrasdecuellar.net/lastras-de-cuellar/historia-de-lastras-de-cuellar/"
 featured_media_id: 14870
 builder: "elementor"
@@ -392,33 +392,3 @@ Homenaje a los mayores, maestros, resineros, cacharreros y vecinos que forjaron 
 El Archivo Digital de Lastras de Cuéllar se enriquece gracias a la generosidad de los vecinos y familias de la comarca. Si posees material fotográfico o testimonios familiares que ayuden a preservar la memoria colectiva del pueblo, contáctanos para su digitalización y custodia.
 
  [Colaborar con el Archivo Histórico →](https://www.lastrasdecuellar.net/colabora/)
-
-![Escudo Oficial de Lastras de Cuéllar](https://www.lastrasdecuellar.net/wp-content/uploads/cropped-escudo-lastras-sin-fondo.png)
-
-### Lastras de Cuéllar
-
-PORTAL PATRIMONIAL & CULTURAL
-
-Portal independiente de divulgación histórica, etnográfica, natural y cultural sobre la villa de Lastras de Cuéllar en la comarca de Tierra de Pinares segoviana.
-
- Síguenos en redes
-
-#### Secciones
-
- [ Inicio ](https://www.lastrasdecuellar.net/) [ Crónica Histórica ](https://www.lastrasdecuellar.net/lastras-de-cuellar/historia-de-lastras-de-cuellar/) [ Naturaleza ](https://www.lastrasdecuellar.net/lastras-de-cuellar/lastras-de-cuellar-y-su-entorno/) [ Cultura & Tradiciones ](https://www.lastrasdecuellar.net/lastras-de-cuellar/cultura-y-tradicion/) [ Actualidad & Crónicas ](https://www.lastrasdecuellar.net/lastras-de-cuellar/actualidad/) [ El Proyecto ](https://www.lastrasdecuellar.net/el-proyecto/)
-
-#### Patrimonio & Rutas
-
- [ Oficios e Industria (1523–2025) ](https://www.lastrasdecuellar.net/oficios-tradicionales-industria-lastras-de-cuellar/) [ Bosque de la Serreta ](https://www.lastrasdecuellar.net/palacio-bosque-la-serreta/) [ Fábricas de Resinas ](https://www.lastrasdecuellar.net/la-chimenea-de-cuchifre-y-las-fabricas-de-resina/) [ Ermita de Salcedón ](https://www.lastrasdecuellar.net/lastras-de-cuellar/cultura-y-tradicion/) [ Lagunas y Humedales ](https://www.lastrasdecuellar.net/reportajes-especiales/lagunas-de-lastras-de-cuellar/) [ Las Bodegas de Lastras ](https://www.lastrasdecuellar.net/bodegas-de-lastras/)
-
-#### Contacto & Archivo
-
-✉️ info@lastrasdecuellar.net
-
-🌲 Tierra de Pinares, Segovia (Castilla y León)
-
- [ Colaborar / Contacto → ](mailto:info@lastrasdecuellar.net)
-
-© 2006-2026 Portal Cultural Lastras de Cuéllar (Segovia) · Difusión e investigación patrimonial.  |  Alojamiento e infraestructura por [avantys.com](https://www.avantys.com)
-
- [ El Proyecto ](https://www.lastrasdecuellar.net/el-proyecto/) [ Aviso Legal ](https://www.lastrasdecuellar.net/aviso-legal/) [ Privacidad ](https://www.lastrasdecuellar.net/politica-de-privacidad/) [ Cookies ](https://www.lastrasdecuellar.net/cookies/)
