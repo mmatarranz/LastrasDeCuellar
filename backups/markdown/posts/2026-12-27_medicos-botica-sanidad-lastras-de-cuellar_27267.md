@@ -1,36 +1,82 @@
 ---
 id: 27267
-title: "Médicos, botica y sanidad en la historia de Lastras de Cuéllar"
-slug: "medicos-botica-y-salud-publica-en-lastras-de-cuellar"
+title: "Médicos, botica y sanidad en Lastras de Cuéllar"
+slug: "medicos-botica-sanidad-lastras-de-cuellar"
 type: "post"
-status: "draft"
-date: "2026-12-25T20:16:47"
-modified_gmt: "2026-12-25T19:16:47"
-link: "https://www.lastrasdecuellar.net/?p=27267"
-featured_media_id: 0
+status: "publish"
+date: "2026-12-27T17:09:11"
+modified_gmt: "2026-12-27T18:55:35"
+link: "https://www.lastrasdecuellar.net/medicos-botica-sanidad-lastras-de-cuellar/"
+featured_media_id: 27287
 builder: "gutenberg/classic"
-categories: ["Historia"]
-tags: ["archivo municipal", "botica", "epidemias", "historia de lastras de cuellar", "médicos", "Plataforma Salud 24 horas", "pueblos de segovia", "sanidad rural", "tierra de pinares", "urgencias"]
-excerpt: "Historia sanitaria de Lastras de Cuéllar y los pueblos de la Tierra de Pinares (Segovia): médicos, botica, epidemias y urgencias desde 1620."
+categories: ["Historia", "Historia, Oficios & Patrimonio", "Reportajes Especiales"]
+tags: ["archivo municipal", "botica", "epidemias", "historia", "historia de lastras de cuellar", "Lastras de Cuéllar", "médicos", "Plataforma Salud 24 horas", "pueblos de segovia", "sanidad rural", "tierra de pinares", "urgencias"]
+excerpt: "Historia de la sanidad en Lastras de Cuéllar y la medicina rural en Segovia y Tierra de Pinares: médicos, botica, epidemias y urgencias desde 1620."
 ---
 
-# Médicos, botica y sanidad en la historia de Lastras de Cuéllar
+# Médicos, botica y sanidad en Lastras de Cuéllar
 
-Antes de la llegada de los antibióticos, de la anestesia y de la red pública de atención primaria, cuidar la salud en Lastras de Cuéllar, como en tantos otros pueblos de Segovia y de la Tierra de Pinares, dependía de recursos mucho más cercanos y modestos. Durante siglos, el vecindario se las arregló con cirujanos sangradores, parteras, boticarios de pueblos vecinos, médicos contratados por fanegas de trigo y, desde 1921, una sociedad de socorros mutuos levantada entre los propios vecinos.
+Antes de la llegada de los antibióticos, de la anestesia y de la red pública de atención primaria, la historia de la sanidad en Lastras de Cuéllar, en pleno Sexmo de Hontalbilla y dentro de la Comunidad de Villa y Tierra de Cuéllar, refleja con mucha fidelidad cómo se cuidaba la salud en los pueblos de la Tierra de Pinares y de la provincia de Segovia. Durante siglos, el vecindario se las arregló con cirujanos sangradores, parteras, boticarios de pueblos vecinos, médicos contratados por fanegas de trigo y, desde 1921, una sociedad de socorros mutuos levantada entre los propios vecinos.
 
-Al cruzar documentación histórica local, el Catastro de Ensenada de 1752 y los fondos de PARES (Archivo General de Simancas y Archivo Histórico Nacional) con los acuerdos del concejo, los censos electorales, la Biblioteca Virtual de Prensa Histórica, la Hemeroteca Digital de la Biblioteca Nacional, la *Gaceta de Madrid*, el *BOE*, el *BOCYL* y la memoria de las movilizaciones recientes, se puede reconstruir la historia sanitaria del pueblo desde 1620 hasta hoy.
+Al cruzar documentación histórica local, el Catastro de Ensenada de 1752 y los fondos de PARES (Archivo General de Simancas y Archivo Histórico Nacional) con los acuerdos del concejo, los censos electorales, la Biblioteca Virtual de Prensa Histórica, la Hemeroteca Digital de la Biblioteca Nacional, la *Gaceta de Madrid*, el *BOE*, el *BOCYL* y la memoria de las movilizaciones recientes, es posible reconstruir cuatro siglos de medicina rural desde 1620 hasta hoy.
 
-## Cirujanos, parteras y la subasta de la pobrería
+## Claves de cuatro siglos de sanidad en Lastras de Cuéllar
+
+- **Asistencia modesta e igualas en trigo (1620–1869):** sin médico universitario ni farmacia propia durante siglos, los pueblos pequeños dependían de cirujanos sangradores, parteras y acuerdos con boticarios vecinos, pagados mediante igualas en cereal.
+
+- **Sin hospital local, pero vinculados a Cuéllar (1752):** el Catastro de Ensenada confirma que Lastras carecía de hospital, aunque los vecinos sostenían mediante censos los hospitales históricos de la Magdalena y de Convalecientes en la cabecera comarcal de Cuéllar.
+
+- **Profesionalización, botica estable y mutualismo (1877–1936):** la apertura de farmacia fija en 1895, la Instrucción General de Sanidad de 1904, el Estatuto Municipal de 1924 y la Sociedad de Socorros Mutuos «La Unión Verdad» (1921) ordenaron la sanidad antes de la Guerra Civil.
+
+- **Estado, Casa del Médico y éxodo rural (1942–1980):** la funcionarización estatal de 1942, el Centro de Higiene Rural inaugurado en julio de 1956, la lucha contra la tuberculosis y la Seguridad Social transformaron la consulta rural en pleno descenso demográfico.
+
+- **Zonas Básicas de Salud y urgencias (1984–2026):** tras pasar por Cuéllar y Fuentesaúco de Fuentidueña, Lastras quedó integrado definitivamente en 1992 en la ZBS de Carbonero el Mayor y protagonizó en 2012, 2013 y 2021 la defensa de la atención rural.
+
+## Índice del reportaje
+
+- [Cirujanos, parteras, hospitales de Cuéllar y la subasta de la pobrería](#cirujanos-parteras-hospitales-cuellar)
+
+- [El año negro de 1804 y las igualas pagadas en trigo](#ano-negro-1804-igualas-trigo)
+
+- [Vacantes, boticas foráneas y la farmacia en el pueblo](#vacantes-boticas-foraneas-farmacia)
+
+- [Vacunación de la viruela, difteria y don Francisco Grimau](#vacunacion-viruela-difteria-grimau)
+
+- [Médicos titulares, gripe de 1918 y La Unión Verdad](#medicos-titulares-gripe-1918-union-verdad)
+
+- [El cese de 1936, la Guerra Civil y las consultas del doctor Royo](#cese-1936-guerra-civil-doctor-royo)
+
+- [Médicos de posguerra, practicantes y el Centro de Higiene Rural](#medicos-posguerra-practicantes-centro-higiene)
+
+- [El ocaso de la farmacia titular y los últimos médicos del siglo XX](#ocaso-farmacia-titular-ultimos-medicos)
+
+- [De Cuéllar y Fuentesaúco a la Zona Básica de Carbonero](#cuellar-fuentesauco-zbs-carbonero)
+
+- [La defensa de las urgencias en el siglo XXI](#defensa-urgencias-siglo-xxi)
+
+- [Profesionales sanitarios documentados en Lastras de Cuéllar (1620–1980)](#tabla-profesionales-1620-1980)
+
+- [Preguntas frecuentes sobre la sanidad en Lastras de Cuéllar y Segovia](#preguntas-frecuentes)
+
+- [Fuentes documentales y bibliografía](#fuentes-documentales-bibliografia)
+
+## Cirujanos, parteras, hospitales de Cuéllar y la subasta de la pobrería
 
 En los siglos XVII y XVIII la medicina universitaria rara vez llegaba a los pueblos pequeños. La atención cotidiana quedaba en manos de dos oficios distintos y complementarios. Por un lado estaba el cirujano o barbero-cirujano, encargado de abrir abscesos, cauterizar heridas, hacer sangrías, sacar muelas y curar golpes. El primer profesional de este ramo que aparece ligado a Lastras en el registro histórico de oficios es **Bartolomé Manrique**, natural de Sauquillo de Cabezas, documentado en **1620**. Un siglo largo después, la documentación histórica local cita en **1745** al cirujano **Francisco de Bussa**, que también asistía partos en el pueblo.
 
 Por otro lado estaban las parteras o comadronas, vecinas con experiencia en alumbramientos y sobrepartos. En **1780** consta que ejercían «por caridad» dos mujeres del pueblo, encargadas además de administrar el agua de socorro (bautismo de urgencia) cuando peligraba la vida del recién nacido. Más tarde aparecen en los registros históricos locales sus nombres propios: **Rosa** (1805), **Teresa Fernanz** (1806), **María Garrido** (1857), **Micaela Muñoz** (1900) y **Luisa Cabrero**, anotada como posible partera en 1906.
 
-Las Respuestas Generales del Catastro del Marqués de la Ensenada, fechadas en La Lastra el **24 de febrero de 1752** (Archivo General de Simancas, Libro 548, fols. 329r–330r), dejan un dato oficial muy claro. El pueblo, con 87 vecinos, declaraba en las preguntas 30 y 31 que no tenía hospitales. En la pregunta 32 anotaba **un cirujano**, sin decir su nombre, con una utilidad anual regulada de **1.044 reales**, junto al sacristán y al fiel de fechos. No constaban en aquel interrogatorio ni médico titulado, ni boticario, ni comadrona. Sin embargo, el **Libro 2 de Personal (Respuestas Particulares, nota final, pág. 35)** sí recoge su nombre y apellido: **Francisco Busa (o Bussa)**, es decir, el mismo cirujano que ya aparecía documentado en el pueblo en **1745**.
+Las Respuestas Generales del [Catastro del Marqués de la Ensenada](https://www.lastrasdecuellar.net/catastro-del-marques-de-la-ensenada/), fechadas en La Lastra el **24 de febrero de 1752** (Archivo General de Simancas, Libro 548, fols. 329r–330r), dejan un dato oficial muy claro. El pueblo, con 87 vecinos, declaraba en las preguntas 30 y 31 que no tenía hospitales. En la pregunta 32 anotaba **un cirujano**, sin decir su nombre, con una utilidad anual regulada de **1.044 reales**, junto al sacristán y al fiel de fechos. No constaban en aquel interrogatorio ni médico titulado, ni boticario, ni comadrona. Sin embargo, el **Libro 2 de Personal (Respuestas Particulares, nota final, pág. 35)** sí recoge su nombre y apellido: **Francisco Busa (o Bussa)**, es decir, el mismo cirujano que ya aparecía documentado en el pueblo en **1745**.
 
-Para los transeúntes y camineros enfermos o sin recursos, el concejo recurría a subastar **«la pobrería»**. El vecino que aceptaba la puja más baja (en **1809** se remató en apenas 3 reales de vellón) quedaba obligado a dar cobijo básico y algo de alimento a los pobres de paso.
+![Manuscrito original del Catastro de Ensenada de 1752 en Lastras de Cuéllar con el registro del cirujano Francisco Busa y su utilidad anual de 1.044 reales](https://www.lastrasdecuellar.net/wp-content/uploads/catastro-ensenada-1752-cirujano-francisco-busa-lastras.jpg)
 
-El entorno físico también pesaba en la salud del pueblo. Las charcas, navas y lagunas comunales (la Nava, la Tenca o el Carrizal) y las zonas bajas próximas al despoblado de San Esteban favorecían en verano las fiebres tercianas o paludismo, muy extendidas en Castilla. También la higiene funeraria suponía un problema hasta finales del siglo XVIII, cuando se enterraba dentro de la iglesia. La Real Cédula de Carlos III de **1781** prohibió los sepelios en el interior de los templos y empujó el traslado al camposanto exterior junto a la ermita del Humilladero, cuidado por la Cofradía de la Cruz.
+Detalle del Libro 2 de Personal del Catastro de Ensenada de Lastras de Cuéllar (1752, pág. 35): «Al Fran.co Busa Zirujano, 1.044 reales».
+
+Aunque las aldeas de la comarca carecían de centros propios, la villa cabecera de **Cuéllar** articuló desde el siglo XV una red hospitalaria benéfica para la villa y los pueblos de su Comunidad de Villa y Tierra. Destacaron el **Hospital de Santa María Magdalena**, fundado hacia 1429 por el arcediano Gómez González para atender a enfermos necesitados y «pobres vergonzantes», y el **Hospital de la Cruz**, instituido en 1636 por Agustín Daza (capellán y secretario de Felipe IV) para cubrir las dolencias que quedaban fuera del anterior. Aquella red se sostenía en buena medida con rentas repartidas por los pueblos del entorno, y Lastras no fue una excepción: en el **Libro 3 de Eclesiásticos del Catastro de Ensenada de 1752** (fols. 89r–93v) consta que vecinos del pueblo pagaban **11 censos al Hospital de la Magdalena** (unos 213 reales anuales de rédito) y otros **11 censos al Hospital de Convalecientes de Cuéllar** (230 reales y 20 maravedís anuales).
+
+Para los transeúntes y camineros enfermos o sin recursos, el concejo recurría además a subastar **«la pobrería»**. El vecino que aceptaba la puja más baja (en **1809** se remató en apenas 3 reales de vellón) quedaba obligado a dar cobijo básico y algo de alimento a los pobres de paso.
+
+El entorno físico también pesaba en la salud del pueblo. Las charcas, navas y lagunas comunales (la Nava, la Tenca o el Carrizal) y las zonas bajas próximas al [despoblado de San Esteban](https://www.lastrasdecuellar.net/origen-lastras-de-cuellar-santiestevan-salcedon-serreta-escobar/) favorecían en verano las fiebres tercianas o paludismo, muy extendidas en Castilla. También la higiene funeraria suponía un problema hasta finales del siglo XVIII, cuando se enterraba dentro de la iglesia. La Real Cédula de Carlos III de **1781** prohibió los sepelios en el interior de los templos y empujó el traslado al camposanto exterior junto a la [ermita del Humilladero](https://www.lastrasdecuellar.net/la-ermita-del-cementerio/), cuidado por la Cofradía de la Cruz.
 
 ## El año negro de 1804 y las igualas pagadas en trigo
 
@@ -58,7 +104,7 @@ De los 87 fallecimientos de 1855, al menos **24** se debieron directamente al c�
 
 ## Vacantes, boticas foráneas y la farmacia en el pueblo
 
-Durante la primera mitad del siglo XIX Lastras no tuvo botica propia, una situación común en muchos pueblos de la Tierra de Pinares que se apoyaban entre sí para compartir partidos médicos y farmacias. En **1813** el concejo ajustó el suministro de medicamentos para vecinos y ganado con el **boticario de Hontalbilla**, pagándole **34 fanegas de centeno** al año. Al año siguiente cambió el contrato al **boticario de Fuentepelayo** por **2.000 reales de vellón** (2.400 reales en 1818), dejando expresamente fuera del trato los remedios para la sarna, la tiña y «los golpes de mano o azada».
+Durante la primera mitad del siglo XIX Lastras no tuvo botica propia. En realidad, los partidos médicos y farmacéuticos compartidos entre varios pueblos pequeños, sostenidos mediante igualas vecinales y partidas municipales de beneficencia, fueron el patrón habitual en los sexmos de la Tierra de Cuéllar y en el medio rural de Segovia. En **1813** el concejo ajustó el suministro de medicamentos para vecinos y ganado con el **boticario de Hontalbilla**, pagándole **34 fanegas de centeno** al año. Al año siguiente cambió el contrato al **boticario de Fuentepelayo** por **2.000 reales de vellón** (2.400 reales en 1818), dejando expresamente fuera del trato los remedios para la sarna, la tiña y «los golpes de mano o azada».
 
 Con las reformas sanitarias de mediados de siglo, las plazas empezaron a publicarse en los boletines provinciales y nacionales:
 
@@ -86,7 +132,7 @@ Además de pasar consulta en el pueblo, Grimau envió artículos a la prensa mé
 
 > «El buen éxito obtenido con la decocción de este vegetal en los muchos enfermos que le he usado, me ha estimulado a publicar esta ligera descripción, aconsejando a mis compañeros lo ensayen por ser un medicamento que, a la par de ser beneficioso, es sumamente barato.»
 
-Dos meses después, el **4 de mayo de 1887**, firmó un artículo deontológico titulado *«QUOUSQUE TANDEM…. II»* [sic], donde criticaba la venta libre de «específicos y panaceas» y la competencia desleal en las igualas rurales, cuando otros médicos rebajaban cuotas para quitar clientes al titular.
+Dos meses después, el **4 de mayo de 1887**, firmó un artículo deontológico titulado *«QUOUSQUE TANDEM…. II»* [sic], donde criticaba la venta libre de «específicos y panaceas» y la competencia desleal en las igualas rurales, cuando otros médicos rebajaban cuotas para quitar clientes al titular. Sus quejas encajaban de lleno en el asociacionismo profesional que se estaba abriendo paso en la provincia para frenar el intrusismo y defender las plazas rurales: en **1882** había nacido la **Asociación Médico-Farmacéutica de Sepúlveda** y en **1895** el Ministerio de Fomento aprobó oficialmente el **Colegio de Médicos de Segovia**.
 
 El final del siglo XIX dejó por fin una botica estable y más control veterinario. En mayo de **1894** (*Boletín de Segovia*, 18/05/1894) consta la presencia del veterinario y vecino **D. Pedro Herrero** en un recurso sobre la plaza de inspector de carnes. Y el **2 de junio de 1895**, el periódico *La Tempestad* dio la noticia de la nueva farmacia:
 
@@ -98,17 +144,27 @@ Poco después tomó el relevo en la botica **Pedro Morales**, documentado entre 
 
 ## Médicos titulares, gripe de 1918 y La Unión Verdad
 
-Con el cambio de siglo las fuentes se multiplican y dejan ver los relevos año a año, aunque con algún pequeño baile de nombres entre los boletines oficiales y las guías privadas. En marzo de **1902**, *El Porvenir Segoviano* dejó constancia de la actuación de la **Junta Local de Sanidad** ante un brote de glosopeda en el ganado lanar. El **6 de mayo de 1905**, la *Gaceta de Madrid* (núm. 126, p. 507) publicó la clasificación provincial de médicos titulares: Lastras (905 habitantes oficiales, 1.000 habitantes reales de hecho y 20 familias pobres) tenía una plaza de **4.ª categoría**, con **1.000 pesetas** de sueldo municipal y **3.800 pesetas** contando las igualas, desempeñada por **D. Emiliano Gómez Palacios**. En enero de **1906**, *El Porvenir Segoviano* saludó de paso hacia Madrid al médico de Lastras **D. Tomás Gómez Palacios** (posible familiar o desliz del nombre de pila en la prensa). Paralelamente, los anuarios comerciales de **1905 a 1908** anotan a **D. José Rodríguez del Río** como médico del pueblo, junto al veterinario **Pedro Peña Herrero**, y la *Revista de especialidades médicas* volvió a publicar en noviembre de **1907** la vacante de 1.000 pesetas. En **1911** los anuarios sitúan en la plaza a **D. Mariano Arranz de Pablos**.
+Con el cambio de siglo las fuentes se multiplican y permiten seguir los relevos año a año. En marzo de **1902**, *El Porvenir Segoviano* dejó constancia de la actuación de la **Junta Local de Sanidad** ante un brote de glosopeda en el ganado lanar. Poco después, la **Instrucción General de Sanidad de 1904** ordenó definitivamente el ejercicio rural en toda España mediante el Cuerpo de Médicos Titulares, que en provincias dispersas como Segovia convivían con practicantes y matronas y contaban con el respaldo de la Diputación Provincial en servicios como maternidad y beneficencia.
+
+Al amparo de esa norma, el **6 de mayo de 1905**, la *Gaceta de Madrid* (núm. 126, p. 507) publicó la clasificación provincial de médicos titulares: Lastras (905 habitantes oficiales, 1.000 habitantes reales de hecho y 20 familias pobres) tenía una plaza de **4.ª categoría**, con **1.000 pesetas** de sueldo municipal y **3.800 pesetas** contando las igualas, desempeñada por **D. Emiliano Gómez Palacios**. En enero de **1906**, *El Porvenir Segoviano* saludó de paso hacia Madrid al médico de Lastras **D. Tomás Gómez Palacios** (posible familiar o desliz del nombre de pila en la prensa). Paralelamente, los anuarios comerciales de **1905 a 1908** anotan a **D. José Rodríguez del Río** como médico del pueblo, junto al veterinario **Pedro Peña Herrero**, y la *Revista de especialidades médicas* volvió a publicar en noviembre de **1907** la vacante de 1.000 pesetas. En **1911** los anuarios sitúan en la plaza a **D. Mariano Arranz de Pablos**.
 
 En el campo, la ganadería sufrió un brote importante de **viruela ovina** entre agosto y octubre de **1908**. Según los estados publicados por la *Gaceta de Madrid*, llegó a haber casi 600 ovejas enfermas a la vez y unas 50 murieron o fueron sacrificadas. Otro foco ovino en el término se dio por extinguido en agosto de **1921** (*La Tierra de Segovia*).
 
-Para **1917** (como recoge ya el anuario de aquel año) ejercía en Lastras **D. Bernardino Jiménez de Andrés**, el médico que cubrió una etapa más larga en el primer tercio del siglo XX, confirmado por *La Tierra de Segovia* (1920 y 1922), *La Voz médica* (5 de diciembre de 1924) y *El Adelantado de Segovia* (6 de septiembre de 1934). Le tocó afrontar muy pronto la **gripe de 1918**. En aquel otoño, tras extenderse por la provincia desde La Granja de San Ildefonso, en Lastras murieron 52 personas en todo el año, **18 de ellas por gripe y sus complicaciones en menos de un mes**. El primer caso anotado fue el de **Luisa Callejo**, una niña de dos años fallecida el 20 de octubre; la oleada remitió a mediados de noviembre con la muerte de otras dos niñas menores de dos años.
+Para **1917** (como recoge ya el anuario de aquel año) ejercía en Lastras **D. Bernardino Jiménez de Andrés**, el médico que cubrió una etapa más larga en el primer tercio del siglo XX, confirmado por *La Tierra de Segovia* (1920 y 1922), *La Voz médica* (5 de diciembre de 1924) y *El Adelantado de Segovia* (6 de septiembre de 1934). Le tocó afrontar muy pronto la [gripe de 1918](https://www.lastrasdecuellar.net/100-anos-de-la-gripe-del-18-en-lastras-de-cuellar/). En aquel otoño, tras extenderse por la provincia desde La Granja de San Ildefonso, en Lastras murieron 52 personas en todo el año, **18 de ellas por gripe y sus complicaciones en menos de un mes**. El primer caso anotado fue el de **Luisa Callejo**, una niña de dos años fallecida el 20 de octubre; la oleada remitió a mediados de noviembre con la muerte de otras dos niñas menores de dos años.
 
 En la farmacia, tras Pedro Morales, estuvo al frente **D. Zacarías Llorente Yubero** entre **1920 y 1924** (*Boletín de Segovia*, 21/05/1920; *La Tierra de Segovia*, 04/09/1921; *El Adelantado*, 14/02/1924). En noviembre de **1923** el alcalde **Plácido Berzal** anunció la vacante por dimisión (278 pesetas anuales por residencia más las recetas de beneficencia), y Llorente pasó en propiedad a Cantimpalos en abril de 1925 (años más tarde, en 1955 y 1957, el *Boletín de Segovia* aún prorrateó la pensión de su viuda con cargo al tiempo servido en Lastras). Años después, tras nuevas vacantes del partido en la década de 1930, tomó el relevo en la farmacia de Lastras **D. Jesús Arenal Sanz**, con despacho en la calle Mayor, 16, casado en Cantalejo en agosto de 1941 con Rosita Marañón Polo.
 
-En **1921**, cuando todavía no existía la Seguridad Social pública, los vecinos pusieron en marcha la **Sociedad de Socorros Mutuos «La Unión Verdad»**, conocida en el pueblo como *La Sociedad*. Su primera sede estuvo en casa de su presidente, **Castor Herrero** (calle del Sol, 36), y después pasó a edificio propio, donde hoy funciona el Bar El Pincho. Admitía varones mayores de 15 años sin enfermedad crónica incurable, con una entrada de **5 pesetas** y una cuota de **1 peseta** al mes. Cumplido el año de antigüedad y con parte médico, el socio enfermo cobraba **1,50 pesetas diarias** durante 30 días y **1 peseta** otros 30 al año (incluso si estaba hospitalizado fuera), y en caso de muerte la familia recibía **20 pesetas** para lutos y gastos. El reglamento también obligaba a que dos socios velaran por turnos al compañero grave y a acompañar el entierro hasta el cementerio. La extensión del Régimen Especial Agrario en los años sesenta fue restando sentido a la mutua, que se disolvió en **1991** (con revocación ministerial en **1993**).
+En **1921**, cuando todavía no existía la Seguridad Social pública, los vecinos pusieron en marcha la [Sociedad de Socorros Mutuos «La Unión Verdad»](https://www.lastrasdecuellar.net/servicios-publicos/), conocida en el pueblo como *La Sociedad*. En aquella misma década de los años veinte, en la que el pueblo rondaba su mayor actividad artesanal y de servicios según muestra el padrón de [tiendas y oficios de 1926](https://www.lastrasdecuellar.net/lastras-de-cuellar-en-1926-foto-fija-hace-cien-anos/), la mutua tuvo su primera sede en casa de su presidente, **Castor Herrero** (calle del Sol, 36), y después pasó a edificio propio, donde hoy funciona el Bar El Pincho. Admitía varones mayores de 15 años sin enfermedad crónica incurable, con una entrada de **5 pesetas** y una cuota de **1 peseta** al mes. Cumplido el año de antigüedad y con parte médico, el socio enfermo cobraba **1,50 pesetas diarias** durante 30 días y **1 peseta** otros 30 al año (incluso si estaba hospitalizado fuera), y en caso de muerte la familia recibía **20 pesetas** para lutos y gastos. El reglamento también obligaba a que dos socios velaran por turnos al compañero grave y a acompañar el entierro hasta el cementerio. La extensión del Régimen Especial Agrario en los años sesenta fue restando sentido a la mutua, que se disolvió en **1991** (con revocación ministerial en **1993**).
 
-Durante la transición a la Segunda República, la *Gaceta de Madrid* fijó la categoría de las plazas locales. Tras un proyecto provisional de 2.ª categoría en julio de **1930** (1.250 habitantes, 25 familias en Beneficencia, 14 km de recorrido y un puesto de la Guardia Civil), el **18 de marzo de 1932** quedó aprobada la clasificación definitiva con una plaza de **médico titular-inspector municipal de Sanidad de 3.ª categoría** (recogida también en *La Voz médica*, 25/03/1932). El partido farmacéutico se clasificó definitivamente en **4.ª categoría** (junio de 1931 y febrero de 1932) y salió a concurso por renuncia el **22 de junio de 1932**, con **1.000 pesetas anuales** más un 10 % de residencia para atender a **41 familias pobres**. La plaza de veterinario municipal salió vacante por renuncia en 1932 y 1934 (1.600 pesetas) hasta constituirse como partido único en septiembre de **1935** (en aquellos años figuran **Evelio Rodríguez Pérez** y **Ángel Marañón Polo**). Por su parte, el alcalde **Mariano Remondo** convocó en el *Boletín de Segovia* (**27 de mayo de 1932** y **4 de agosto de 1933**) las plazas vacantes de **practicante y matrona titular**, dotadas con 450 pesetas en 1932 y subidas a **600 pesetas** en 1933, equivalentes al 30 % de la titular médica.
+![Reglamento original de la Sociedad de Socorros Mutuos «La Unión Verdad» de Lastras de Cuéllar (1921)](https://www.lastrasdecuellar.net/wp-content/uploads/reglamento_la_union_lastras_de_cuellar.jpg)
+
+Portada del Reglamento de la Sociedad de Socorros Mutuos «La Unión Verdad» de Lastras de Cuéllar (1921).
+
+En paralelo, el **Estatuto Municipal de 1924** y el **Reglamento de Sanidad Municipal de 1925** empujaron a los ayuntamientos segovianos a asumir obras de saneamiento y a dotar plantillas sanitarias más estables. Ese impulso desembocó en la revisión de categorías de la transición a la Segunda República.
+
+Tras un proyecto provisional de 2.ª categoría en julio de **1930** (1.250 habitantes, 25 familias en Beneficencia, 14 km de recorrido y un puesto de la Guardia Civil), la *Gaceta de Madrid* del **18 de marzo de 1932** aprobó la clasificación definitiva de Lastras con una plaza de **médico titular-inspector municipal de Sanidad de 3.ª categoría** (recogida también en *La Voz médica*, 25/03/1932). El partido farmacéutico quedó clasificado en **4.ª categoría** (junio de 1931 y febrero de 1932) y salió a concurso por renuncia el **22 de junio de 1932**, con **1.000 pesetas anuales** más un 10 % de residencia para atender a **41 familias pobres**.
+
+Por su parte, la plaza de veterinario municipal salió vacante por renuncia en 1932 y 1934 (1.600 pesetas) hasta constituirse como partido único en septiembre de **1935** (en aquellos años figuran **Evelio Rodríguez Pérez** y **Ángel Marañón Polo**). También el alcalde **Mariano Remondo** convocó en el *Boletín de Segovia* (**27 de mayo de 1932** y **4 de agosto de 1933**) las plazas vacantes de **practicante y matrona titular**, dotadas con 450 pesetas en 1932 y subidas a **600 pesetas** en 1933, equivalentes al 30 % de la titular médica.
 
 ## El cese de 1936, la Guerra Civil y las consultas del doctor Royo
 
@@ -124,23 +180,29 @@ Durante la guerra y la posguerra inmediata hubo además un especialista de paso 
 
 ## Médicos de posguerra, practicantes y el Centro de Higiene Rural
 
-A partir de 1940 la sanidad local pasó al Cuerpo de Médicos, Practicantes y Matronas de **Asistencia Pública Domiciliaria (APD)**, bien documentado en el *BOE* y en los censos electorales.
+A partir de 1940 la sanidad local pasó al Cuerpo de Médicos, Practicantes y Matronas de **Asistencia Pública Domiciliaria (APD)**, bien documentado en el *BOE* y en los censos electorales. Un paso decisivo llegó el **18 de junio de 1942**, cuando los médicos titulares empezaron a cobrar directamente del Estado como funcionarios, lo que dio más estabilidad a unas plazas rurales que hasta entonces dependían por completo de las arcas municipales.
 
 En las oposiciones de **1940** (*BOE* de 8 de enero y 14 de diciembre) obtuvo la plaza de Lastras **D. Santiago Sastre Sastre**, que todavía figura en el censo de 1945 con 31 años, junto al farmacéutico **D. Jesús Arenal Sanz** (calle Mayor, 16). Para **1953**, el *BOE* del 3 de enero clasificaba el municipio con **1.322 habitantes**, **1 médico titular** y ninguna plaza de ejercicio libre. En octubre de ese mismo año (*BOE* de 22 de octubre de 1953, p. 6286) pidió permuta el titular de Lastras, **D. Teodoro González Sastre**, con **D. Toribio Reguero Eliz**, médico de Otero de Herreros. En el censo de **1955** aparece también como veterinario **D. Luis Gil Berzosa**.
 
-En enfermería, el *BOE* convocó varias veces las plazas de practicante APD (3.ª categoría) y matrona titular en 1948, 1952, 1954 y 1958. En julio de **1952** consta como practicante en el pueblo **D. Pedro Delgado** (*El Adelantado de Segovia*, 23/07/1952). El **29 de marzo de 1954** (*BOE* núm. 88) obtuvo la plaza en propiedad **D.ª María de las Nieves Gutiérrez Torrego** (impresa *Torrero* en el boletín). Según los censos electorales de **1955 y 1969**, trabajó junto a su marido, **D. Ignacio Encinas Gómez**, también practicante. El matrimonio vivía en la **calle del Sol, 63**, y cubrió durante años las curas, inyecciones y partos. En febrero de **1962** (*El Adelantado*, 23/02/1962) aparece también como practicante vinculada al pueblo **D.ª Jásela Díaz** (pendiente de contrastar la grafía exacta del nombre de pila en el original).
+En enfermería, el *BOE* convocó varias veces las plazas de practicante APD (3.ª categoría) y matrona titular en 1948, 1952, 1954 y 1958. En julio de **1952** consta como practicante en el pueblo **D. Pedro Delgado** (*El Adelantado de Segovia*, 23/07/1952). El **29 de marzo de 1954** (*BOE* núm. 88) obtuvo la plaza en propiedad **D.ª María de las Nieves Gutiérrez Torrego** (impresa *Torrero* en el boletín). Según los censos electorales de **1955 y 1969**, trabajó junto a su marido, **D. Ignacio Encinas Gómez**, también practicante. El matrimonio vivía en la **calle del Sol, 63**, y cubrió durante años las curas, inyecciones y partos. En febrero de **1962** (*El Adelantado*, 23/02/1962) aparece también como practicante vinculada al pueblo **D.ª Jásela Díaz** (citada así en prensa en febrero de 1962).
 
-Cuando Lastras rondaba su techo de población (más de 1.400 habitantes censados entre 1952 y 1955), se levantó el primer edificio sanitario pensado para ese fin. El **12 de julio de 1956**, *El Adelantado de Segovia* dio cuenta de la inauguración en presencia del Gobernador Civil, bajo la dirección del arquitecto señor **Escorial** y el aparejador señor **García Arranz**:
+Cuando Lastras rondaba su techo de población (más de 1.400 habitantes censados entre 1952 y 1955), se levantó el primer edificio sanitario pensado para ese fin. El proyecto de vivienda para funcionario firmado por el arquitecto **Pedro Escorial Escorial** en diciembre de **1954** (visado en enero de 1955) contemplaba dos volúmenes simétricos de unos 160 metros cuadrados en dos plantas, uno destinado al secretario municipal y otro al consultorio y la vivienda del médico, conjunto que hoy alberga parcialmente el **Museo Etnográfico El Carrizal**. El **12 de julio de 1956**, *El Adelantado de Segovia* dio cuenta de la inauguración celebrada la víspera en presencia del Gobernador Civil, bajo la dirección del arquitecto señor **Escorial** y el aparejador señor **García Arranz**:
 
 >
 
 > «En Lastras de Cuéllar, donde le esperaban el arquitecto señor Escorial y el aparejador señor García Arranz, se inauguró un Centro de Higiene Rural y casa para médico y casa para el secretario del Ayuntamiento.»
 
+![Recorte original de El Adelantado de Segovia del 12 de julio de 1956 anunciando la inauguración del Centro de Higiene Rural y la Casa del Médico en Lastras de Cuéllar](https://www.lastrasdecuellar.net/wp-content/uploads/el-adelantado-segovia-1956-centro-higiene-rural-lastras.jpg)
+
+Crónica publicada en El Adelantado de Segovia el 12 de julio de 1956 sobre la inauguración del Centro de Higiene Rural y la Casa del Médico en Lastras de Cuéllar.
+
 Por primera vez el pueblo disponía de un consultorio con sala de curas y una vivienda anexa para asegurar que el médico residiera en Lastras.
 
 ## El ocaso de la farmacia titular y los últimos médicos del siglo XX
 
-En los años siguientes el *BOE* y el *Boletín de Segovia* recogen paso a paso los relevos en la plaza médica y el cierre de la farmacia titular:
+En los años cincuenta y sesenta la sanidad rural de toda la provincia de Segovia vivió un giro profundo. La mecanización del campo y el éxodo rural empezaron a reducir el censo de los pueblos pequeños, mientras la medicina daba un salto decisivo: los tratamientos combinados contra la tuberculosis (**estreptomicina, hidracida y PAS** entre 1950 y 1960) redujeron drásticamente la mortalidad infecciosa. Al mismo tiempo, la extensión de la Seguridad Social y la apertura de centros de referencia como el **Ambulatorio de Segovia en 1964** (calle de Santo Tomás) fueron desplazando partos y pruebas diagnósticas hacia las cabeceras comarcales y la capital provincial.
+
+En Lastras, el *BOE* y el *Boletín de Segovia* recogen paso a paso los relevos en la plaza médica y el cierre de la farmacia titular:
 
 - **1956–1958:** En diciembre de 1956 (*BOE* 13/12/1956) se adjudicó la plaza a **D. Alejandro Domingo Gil**. Falleció en activo el **25 de mayo de 1958** (*Boletín de Segovia*, 20/04/1959, expediente de pensión a su viuda D.ª Buenaventura Gutiérrez Gómez).
 
@@ -154,6 +216,8 @@ En los años siguientes el *BOE* y el *Boletín de Segovia* recogen paso a paso 
 
 - **1980–1984:** La Orden de 21 de mayo de **1980** (*BOE* 27/06/1980) aprobó el Mapa Sanitario de Segovia. La plaza de farmacéutico titular salió a traslado en **1980** y **1984**, pero en las resoluciones de ambos concursos no consta ningún adjudicatario para Lastras. Mientras tanto, la generalización de la Seguridad Social terminó de jubilar el viejo sistema de igualas vecinales.
 
+- **2011 **– En la actualidad la plaza de farmacia la ocupa M. Antonia Sacristán Rodríguez
+
 ## De Cuéllar y Fuentesaúco a la Zona Básica de Carbonero
 
 El *Boletín Oficial de Castilla y León* (*BOCYL*) recoge los cambios que vivió Lastras, siempre con un médico asignado, hasta quedar encuadrado en el mapa sanitario actual:
@@ -166,7 +230,7 @@ El *Boletín Oficial de Castilla y León* (*BOCYL*) recoge los cambios que vivi�
 
 4. **Julio de 1992** (Decreto 133/1992, de 16 de julio; *BOCYL* de 21 de julio de 1992): tras la propuesta de reestructuración de 1991, regresa definitivamente a la ZBS de **Carbonero el Mayor**.
 
-En el mapa farmacéutico, las órdenes de 24 de noviembre de **1997** (*BOCYL* 03/12/1997) y 3 de diciembre de **2004** (*BOCYL* 10/01/2005) incluyeron a Lastras en la Zona Farmacéutica Rural de Carbonero el Mayor, junto a Fuentepelayo y Mozoncillo, entre otros pueblos.
+En el mapa farmacéutico, las órdenes de 24 de noviembre de **1997** (*BOCYL* 03/12/1997) y 3 de diciembre de **2004** (*BOCYL* 10/01/2005) incluyeron a Lastras en la Zona Farmacéutica Rural de Carbonero el Mayor, junto a Fuentepelayo y Mozoncillo, entre otros pueblos. Este paso de las igualas a las **Zonas Básicas de Salud** con consultorios locales y agendas compartidas de medicina y enfermería, con atención diaria o semanal según el tamaño de cada núcleo, es el modelo común implantado en toda la provincia de Segovia tras las transferencias autonómicas.
 
 ## La defensa de las urgencias en el siglo XXI
 
@@ -174,11 +238,11 @@ En los últimos años el problema sanitario en Lastras, compartido por el resto 
 
 - **2003–2026:** En los sucesivos convenios estatales y autonómicos para la atención sanitaria de mutualistas en el medio rural (*BOE* 2003, 2004, 2005, 2013, 2014 y enero de 2026), Lastras sigue incluido dentro de la Zona Básica de Salud de Carbonero el Mayor.
 
-- **2012 y 2013:** Ante el plan de la Consejería de Sanidad de cerrar las guardias nocturnas en los Puntos de Atención Continuada de la comarca (especialmente Aguilafuente y Carbonero), los vecinos organizaron la **Plataforma «No al cierre de las urgencias / Salud 24 Horas»**. Hubo asambleas, encierros en consultorios, concentraciones en la Plaza Mayor y viajes con pancarta propia a las manifestaciones de Segovia, Valladolid y Madrid bajo el lema «Salud 24 horas pública y gratuita. Los pueblos queremos vivir».
+- **2012 y 2013:** Ante el plan de la Consejería de Sanidad de cerrar las guardias nocturnas en los Puntos de Atención Continuada de la comarca (especialmente Aguilafuente y Carbonero), los vecinos organizaron la Plataforma [«No al cierre de las urgencias / Salud 24 Horas»](https://www.lastrasdecuellar.net/no-al-cierre-de-las-urgencias/). Hubo asambleas, encierros en consultorios, [protestas por el cierre de las urgencias nocturnas](https://www.lastrasdecuellar.net/protestas-por-el-cierre-de-las-urgencias-nocturnas/) y viajes con pancarta propia a las movilizaciones de [Segovia contra la reforma de la sanidad rural](https://www.lastrasdecuellar.net/manifestacion-en-segovia-contra-la-reforma-de-la-sanidad-rural/), Valladolid y Madrid bajo el lema «Salud 24 horas pública y gratuita. Los pueblos queremos vivir».
 
 - **Septiembre de 2021:** Cerca de un centenar de vecinos de Lastras acudieron a Aguilafuente para protestar con el resto de la Zona Básica de Salud por la falta de médicos, el retraso en las citas y los recortes en atención primaria rural.
 
-## Profesionales sanitarios documentados en Lastras (1620–1980)
+## Profesionales sanitarios documentados en Lastras de Cuéllar (1620–1980)
 
  | Año o periodo | Médico o cirujano | Farmacia o botica | Otros profesionales sanitarios
  | **1620** | Bartolomé Manrique (barbero y cirujano) | Sin datos | Sin datos
@@ -199,8 +263,7 @@ En los últimos años el problema sanitario en Lastras, compartido por el resto 
  | **1959–1969** | D. Rafael López Calzada (c/ Sol, 51; sustituye a D. Modesto Para Santa Engracia) | D. Jesús Arenal Sanz (inspector farmacéutico hasta su muerte el 29/11/1968; propuesta de amortización en 1967) | D. Ignacio Encinas Gómez y D.ª María de las Nieves Gutiérrez Torrego (practicantes, c/ Sol, 63); D.ª Jásela Díaz (practicante, 1962)
  | **1975–1977** | D. Abel Gutiérrez del Olmo Val (médico titular; traslado a Pollos, Valladolid) | Sin datos | Sin datos
  | **1979–1980** | D. José Luis de Diego Vicente (médico titular; traslado a Gumiel del Mercado, Burgos) | Vacantes de farmacéutico titular sin adjudicatario (1980 y 1984) | Sin datos
-
-Registro histórico de profesionales sanitarios documentados en Lastras de Cuéllar (1620–1980).
+ | **2011** |  | M. Antonia Sacristán Rodríguez |
 
 *Nota a la tabla: el símbolo `†` indica fallecimiento. Se recogen únicamente plazas titulares y profesionales con ejercicio continuado; especialistas de paso como el oculista D. Manuel Royo Labrandero (refugiado en junio de 1937 y de visita en diciembre de 1939) figuran detallados en el texto.*
 
@@ -208,13 +271,35 @@ Registro histórico de profesionales sanitarios documentados en Lastras de Cuél
 
 Los documentos oficiales permiten reconstruir bastante bien la sanidad del pueblo hasta 1980, pero las últimas décadas del siglo XX apenas dejan rastro público en internet. Si tienes recuerdos, fotografías antiguas o sabes los nombres de los médicos, practicantes o enfermeras que pasaron por el consultorio entre los años setenta y los noventa, o de los últimos años de la farmacia en la calle Mayor, puedes dejarlos en los comentarios para completar esta historia entre todos.
 
+## Preguntas frecuentes sobre la sanidad en Lastras de Cuéllar y Segovia
+
+### ¿Cómo se contrataba y pagaba al médico en los pueblos de Segovia antes de la Seguridad Social?
+
+Mediante el sistema de igualas vecinales acordado en concejo abierto. En Lastras de Cuéllar, el contrato de 1810 fijaba el pago anual al cirujano en una fanega de trigo limpio por vecino y media las viudas. Después, los ayuntamientos y la Instrucción General de Sanidad de 1904 regularon las plazas titulares, hasta que en 1942 el Estado pasó a abonar directamente el sueldo de los médicos rurales.
+
+### ¿Qué relación tenían los pueblos de la Tierra de Cuéllar con los hospitales históricos de Cuéllar?
+
+Aunque las aldeas pequeñas carecían de hospital propio, la villa cabecera de Cuéllar contaba con instituciones benéficas como el Hospital de Santa María Magdalena (1429) y el Hospital de la Cruz (1636). En el Catastro de Ensenada de 1752 consta que vecinos de Lastras contribuían al sostenimiento de aquella red mediante 11 censos al Hospital de la Magdalena y otros 11 al de Convalecientes.
+
+### ¿Cuándo se inauguró el Centro de Higiene Rural y la Casa del Médico de Lastras de Cuéllar?
+
+Se inauguró el 11 de julio de 1956, según recogió *El Adelantado de Segovia* al día siguiente, en un acto presidido por el Gobernador Civil junto al arquitecto Pedro Escorial y el aparejador García Arranz. El proyecto de diciembre de 1954 levantó dos viviendas simétricas con consultorio, en el edificio que hoy ocupa parcialmente el Museo Etnográfico El Carrizal.
+
+### ¿Cómo funcionaba la Sociedad de Socorros Mutuos «La Unión Verdad»?
+
+Fundada en 1921 por vecinos de Lastras, admitía varones mayores de 15 años con 5 pesetas de entrada y 1 peseta de cuota mensual. Tras un año de antigüedad, cubría bajas médicas de hasta 60 días anuales (1,50 pesetas diarias los primeros 30 días y 1 peseta los siguientes) y 20 pesetas para gastos de entierro. Funcionó hasta 1991.
+
+### ¿A qué Zona Básica de Salud pertenece Lastras de Cuéllar?
+
+Desde julio de 1992 (Decreto 133/1992 del *BOCYL*), Lastras de Cuéllar pertenece de forma definitiva a la Zona Básica de Salud de Carbonero el Mayor. Antes pasó brevemente por la ZBS de Cuéllar (1984), la de Carbonero el Mayor (1985) y la de Fuentesaúco de Fuentidueña (1988).
+
 ## Fuentes documentales y bibliografía
 
-1. **Archivos y documentación histórica local:** registros históricos, padrones y estudios demográficos de Lastras de Cuéllar (siglos XVII al XX).
+1. **Archivos y documentación histórica local:** registros históricos, padrones y estudios demográficos de Lastras de Cuéllar (siglos XVII al XX), además del *Proyecto de Vivienda para funcionario en Lastras de Cuéllar (Segovia)* del arquitecto Pedro Escorial Escorial (diciembre de 1954, visado en enero de 1955).
 
 2. **Portal de Archivos Españoles (PARES, AGS y AHN):**
 
-  - Archivo General de Simancas, Catastro de Ensenada, Respuestas Generales (24/02/1752): `AGS_CE_RG_L548`, fols. 329r–330r (imágenes 332–333, preguntas 30–32 sobre hospitales y cirujano titular); y Respuestas Particulares, Libro 2 de Personal (nota final, pág. 35, cirujano Francisco Busa/Bussa).
+  - Archivo General de Simancas, Catastro de Ensenada, Respuestas Generales (24/02/1752): `AGS_CE_RG_L548`, fols. 329r–330r (imágenes 332–333, preguntas 30–32 sobre hospitales y cirujano titular); Respuestas Particulares, Libro 2 de Personal (nota final, pág. 35, cirujano Francisco Busa/Bussa); y Libro 3 de Eclesiásticos (fols. 89r–93v, censos a los hospitales de Convalecientes y de la Magdalena de Cuéllar).
 
   - Archivo Histórico Nacional, Universidades: `UNIVERSIDADES,1228,Exp.3` (1805–1807, expediente de Nicolás Mellado Reguera, natural de Lastras de Cuéllar, alumno del Real Colegio de Medicina y Cirugía de San Carlos).
 
@@ -252,6 +337,10 @@ Los documentos oficiales permiten reconstruir bastante bien la sanidad del puebl
 
   - *BOCYL*: 27/08/1984 (ZBS de Cuéllar); 04/06/1985, 07/06/1985, 16/08/1985 y 20/08/1985 (Decreto 95/1985, ZBS de Carbonero el Mayor); 01/03/1988 (Decreto 32/1988, ZBS de Fuentesaúco de Fuentidueña); 10/05/1991 y 21/07/1992 (Decreto 133/1992, regreso a Carbonero el Mayor); 03/12/1997 y 10/01/2005 (Zona Farmacéutica Rural de Carbonero el Mayor).
 
-6. **Estudios locales y documentación municipal:** *Igualas, servicios públicos y la Sociedad de Socorros Mutuos en Lastras* (Félix Martín Galicia y Santos López de las Heras, 2019, donde se recogen los acuerdos concejiles de 1809–1818); *Reglamento de la Sociedad de Socorros Mutuos «La Unión Verdad»* (1921); *Cien años de la Gripe del 18 en Lastras*; *Oficios de Lastras de Cuéllar desde 1752*; Censos Electorales (1902–1969).
+6. **Bibliografía provincial y comarcal:** *Historia del Colegio Oficial de Médicos de Segovia*; *Estudios Segovianos* (trabajos sobre sanidad rural, funcionarización de médicos titulares en 1942, lucha antituberculosa y apertura del Ambulatorio de Segovia en 1964); documentación histórica del Hospital de Santa María Magdalena y del Hospital de la Cruz de Cuéllar (Ayuntamiento de Cuéllar y Censo-Guía de Archivos de España e Iberoamérica).
 
-7. **Fondo documental digital `lastrasdecuellar.net`:** crónicas de movilizaciones sociales y hemeroteca vecinal (2012–2021).
+7. **Estudios locales y documentación municipal:** *Igualas, servicios públicos y la Sociedad de Socorros Mutuos en Lastras* (Félix Martín Galicia y Santos López de las Heras, 2019, donde se recogen los acuerdos concejiles de 1809–1818); *Reglamento de la Sociedad de Socorros Mutuos «La Unión Verdad»* (1921); *Cien años de la Gripe del 18 en Lastras*; *Oficios de Lastras de Cuéllar desde 1752*; Censos Electorales (1902–1969).
+
+8. **Fondo documental digital `lastrasdecuellar.net`:** crónicas de movilizaciones sociales y hemeroteca vecinal (2012–2021).
+
+*Nota sobre las imágenes: la imagen de portada es una recreación histórica ilustrativa generada con inteligencia artificial a partir de fotografías actuales del edificio y del proyecto original de Pedro Escorial (1954), con fines divulgativos y sin sustituir a una fotografía de época. Los recortes del Catastro de Ensenada (1752), del Reglamento de La Unión Verdad (1921) y de El Adelantado de Segovia (12 de julio de 1956) incluidos en el cuerpo del artículo son reproducciones de documentos históricos originales.*

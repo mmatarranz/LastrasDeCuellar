@@ -1,5 +1,5 @@
 {
-  "last_sync_utc": "2026-12-27T10:37:34.303035+00:00",
+  "last_sync_utc": "2026-12-28T12:06:17.639319+00:00",
   "pages": {
     "402": {
       "id": 402,
@@ -6671,13 +6671,13 @@
     },
     "27267": {
       "id": 27267,
-      "title": "Médicos, botica y sanidad en la historia de Lastras de Cuéllar",
-      "slug": "medicos-botica-y-salud-publica-en-lastras-de-cuellar",
-      "status": "draft",
-      "date": "2026-12-25T20:16:47",
-      "modified_gmt": "2026-12-25T19:16:47",
-      "link": "https://www.lastrasdecuellar.net/?p=27267",
-      "path": "backups/markdown/posts/2026-12-25_medicos-botica-y-salud-publica-en-lastras-de-cuellar_27267.md",
+      "title": "Médicos, botica y sanidad en Lastras de Cuéllar",
+      "slug": "medicos-botica-sanidad-lastras-de-cuellar",
+      "status": "publish",
+      "date": "2026-12-27T17:09:11",
+      "modified_gmt": "2026-12-27T18:55:35",
+      "link": "https://www.lastrasdecuellar.net/medicos-botica-sanidad-lastras-de-cuellar/",
+      "path": "backups/markdown/posts/2026-12-27_medicos-botica-sanidad-lastras-de-cuellar_27267.md",
       "elementor_json": null
     }
   }

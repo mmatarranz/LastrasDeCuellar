@@ -1,6 +1,6 @@
 # 📚 Archivo Maestro de Contenidos en Markdown — Lastras de Cuéllar
 
-- **Última sincronización**: `2026-12-27 10:37:34 UTC`
+- **Última sincronización**: `2026-12-28 12:06:17 UTC`
 - **Total de Páginas respaldadas**: **32**
 - **Total de Entradas (Posts) respaldadas**: **575**
 
@@ -45,7 +45,7 @@
 
 | Fecha | ID | Título | Estado | Archivo Markdown |
 |---|---:|---|---|---|
-| `2026-12-25` | `27267` | Médicos, botica y sanidad en la historia de Lastras de Cuéllar | `draft` | [2026-12-25_medicos-botica-y-salud-publica-en-lastras-de-cuellar_27267.md](posts/2026-12-25_medicos-botica-y-salud-publica-en-lastras-de-cuellar_27267.md) |
+| `2026-12-27` | `27267` | Médicos, botica y sanidad en Lastras de Cuéllar | `publish` | [2026-12-27_medicos-botica-sanidad-lastras-de-cuellar_27267.md](posts/2026-12-27_medicos-botica-sanidad-lastras-de-cuellar_27267.md) |
 | `2026-12-20` | `27195` | De Carrión y Saldaña a Santiestevan: los primeros y últimos pobladores. | `publish` | [2026-12-20_familia-colona-norte-nacimiento-santiestevan-lastras-de-cuellar_27195.md](posts/2026-12-20_familia-colona-norte-nacimiento-santiestevan-lastras-de-cuellar_27195.md) |
 | `2026-12-15` | `27193` | Los pueblos que desaparecieron para que naciera Lastras de Cuéllar: Salcedón, La Serreta, Santiestevan y El Escobar | `publish` | [2026-12-15_origen-lastras-de-cuellar-santiestevan-salcedon-serreta-escobar_27193.md](posts/2026-12-15_origen-lastras-de-cuellar-santiestevan-salcedon-serreta-escobar_27193.md) |
 | `2026-12-13` | `27191` | Pedro Ansúrez, el gran olvidado que levantó Cuéllar y puso en marcha los pueblos de la Tierra de Pinares | `publish` | [2026-12-13_pedro-ansurez-repoblacion-tierra-de-cuellar-alfonso-vi_27191.md](posts/2026-12-13_pedro-ansurez-repoblacion-tierra-de-cuellar-alfonso-vi_27191.md) |
