@@ -5,7 +5,7 @@ slug: "medicos-botica-sanidad-lastras-de-cuellar"
 type: "post"
 status: "publish"
 date: "2026-12-27T17:09:11"
-modified_gmt: "2026-12-27T18:55:35"
+modified_gmt: "2026-12-30T10:23:09"
 link: "https://www.lastrasdecuellar.net/medicos-botica-sanidad-lastras-de-cuellar/"
 featured_media_id: 27287
 builder: "gutenberg/classic"
@@ -292,6 +292,8 @@ Fundada en 1921 por vecinos de Lastras, admitía varones mayores de 15 años con
 ### ¿A qué Zona Básica de Salud pertenece Lastras de Cuéllar?
 
 Desde julio de 1992 (Decreto 133/1992 del *BOCYL*), Lastras de Cuéllar pertenece de forma definitiva a la Zona Básica de Salud de Carbonero el Mayor. Antes pasó brevemente por la ZBS de Cuéllar (1984), la de Carbonero el Mayor (1985) y la de Fuentesaúco de Fuentidueña (1988).
+
+## Multimedia
 
 ## Fuentes documentales y bibliografía
 

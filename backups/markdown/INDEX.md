@@ -1,6 +1,6 @@
 # 📚 Archivo Maestro de Contenidos en Markdown — Lastras de Cuéllar
 
-- **Última sincronización**: `2026-12-28 12:06:17 UTC`
+- **Última sincronización**: `2026-12-30 11:04:41 UTC`
 - **Total de Páginas respaldadas**: **32**
 - **Total de Entradas (Posts) respaldadas**: **575**
 

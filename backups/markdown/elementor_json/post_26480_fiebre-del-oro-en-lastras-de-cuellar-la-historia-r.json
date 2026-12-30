@@ -30,5 +30,26 @@
       }
     ],
     "isInner": false
+  },
+  {
+    "id": "824b0cb",
+    "elType": "e-flexbox",
+    "elements": [
+      {
+        "id": "caa3c2f",
+        "elType": "widget",
+        "settings": {
+          "source": {
+            "$$type": "string",
+            "value": "https://youtube.com/shorts/0rLuJfKanII?si=gD0HHhvepxMF_xKB"
+          }
+        },
+        "elements": [],
+        "widgetType": "e-youtube",
+        "version": "0.0"
+      }
+    ],
+    "isInner": false,
+    "version": "0.0"
   }
 ]
