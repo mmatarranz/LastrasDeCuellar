@@ -5,7 +5,7 @@ slug: "resultados-de-las-elecciones-generales-del-29n-en-lastras-de-cuellar"
 type: "post"
 status: "publish"
 date: "2026-11-30T10:27:42"
-modified_gmt: "2026-12-01T08:41:12"
+modified_gmt: "2026-12-30T20:24:50"
 link: "https://www.lastrasdecuellar.net/resultados-de-las-elecciones-generales-del-29n-en-lastras-de-cuellar/"
 featured_media_id: 27126
 builder: "gutenberg/classic"
@@ -16,13 +16,13 @@ excerpt: "El Partido Popular vuelve a imponerse en Lastras de Cuéllar en las el
 
 # Resultados de las elecciones generales del 29N en Lastras de Cuéllar
 
-Lastras de Cuéllar acudió este domingo 29 de noviembre a las urnas con motivo de las **elecciones generales de 2026**. Con el **100 % del escrutinio completado** en la única mesa electoral del municipio, el **Partido Popular (PP)** repite como fuerza más votada al Congreso de los Diputados con el **43,72 %** de los sufragios, seguido del **PSOE (33,02 %)** y **VOX (17,67 %)**.
+Lastras de Cuéllar acudió este domingo 29 de noviembre a las urnas en las **elecciones generales del 29N en Lastras de Cuéllar** (2026). Con el **100 % del escrutinio completado** en la única mesa electoral del municipio, el **Partido Popular (PP)** repite como fuerza más votada al Congreso de los Diputados con el **43,72 %** de los sufragios, seguido del **PSOE (33,02 %)** y **VOX (17,67 %)**.
 
 La jornada dejó además un dato destacado en la participación: votó el **79,62 %** del censo (**215 de los 270 electores**), lo que supone un incremento de **2,43 puntos porcentuales** respecto a las generales de 2023.
 
 ---
 
-## Comparativa 2026 vs. 2023
+## Comparativa de las elecciones generales del 29N en Lastras de Cuéllar (2026 vs. 2023)
 
 El **PP** mantiene prácticamente intacto su peso electoral en el municipio con **94 votos** (43,72 %, apenas +0,09 puntos frente a los 96 votos de 2023). En segunda posición, el **PSOE** obtiene **71 votos** (33,02 %), cinco apoyos menos que hace tres años (−1,52 puntos).
 
@@ -66,3 +66,5 @@ Como dato llamativo, al igual que en 2023, no se registró **ningún voto nulo**
 Todos los datos recogidos en esta entrada corresponden a los **resultados provisionales oficiales al 100 % del escrutinio** (29/11/2026, porcentajes truncados a dos decimales según criterio oficial) y pueden consultarse directamente en la web oficial del Ministerio del Interior:
 
 - **Consultar escrutinio completo de Lastras de Cuéllar (Congreso):** [resultados.29neleccionesgenerales.es/escrutinio/congreso/3764](https://resultados.29neleccionesgenerales.es/escrutinio/congreso/3764)
+
+Consulta también el archivo histórico local en nuestro repaso a [candidaturas y elecciones locales en Lastras de Cuéllar](/candidaturas-elecciones-locales/).

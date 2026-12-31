@@ -5,7 +5,7 @@ slug: "familia-colona-norte-nacimiento-santiestevan-lastras-de-cuellar"
 type: "post"
 status: "publish"
 date: "2026-12-20T20:57:12"
-modified_gmt: "2026-12-21T12:51:49"
+modified_gmt: "2026-12-30T20:17:50"
 link: "https://www.lastrasdecuellar.net/familia-colona-norte-nacimiento-santiestevan-lastras-de-cuellar/"
 featured_media_id: 27185
 builder: "gutenberg/classic"
@@ -30,7 +30,7 @@ Llevaban meses escuchando el mismo pregón por los mercados de Tierra de Campos:
 
 Dejaron atrás Cuéllar, donde ya resonaban las mazas de los canteros levantando muros, y enfilaron hacia el mediodía. Pronto cambiaron las llanuras abiertas del norte por arenales, pinos altos con olor a resina fría y un campo muy silencioso. A mediodía, desde un repecho, Martín señaló hacia poniente: se distinguía el humo fino de unos pastores y, más allá, sobre un cortado del río Cega, el cubo de piedra de una torre vigía, la misma que cuatro siglos después aprovecharían para levantar **[La Serreta](/palacio-bosque-la-serreta/)**.
 
-## El agua del Prado de Abajo
+## El agua del Prado de Abajo en Santiestevan
 
 No se detuvieron en la loma caliza, donde el viento del norte pegaba fuerte y había que cavar hondo para encontrar agua. Siguieron bajando hasta dar con una hondonada verde atravesada por arroyos mansos —los que luego se conocerían como de la Cigüeña y de la Haya— y salpicada de lagunas bajas donde abrevaban las aves. Al pie de una cuesta brotaba un manantial claro.
 
@@ -50,7 +50,7 @@ Cuando en 1112 corrió la noticia de que el viejo conde Pedro Ansúrez, su mujer
 
 La aldea siguió creciendo. En 1247, cuando los enviados del cardenal Gil Torres tasaron las rentas de cada parroquia para la catedral de Segovia, **Santiestevan** ya figuraba como un núcleo consolidado. Tres siglos más tarde, en tiempos de Felipe II, aquel puñado de chozas superaba los doscientos vecinos y encabezaba los papeles oficiales de la zona bajo el nombre de *«Santiesteban y su anejo La Lastra»*.
 
-## Primavera de 1607: la última mudanza
+## Primavera de 1607: la última mudanza desde Santiestevan
 
 ![Última mudanza desde los prados bajos de Santiestevan hacia el cotarro de La Lastra en 1621](https://www.lastrasdecuellar.net/wp-content/uploads/ultima-mudanza-santiestevan-la-lastra-1621.jpg)
 
@@ -67,6 +67,30 @@ Antes de azuzar a los bueyes, el hombre echa una última mirada a la torre de Sa
 El carro toma el camino de tierra cuesta arriba hacia el cotarro. Abajo, en el silencio del Prado de Abajo, solo queda el mismo ruido que oyeron Sancha y Nuño cinco siglos atrás: el chorro fino y frío de la **fuente de San Esteban** cayendo sobre la piedra.
 
 ***Nota documental sobre la veracidad de los datos:** Aunque los nombres de los repobladores del siglo XI (Sancha y Nuño) son una recreación literaria al no conservarse registros parroquiales de esa época, la presencia y el traslado de la familia **De Yagüe – Galindo** están plenamente documentados en los libros sacramentales: ambos apellidos figuran en San Esteban desde la década de 1570, y el matrimonio de **Sebastián de Yagüe** e **Isabel Galindo** protagoniza allí los bautizos de Catalina (1604) y de María (1606, último bautizo de San Esteban, apadrinado por el alcalde Domingo García), para reaparecer en **La Lastra (1616)** bautizando a su hija Juana y dejando descendencia durante más de siglo y medio.*
+
+## Claves históricas de Santiestevan
+
+- **Origen de la repoblación (1094):** familias procedentes del norte, de tierras como Carrión y Saldaña, se asentaron junto al manantial del Prado de Abajo en el marco de la repoblación dirigida por [Pedro Ansúrez](https://es.wikipedia.org/wiki/Pedro_Ans%C3%BArez) dentro de la [Comunidad de Villa y Tierra de Cuéllar](https://es.wikipedia.org/wiki/Comunidad_de_Villa_y_Tierra_de_Cu%C3%A9llar).
+
+- **Referencia documental de 1247:** en el reparto de rentas del obispado de Segovia ordenado por el cardenal Gil Torres, Santiestevan figura ya como parroquia consolidada.
+
+- **Últimos bautizos y traslado:** los libros sacramentales documentan a las familias de San Esteban desde la década de 1570; el último bautizo registrado allí tuvo lugar en 1606 (María de Yagüe Galindo) y en 1616 sus padres ya bautizan en La Lastra.
+
+- **Abandono definitivo:** la humedad de las lagunas y los prados bajos llevó a los vecinos a trasladarse definitivamente al cotarro seco de La Lastra (actual Lastras de Cuéllar) en el primer tercio del siglo XVII.
+
+## Preguntas frecuentes sobre Santiestevan
+
+### ¿Cuándo y cómo se originó el asentamiento de Santiestevan?
+
+Santiestevan nació tras la repoblación medieval de finales del siglo XI (1094) impulsada por Alfonso VI y el conde Pedro Ansúrez en la Tierra de Cuéllar, cuando familias del norte eligieron asentarse junto al manantial de agua fría del Prado de Abajo, en el actual término de Lastras de Cuéllar.
+
+### ¿Por qué abandonaron los vecinos el pueblo de Santiestevan?
+
+Los prados encharcados y la humedad de las lagunas favorecieron las enfermedades y complicaron la habitabilidad. Durante el primer tercio del siglo XVII los vecinos desmontaron sus casas y se trasladaron al cotarro alto y seco de La Lastra.
+
+### ¿Qué prueba documental existe del traslado desde San Esteban a La Lastra?
+
+Los libros sacramentales conservados recogen apellidos en San Esteban desde la década de 1570. El matrimonio formado por Sebastián de Yagüe e Isabel Galindo bautizó allí a Catalina (1604) y a María (1606, último bautizo de San Esteban), y diez años después, en 1616, aparece ya en La Lastra bautizando a su hija Juana.
 
 ---
 

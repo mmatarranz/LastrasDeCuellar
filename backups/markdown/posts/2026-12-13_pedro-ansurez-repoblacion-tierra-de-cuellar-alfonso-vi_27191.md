@@ -5,11 +5,11 @@ slug: "pedro-ansurez-repoblacion-tierra-de-cuellar-alfonso-vi"
 type: "post"
 status: "publish"
 date: "2026-12-13T10:17:05"
-modified_gmt: "2026-12-17T18:20:38"
+modified_gmt: "2026-12-30T20:25:57"
 link: "https://www.lastrasdecuellar.net/pedro-ansurez-repoblacion-tierra-de-cuellar-alfonso-vi/"
 featured_media_id: 27216
 builder: "gutenberg/classic"
-categories: ["Actualidad", "Historia", "Historia, Oficios & Patrimonio", "Reportajes Especiales"]
+categories: ["Historia", "Actualidad", "Historia, Oficios & Patrimonio", "Reportajes Especiales"]
 tags: ["Alfonso VI", "historia", "Lastras de Cuéllar", "Pedro Ansúrez", "repoblación", "Rio Cega", "Sexmo de Hontalbilla", "Tierra de Cuéllar"]
 excerpt: "El conde Pedro Ansúrez fue clave en la repoblación de Cuéllar y los pueblos de la Tierra de Pinares y el Sexmo de Hontalbilla a finales del siglo XI."
 ---
@@ -22,12 +22,12 @@ En Valladolid lo tienen muy presente, con su estatua de bronce en mitad de la Pl
 
 A diferencia de otros nobles de su tiempo, Pedro Ansúrez no pasó a la posteridad por grandes gestas militares ni protagonizó cantares. Su papel fue más discreto, aunque mucho más duradero: organizar la administración de una tierra despoblada, atraer familias del norte y levantar concejos estables donde apenas había pinares, arenales y frontera abierta.
 
-![100 1 Valladolid Conde Ansurez 1606 Ayto de Valladolid](https://www.lastrasdecuellar.net/wp-content/uploads/100-1-Valladolid-Conde-Ansurez-1606-Ayto-de-Valladolid.jpg)
+![Retrato histórico del conde Pedro Ansúrez (1606), Ayuntamiento de Valladolid](https://www.lastrasdecuellar.net/wp-content/uploads/100-1-Valladolid-Conde-Ansurez-1606-Ayto-de-Valladolid.jpg)
 
-*Retrato idealizado del conde Ansúrez por [Pedro Díaz Minaya](https://es.wikipedia.org/wiki/Pedro_D%C3%ADaz_Minaya?action=edit&redlink=1), 1608.
+*Retrato idealizado del conde Ansúrez por Pedro Díaz Minaya, 1608.
 Sala de Recepciones del Ayuntamiento de Valladolid.*
 
-## El hombre de confianza de Alfonso VI
+## Pedro Ansúrez, el hombre de confianza de Alfonso VI
 
 Nacido hacia 1037 en el seno de los Beni Gómez, señores de Carrión y Saldaña, Ansúrez se crio junto a Alfonso VI. Su lealtad quedó probada en los momentos difíciles. Cuando Sancho II derrotó a su hermano Alfonso en 1072 y lo empujó al destierro en la taifa musulmana de Toledo, Ansúrez lo acompañó en el exilio. Aquella etapa cimentó una relación de confianza que se mantuvo hasta la muerte del monarca.
 
@@ -67,6 +67,30 @@ Pedro Ansúrez falleció en 1118. Aunque ninguna calle de nuestros pueblos lleve
 
 De todas las aldeas que surgieron entonces en nuestro término, solo una llegó en pie hasta hoy. En la [segunda entrega](/origen-lastras-de-cuellar-santiestevan-salcedon-serreta-escobar/) repasaremos qué ocurrió con **Salcedón, La Serreta, Santiestevan y El Escobar**, y por qué acabaron desapareciendo hasta dejar sola a **La Lastra**.
 
+## Claves de Pedro Ansúrez en la Tierra de Cuéllar
+
+- **Origen y lealtad:** nacido hacia 1037 en la familia de los Beni Gómez, señores de Carrión y Saldaña, Pedro Ansúrez fue hombre de confianza de Alfonso VI.
+
+- **Repoblación de Cuéllar (c. 1093–1094):** tras la conquista de Toledo en mayo de 1085, el conde organizó la tenencia y repoblación de Cuéllar y su alfoz hasta las riberas del río Cega.
+
+- **Vínculo documental en 1112:** junto a su esposa doña Eylo y el concejo de Cuéllar firmó una donación monástica en la comarca ya bajo el reinado de doña Urraca.
+
+- **Red de aldeas en el Sexmo de Hontalbilla:** los colonos llegados del norte formaron pequeños núcleos junto a arroyos y manantiales, origen de Salcedón (Sacedón), La Serreta, Santiestevan y La Lastra (citada en 1210).
+
+## Preguntas frecuentes sobre Pedro Ansúrez y Cuéllar
+
+### ¿Quién fue el conde Pedro Ansúrez?
+
+Nacido hacia 1037 en la familia de los Beni Gómez, señores de Carrión y Saldaña, Pedro Ansúrez fue uno de los colaboradores más cercanos del rey Alfonso VI. Además de impulsar Valladolid desde la década de 1070, organizó la repoblación de Cuéllar y las tierras del valle del Cega.
+
+### ¿Cuándo se produjo la repoblación de Cuéllar y la Tierra de Pinares?
+
+Tras la toma de Toledo en mayo de 1085, la frontera bajó al Tajo y fue necesario poblar la zona entre el Duero y Guadarrama. Según Balbino Velasco Bayón, hacia 1093 o 1094 Cuéllar funcionaba ya como plaza organizada bajo la tenencia de Pedro Ansúrez.
+
+### ¿Qué relación tuvo Pedro Ansúrez con el origen de Lastras de Cuéllar?
+
+La red de aldeas que surgió al abrigo de aquella repoblación en el Sexmo de Hontalbilla dio lugar a Salcedón (Sacedón), La Serreta, Santiestevan y La Lastra, documentada en 1210. De todos aquellos núcleos del actual término de Lastras de Cuéllar, solo La Lastra llegó habitada hasta hoy.
+
 ---
 
 ### Fuentes consultadas
@@ -84,3 +108,5 @@ De todas las aldeas que surgieron entonces en nuestro término, solo una llegó 
 - Archivo local: [El Palacio y Bosque de la Serreta](/palacio-bosque-la-serreta/) y [La Virgen de Salcedón](/la-virgen-de-salcedon/).
 
 - Wikipedia. [El Conde Pedro Ansúrez](https://es.wikipedia.org/wiki/Pedro_Ansúrez)
+
+*Nota de transparencia: el retrato del conde Pedro Ansúrez (1608, Ayuntamiento de Valladolid) reproduce una obra histórica conservada. La escena de los repobladores en los pinares del río Cega y el mapa histórico de la Tierra de Cuéllar son recreaciones ilustrativas generadas con inteligencia artificial con fines divulgativos.*

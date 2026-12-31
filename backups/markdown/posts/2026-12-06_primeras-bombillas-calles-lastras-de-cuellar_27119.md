@@ -5,11 +5,11 @@ slug: "primeras-bombillas-calles-lastras-de-cuellar"
 type: "post"
 status: "publish"
 date: "2026-12-06T17:57:17"
-modified_gmt: "2026-12-15T11:00:28"
+modified_gmt: "2026-12-30T20:28:31"
 link: "https://www.lastrasdecuellar.net/primeras-bombillas-calles-lastras-de-cuellar/"
 featured_media_id: 27204
 builder: "gutenberg/classic"
-categories: ["Actualidad", "Historia", "Historia, Oficios & Patrimonio"]
+categories: ["Historia", "Actualidad", "Historia, Oficios & Patrimonio"]
 tags: ["alumbrado público", "fabricas de luz"]
 excerpt: "Historia de la luz eléctrica en Lastras de Cuéllar y el río Cega (Segovia): casas en 1910, alumbrado de 1923, tarifas de 1934 y fluorescentes de 1958."
 ---
@@ -18,9 +18,9 @@ excerpt: "Historia de la luz eléctrica en Lastras de Cuéllar y el río Cega (S
 
 Durante siglos, al caer la noche, las calles de Lastras de Cuéllar se quedaban en una oscuridad casi absoluta. El vecindario se recogía con el anochecer y quien tenía que salir a deshoras lo hacía guiándose por la luna o con un candil de carburo o de aceite en la mano. La iluminación pública en los pueblos castellanos de principios del siglo XX era un servicio testimonial: cuatro o cinco faroles de petróleo colgados en las esquinas principales que el sereno o el alguacil encendía y apagaba a mano, sujetos al viento y a la escasez de combustible.
 
-La llegada de la electricidad a las vías públicas cambió por completo la vida del pueblo, pero no fue un proceso inmediato ni fruto de un solo día. Llevó casi cuatro décadas de expedientes municipales, subastas vecinales, averías constantes y adaptaciones técnicas que hoy se conservan con todo detalle en el archivo del Ayuntamiento.
+La luz eléctrica en Lastras de Cuéllar transformó la vida nocturna del pueblo, aunque no fue un proceso inmediato ni fruto de un solo día. Llevó casi cuatro décadas de expedientes municipales, subastas vecinales, averías constantes y adaptaciones técnicas que hoy se conservan con todo detalle en el archivo del Ayuntamiento.
 
-## Lastras en el mapa de la electrificación de Segovia y España
+## La luz eléctrica en Lastras de Cuéllar y la electrificación de Segovia
 
 Para entender el ritmo al que Lastras iluminó sus esquinas conviene mirar qué pasaba alrededor:
 
@@ -36,7 +36,7 @@ La electrificación de Lastras siguió el patrón habitual de la España rural: 
 
 Con el rigor que exigen las fuentes, conviene aclarar que no se conserva en el archivo ningún acta ni recibo que registre el día exacto o el nombre de la primera vivienda lastreña que encendió una bombilla. Sin embargo, los boletines oficiales y padrones comerciales sí permiten acotar la llegada de la corriente eléctrica al pueblo **entre 1910 y 1911–1912**:
 
-- **Los primeros proyectos (1908–1909):** En noviembre de 1908 (*Boletín Oficial de la Provincia de Segovia*, n.º 134), el vecino de Cantalejo Agustín de Frías y Pérez solicitó electrificar el Molino de Arriba para distribuir energía a Cantalejo, Cabezuela y Lastras de Cuéllar. Apenas dos meses después, en enero de 1909 (*BOP de Segovia*, n.º 5), **Francisco de Frutos** (Fuentepelayo) tramitó la solicitud de la fábrica de electricidad del **Molino del Ladrón**, un proyecto mucho más concreto que ya detallaba la línea aérea trifásica de alta tensión a **3.000 voltios** directa a Lastras (con derivación hacia Hontalbilla), transformadores de **3.000 a 120 voltios** y una red urbana de hilos de cobre sobre aisladores de porcelana en postes y palomillas.
+- **Los primeros proyectos (1908–1909):** En noviembre de 1908 (*Boletín Oficial de la Provincia de Segovia*, n.º 134), el vecino de Cantalejo Agustín de Frías y Pérez solicitó electrificar el Molino de Arriba para distribuir energía a Cantalejo, Cabezuela y Lastras de Cuéllar. Apenas dos meses después, en enero de 1909 (*BOP de Segovia*, n.º 5), **Francisco de Frutos** (Fuentepelayo) tramitó la solicitud de la fábrica de electricidad del **[Molino del Ladrón](/el-futuro-del-rio-cega-en-lastras-radiografia-del-proceso-de-extincion-del-salto-de-garrido-el-ladron/)**, un proyecto mucho más concreto que ya detallaba la línea aérea trifásica de alta tensión a **3.000 voltios** directa a Lastras (con derivación hacia Hontalbilla), transformadores de **3.000 a 120 voltios** y una red urbana de hilos de cobre sobre aisladores de porcelana en postes y palomillas.
 
 - **La autorización y el plazo de obra (1910–1911):** El **25 de abril de 1910**, la *Gaceta de Madrid* (n.º 115) publicó la concesión oficial del Ministerio de Fomento para el Molino del Ladrón, imponiendo la obligación de iniciar los trabajos en el plazo de un mes y **dejar las obras terminadas en un máximo de un año** (es decir, entre 1910 y la primavera de 1911).
 
@@ -125,7 +125,7 @@ Se instalaron 57 puntos de luz completos distribuidos por todo el casco urbano. 
 
 - Dos tubos Philips TIC de 20 vatios (114 tubos en total en el pueblo), equipados con sus correspondientes parejas de cebadores, estabilizadores y portalámparas estancos.
 
-![plano puntos deluz 1958](https://www.lastrasdecuellar.net/wp-content/uploads/plano-puntos-deluz-1958-1024x795.png)
+![Plano municipal de los puntos de luz eléctrica en Lastras de Cuéllar en 1958](https://www.lastrasdecuellar.net/wp-content/uploads/plano-puntos-deluz-1958-1024x795.png)
 
 *Plano puntos de luz proyecto 1958*
 
@@ -143,7 +143,7 @@ A partir de 1908 comenzó la reconversión:
 
 - **El Molino de Arriba y El Ladrón (1908–1910):** Agustín Frías solicitó en 1908 turbinar el Molino de Arriba. Casi en paralelo, en 1909, Francisco de Frutos tramitó el cambio de uso del Molino del Ladrón, consiguiendo en abril de 1910 la concesión para aprovechar 2.000 litros de agua por segundo con siete metros de salto. Con esa energía empezó a alimentar a Lastras y a pueblos vecinos como Hontalbilla, Navalmanzano y Turégano.
 
-- **La presa de la Ibienza y el proyecto de 1915:** En los años veinte se produjo una dura disputa administrativa entre los dueños del Molino del Cura y Matías de Frutos por el aprovechamiento del mismo tramo de río. La concesión se resolvió en enero de 1922 a favor de Matías de Frutos sobre la base del proyecto redactado en 1915 por el ingeniero Julio Gutiérrez. El proyecto autorizaba una central en el Bodón de la Ibienza con un caudal de 1.100 litros por segundo y un salto de 8 metros. La cota de coronación de la presa se fijó de manera muy curiosa en los planos: debía quedar a exactamente 1,26 metros por debajo de una cruz grabada a pico en la roca de la margen izquierda del río.
+- **La presa de la Ibienza y el proyecto de 1915:** En los años veinte se produjo una dura disputa administrativa entre los dueños del Molino del Cura y Matías de Frutos por el aprovechamiento del mismo tramo de río. La concesión se resolvió en enero de 1922 a favor de Matías de Frutos sobre la base del proyecto redactado en 1915 por el ingeniero Julio Gutiérrez. El proyecto autorizaba una central en el [Bodón de la Ibienza](/bodon-de-la-ibienza/) con un caudal de 1.100 litros por segundo y un salto de 8 metros. La cota de coronación de la presa se fijó de manera muy curiosa en los planos: debía quedar a exactamente 1,26 metros por debajo de una cruz grabada a pico en la roca de la margen izquierda del río.
 
 - **La Fábrica de Electricidad Lastras de Cuéllar:** En 1925 se tendió la línea de interconexión entre la central de la Ibienza y la de El Ladrón. Esta infraestructura conjunta dio origen a la sociedad *Fábrica de Electricidad Lastras de Cuéllar*, que en los años treinta se convirtió en un auténtico nodo de distribución comarcal del que se abastecían Adrados, Perosillo, Olombrada, Frumales, San Martín y Mudrián, Pinarejos y Cozuelos de Fuentidueña.
 
@@ -152,6 +152,38 @@ A partir de 1908 comenzó la reconversión:
 - **La gran presa de 1967:** Ya en los años cincuenta y sesenta, el ingeniero de Caminos Carlos Alarcón Sanz proyectó la unificación definitiva de los saltos. La obra, ejecutada por Juan de Frutos con un presupuesto de más de 5,8 millones de pesetas, culminó en 1967 con la inauguración de la actual presa de la Ibienza: una mole de hormigón con 22 metros de desnivel bruto, 4.000 litros por segundo de derivación y 840 caballos de potencia en eje de turbina que aún hoy domina el paisaje del Cega.
 
 De aquel murmullo constante de agua cayendo sobre los álabes de las turbinas nació la chispa que, paso a paso y legajo a legajo, acabó encendiendo cada rincón de Lastras de Cuéllar.
+
+## Claves cronológicas de la luz eléctrica en Lastras de Cuéllar
+
+- **1910:** la luz eléctrica en Lastras de Cuéllar llega primero a casas particulares, comercios, tabernas y talleres, más de una década antes del alumbrado público municipal.
+
+- **Noviembre de 1923:** el alcalde Plácido Berzal publica el primer pliego oficial para sustituir los faroles de petróleo por alumbrado eléctrico público.
+
+- **1934:** nueva subasta municipal con 70 bombillas en las calles y publicación de tarifas de la Fábrica de Electricidad «Ladrón» en *El Adelantado de Segovia*.
+
+- **1951:** actualización del contrato municipal tras la posguerra, incorporando el reloj consistorial y las fuentes públicas.
+
+- **1958:** el Ayuntamiento redacta un proyecto integral para sustituir las bombillas incandescentes por tubos fluorescentes.
+
+## Preguntas frecuentes sobre la luz eléctrica en Lastras de Cuéllar
+
+### ¿Cuándo llegó la luz eléctrica a Lastras de Cuéllar?
+
+La luz eléctrica en Lastras de Cuéllar llegó primero a las casas particulares, comercios, tabernas y talleres a partir de 1910. El alumbrado público municipal se tramitó más de una década después, con el primer pliego oficial de noviembre de 1923.
+
+### ¿Cuántas bombillas tenía el alumbrado público en 1934?
+
+En la subasta pública convocada el 31 de marzo de 1934, al cumplirse los diez años del primer contrato, el servicio municipal de alumbrado público alcanzó las 70 bombillas repartidas por las calles del pueblo.
+
+### ¿De dónde procedía la electricidad de Lastras de Cuéllar?
+
+La energía procedía de antiguas presas y molinos del río Cega reconvertidos en pequeñas fábricas de luz desde 1908, como la del Molino del Ladrón, y de proyectos hidroeléctricos como la concesión del Bodón de la Ibienza.
+
+### ¿Por qué se instalaron tubos fluorescentes en 1958?
+
+A finales de los años cincuenta, las caídas de tensión en las líneas rurales de 110 o 127 voltios dejaban las bombillas de filamento con un resplandor débil. En 1958 el Ayuntamiento proyectó sustituirlas por tubos fluorescentes para mejorar la iluminación nocturna.
+
+Amplía este recorrido en nuestros reportajes sobre el paso [de la harina a las fábricas de luz del río Cega](/de-la-harina-a-las-fabricas-de-luz/) y [la construcción del Ayuntamiento de Lastras de Cuéllar (1910)](/la-construccion-del-ayuntamiento/).
 
 ---
 
@@ -175,7 +207,7 @@ De aquel murmullo constante de agua cayendo sobre los álabes de las turbinas na
 
 - *Gaceta de Madrid* (n.º 115, 25 de abril de 1910 — concesión oficial del salto del Molino del Ladrón y plazo de ejecución).
 
-- *El Adelantado de Segovia* (Año XXXIV, n.º 9.409, 23 de febrero de 1934, pág. 3 — Tarifas oficiales de la Fábrica de Electricidad «Ladrón», otras centrales segovianas y precios de consumo).
+- *[El Adelantado de Segovia](https://prensahistorica.mcu.es/)* (Año XXXIV, n.º 9.409, 23 de febrero de 1934, pág. 3 — Tarifas oficiales de la Fábrica de Electricidad «Ladrón», otras centrales segovianas y precios de consumo).
 
 **Fondo Histórico y Documental de Obras Hidráulicas:**
 

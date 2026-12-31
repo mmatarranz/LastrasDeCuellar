@@ -1,6 +1,6 @@
 # 📚 Archivo Maestro de Contenidos en Markdown — Lastras de Cuéllar
 
-- **Última sincronización**: `2026-12-30 11:04:41 UTC`
+- **Última sincronización**: `2026-12-31 11:25:21 UTC`
 - **Total de Páginas respaldadas**: **32**
 - **Total de Entradas (Posts) respaldadas**: **575**
 
@@ -25,7 +25,7 @@
 | `26397` | La Huella Resinera y Oficios Tradicionales \| Lastras de Cuéllar | `publish` | `2026-12-26T19:54` | [la-huella-resinera_26397.md](pages/la-huella-resinera_26397.md) | [JSON](elementor_json/page_26397_la-huella-resinera.json) |
 | `11397` | Lagunas de Lastras de Cuéllar | `publish` | `2026-12-01T09:11` | [lagunas-de-lastras-de-cuellar_11397.md](pages/lagunas-de-lastras-de-cuellar_11397.md) | [JSON](elementor_json/page_11397_lagunas-de-lastras-de-cuellar.json) |
 | `26169` | Lastras de Cuéllar \| Actualidad, Historia y Patrimonio | `draft` | `2026-12-26T17:20` | [inicio_26169.md](pages/inicio_26169.md) | [JSON](elementor_json/page_26169_inicio.json) |
-| `27262` | Lastras de Cuéllar \| Actualidad, Historia y Patrimonio | `publish` | `2026-12-26T16:33` | [inicio-2026_27262.md](pages/inicio-2026_27262.md) | [JSON](elementor_json/page_27262_inicio-2026.json) |
+| `27262` | Lastras de Cuéllar \| Actualidad, Historia y Patrimonio | `publish` | `2026-12-31T11:05` | [inicio-2026_27262.md](pages/inicio-2026_27262.md) | [JSON](elementor_json/page_27262_inicio-2026.json) |
 | `11511` | Lastras potable ya | `publish` | `2026-12-01T09:37` | [lastras-potable-ya_11511.md](pages/lastras-potable-ya_11511.md) | [JSON](elementor_json/page_11511_lastras-potable-ya.json) |
 | `392` | Lastras y su entorno, naturaleza en estado puro | `publish` | `2026-12-26T20:03` | [lastras-de-cuellar-y-su-entorno_392.md](pages/lastras-de-cuellar-y-su-entorno_392.md) | [JSON](elementor_json/page_392_lastras-de-cuellar-y-su-entorno.json) |
 | `12821` | Literatura | `publish` | `2026-11-04T20:30` | [literatura_12821.md](pages/literatura_12821.md) | [JSON](elementor_json/page_12821_literatura.json) |
@@ -39,7 +39,7 @@
 | `15218` | Reportajes especiales | `publish` | `2026-12-26T20:03` | [reportajes-especiales_15218.md](pages/reportajes-especiales_15218.md) | [JSON](elementor_json/page_15218_reportajes-especiales.json) |
 | `21644` | Reportajes Históricos de Lastras de Cuéllar \| Archivo y Memoria | `publish` | `2026-11-09T18:02` | [reportajes-historicos-de-lastras-de-cuellar_21644.md](pages/reportajes-historicos-de-lastras-de-cuellar_21644.md) | [JSON](elementor_json/page_21644_reportajes-historicos-de-lastras-de-cuellar.json) |
 | `21678` | Reportajes sobre Naturaleza en Lastras de Cuéllar \| Río Cega y Pinares | `publish` | `2026-12-01T09:35` | [naturaleza_21678.md](pages/naturaleza_21678.md) | [JSON](elementor_json/page_21678_naturaleza.json) |
-| `21734` | Videos de Lastras de Cuéllar | `publish` | `2026-11-09T18:02` | [videos_21734.md](pages/videos_21734.md) | [JSON](elementor_json/page_21734_videos.json) |
+| `21734` | Videos de Lastras de Cuéllar | `publish` | `2026-12-30T16:57` | [videos_21734.md](pages/videos_21734.md) | [JSON](elementor_json/page_21734_videos.json) |
 
 ## 📰 Entradas del Blog (`backups/markdown/posts/`)
 

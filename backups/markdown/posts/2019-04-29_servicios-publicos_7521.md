@@ -5,7 +5,7 @@ slug: "servicios-publicos"
 type: "post"
 status: "publish"
 date: "2019-04-29T16:52:24"
-modified_gmt: "2026-12-23T16:48:39"
+modified_gmt: "2026-12-30T20:25:45"
 link: "https://www.lastrasdecuellar.net/servicios-publicos/"
 featured_media_id: 15775
 builder: "gutenberg/classic"
@@ -89,6 +89,8 @@ Las cofradías y devociones eran instituciones básicas de la vida social del pu
 Por último, hay que mencionar a otra institución olvidada, *“la pobrería”*. Lastras no contaba con un hospital para *pobres transeúntes o camineros*, cuya presencia era habitual, por lo que un vecino era el encargado de proporcionarles cuidado para que pudieran seguir su camino. El Concejo sacaba a subasta regularmente esta función, que se llamaba *“la pobrería”.* El vecino que estaba dispuesto a hacer este trabajo por el menor dinero se responsabilizaba de ello. En 1809, por ejemplo, la pobrería se ajustó en tres reales de vellón, por lo que debemos imaginar que los cuidados a estos pobres no serían muy grandes. Quizás un pajar para dormir y un trozo de pan en el mejor de los casos. No sabemos cuándo desapareció esta función pero hay constancia de su funcionamiento hasta bien entrado el siglo XIX.
 
 [Reglamento Sociedad de Socorros Mutuos](https://www.lastrasdecuellar.net/wp-content/uploads/Reglamento-Sociedad-de-Socorros-Mutuos.pdf)[Descarga](https://www.lastrasdecuellar.net/wp-content/uploads/Reglamento-Sociedad-de-Socorros-Mutuos.pdf)
+
+Amplía esta historia en nuestro reportaje completo sobre [médicos, botica y sanidad en Lastras de Cuéllar](/medicos-botica-sanidad-lastras-de-cuellar/).
 
 ---
 

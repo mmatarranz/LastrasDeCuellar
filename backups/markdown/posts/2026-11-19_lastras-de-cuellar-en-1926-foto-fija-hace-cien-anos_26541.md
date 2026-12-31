@@ -5,18 +5,18 @@ slug: "lastras-de-cuellar-en-1926-foto-fija-hace-cien-anos"
 type: "post"
 status: "publish"
 date: "2026-11-19T10:22:08"
-modified_gmt: "2026-12-15T11:01:05"
+modified_gmt: "2026-12-30T20:28:10"
 link: "https://www.lastrasdecuellar.net/lastras-de-cuellar-en-1926-foto-fija-hace-cien-anos/"
 featured_media_id: 26956
 builder: "gutenberg/classic"
-categories: ["Actualidad", "Historia", "Historia, Oficios & Patrimonio", "Personajes", "reportajes"]
+categories: ["Historia", "Actualidad", "Historia, Oficios & Patrimonio", "Personajes", "reportajes"]
 tags: ["historia de lastras de cuellar", "personajes"]
 excerpt: "Llegado este mes de noviembre, echamos la vista atrás un siglo exacto para asomarnos a aquel Lastras de Cuéllar de 1926, un pueblo que contaba por"
 ---
 
 # Lastras de Cuéllar hace cien años, tiendas y oficios del pueblo en 1926
 
-Llegado este mes de noviembre, echamos la vista atrás un siglo exacto para asomarnos a aquel Lastras de Cuéllar de 1926, un pueblo que contaba por entonces con 1.208 vecinos. A través del cuaderno de la Matrícula de Contribución Industrial, el Censo Electoral y la documentación municipal de la época, es posible reconstruir el mapa cotidiano de nuestras calles y saber qué familias levantaban la persiana de cada comercio, fragua o taberna.
+Llegado este mes de noviembre, echamos la vista atrás un siglo exacto para asomarnos a aquel Lastras de Cuéllar en 1926, un pueblo que contaba por entonces con 1.208 vecinos. A través del cuaderno de la Matrícula de Contribución Industrial, el Censo Electoral y la documentación municipal de la época, es posible reconstruir el mapa cotidiano de nuestras calles y saber qué familias levantaban la persiana de cada comercio, fragua o taberna.
 
 La clave de este viaje en el tiempo reside en los Libros de Matrícula de Contribución Industrial y Comercio, impresos en Cuéllar por Mauro Lozano. Año tras año, el Consistorio anotaba en ellos a cada artesano, comerciante, molinero o industrial para la exacción del tributo correspondiente, dejándonos sin pretenderlo una radiografía viva y detallada de quién era quién en el Lastras de hace cien años.
 
@@ -86,9 +86,9 @@ La clave de este viaje en el tiempo reside en los Libros de Matrícula de Contri
 
  Más de ocho de cada diez votantes trabajaban en el campo como jornaleros o labradores. Un dato curioso es que, aunque ya funcionaban en Lastras dos fábricas de aguarrás y resina, en el censo de 1925 todavía no se apuntaba a nadie con la palabra «resinero»: a quienes trabajaban la campaña del pinar se les anotaba como jornaleros o labradores, y no fue hasta los censos de 1945 a 1969 cuando empezó a escribirse «resinero» como oficio propio (llegando a 65 en el censo de 1955).
 
-![Recreación Plaza Mayor Lastras de Cuéllar 1926 con IA](https://www.lastrasdecuellar.net/wp-content/uploads/recreacion-plaza-mayor-lastras-de-cuellar-IA-1024x572.jpeg)
+![Recreación ilustrativa con IA de la Plaza Mayor de Lastras de Cuéllar en 1926](https://www.lastrasdecuellar.net/wp-content/uploads/recreacion-plaza-mayor-lastras-de-cuellar-IA-1024x572.jpeg)
 
-##  Las obras del Ayuntamiento en abril de 1926 y otras noticias de aquel año
+##  Las obras del Ayuntamiento en Lastras de Cuéllar en 1926 y otras noticias
 
  En 1926 también tuvieron lugar las obras que terminaron por fin el edificio del Ayuntamiento en la Plaza Mayor:
 
@@ -100,11 +100,21 @@ La clave de este viaje en el tiempo reside en los Libros de Matrícula de Contri
 
  Si conoces más detalles o fotografías familiares de aquellas tiendas, de las tabernas o de tus abuelos y bisabuelos en los años veinte, escríbenos en los comentarios para seguir completando entre todos el archivo del pueblo.
 
+### Lecturas y fuentes relacionadas
+
+- [Oficios tradicionales y pequeña industria en Lastras de Cuéllar (1523–2025)](/oficios-tradicionales-industria-lastras-de-cuellar/)
+
+- [Médicos, botica y sanidad en Lastras de Cuéllar](/medicos-botica-sanidad-lastras-de-cuellar/)
+
+- [La llegada de la luz eléctrica a Lastras de Cuéllar](/primeras-bombillas-calles-lastras-de-cuellar/)
+
+- Prensa histórica de 1926 consultable en la [Biblioteca Virtual de Prensa Histórica (MCU)](https://prensahistorica.mcu.es/).
+
 ---
 
 ### Ficha documental y contexto en la provincia de Segovia
 
 - **Ámbito geográfico y comarcal:** Lastras de Cuéllar, Cuéllar, Aguilafuente, Hontalbilla (cuenca del río Cega, Tierra de Pinares, provincia de Segovia, Comunidad de Villa y Tierra de Cuéllar).
 - **Marco cronológico:** Desde 1911 hasta 1969 (referencias documentadas: 1911, 1923, 1924, 1925, 1926, 1927).
-- **Aspectos principales abordados:** Las tiendas de ultramarinos, las carnicerías y el pescado, El Café Económico, las tabernas y los médicos, Fábricas de aguarrás, tejares, losetas y molinos en el Cega, Otros oficios y vecinos según el Censo de 1925 y los anuarios, Las obras del Ayuntamiento en abril de 1926 y otras noticias de aquel año.
-- **Síntesis documental:** Llegado este mes de noviembre, echamos la vista atrás un siglo exacto para asomarnos a aquel Lastras de Cuéllar de 1926, un pueblo que contaba por entonces con 1.208 vecinos. A través del cuaderno de la Matrícula de Contribución Industrial, el Censo…
+- **Aspectos principales abordados:** Las tiendas de ultramarinos, las carnicerías y el pescado, El Café Económico, las tabernas y los médicos, Fábricas de aguarrás, tejares, losetas y molinos en el Cega, Otros oficios y vecinos según el Censo de 1925 y los anuarios, Las obras del Ayuntamiento en Lastras de Cuéllar en 1926 y otras noticias.
+- **Síntesis documental:** Llegado este mes de noviembre, echamos la vista atrás un siglo exacto para asomarnos a aquel Lastras de Cuéllar en 1926, un pueblo que contaba por entonces con 1.208 vecinos. A través del cuaderno de la Matrícula de Contribución Industrial, el Censo…
