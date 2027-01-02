@@ -5,7 +5,7 @@ slug: "segovia-independiente"
 type: "post"
 status: "publish"
 date: "2021-02-15T16:21:47"
-modified_gmt: "2026-11-21T13:38:45"
+modified_gmt: "2027-01-01T18:54:52"
 link: "https://www.lastrasdecuellar.net/segovia-independiente/"
 featured_media_id: 12724
 builder: "gutenberg/classic"
@@ -24,16 +24,20 @@ Nos encontramos a finales de los años 70 y principios de los 80 y en España se
 
 !
 
-    Para conseguir esta vía autonómica uniprovincial debían seguir el artículo 142 de la Constitución y conseguir más de la mitad del censo de la provincia y 2/3 partes de los municipios segovianos
+    Para conseguir esta vía autonómica uniprovincial debían seguir el artículo 143.2 de la Constitución y conseguir más de la mitad del censo de la provincia y 2/3 partes de los municipios segovianos
 
     No lo tenían difícil, gobernaba la UCD y en Segovia este partido propugnaba esta vía autonómica uniprovincial. 
 
 Los 210 ayuntamientos de la provincia estaban repartidos de la siguiente forma
 
 - 168 UCD
+
 - 24 Independientes
+
 - 13 PSOE
+
 - 4 Partido Ruralista
+
 - 1 AP
 
      Pero para sorpresa de todos, Segovia capital, con su alcalde al frente, José Antonio Lopez Arranz, aún siendo de UCD, votó en contra de la uniprovincialidad. Los votos de la capital suponían un 30 % del censo total y otras poblaciones, pocas en cuanto a cantidad, pero importantes en cuanto a población siguieron esta misma vía.  Un gran, y grave golpe para los uniprovincialistas….
@@ -67,8 +71,11 @@ En esta tesitura, en Lastras se decidió hacer una mesa redonda para debatir est
 ### Más información
 
 - Segovia fue hacia la uniprovincialidad en legítima defensa. [Eladelantado.com](http://Segovia fue hacia la uniprovincialidad en legítima defensa)
+
 - Cuando Segovia quiso ser independiente. [Recuerdosdepandora.com](https://recuerdosdepandora.com/historia/cuando-segovia-quiso-ser-independiente/)
+
 - Cuéllar y el magnetófono estropeado que evitó una Segovia independiente de Castilla. [Elindependiente.com](https://www.elindependiente.com/politica/2019/12/28/cuellar-y-el-magnetofono-estropeado-que-evito-una-segovia-independiente-de-castilla/)
+
 - Segovia se decide por la autonomía uniprovincial. [Elpais.com](https://elpais.com/diario/1981/10/08/espana/371343605_850215.html)
 
 ---
@@ -76,6 +83,9 @@ En esta tesitura, en Lastras se decidió hacer una mesa redonda para debatir est
 ### Ficha documental y contexto en la provincia de Segovia
 
 - **Ámbito geográfico y comarcal:** Lastras de Cuéllar, Cuéllar, Cantalejo, Navalmanzano, Coca (Tierra de Pinares, provincia de Segovia, Comunidad de Villa y Tierra de Cuéllar).
+
 - **Marco cronológico:** Desde 1833 hasta 1981 (referencias documentadas: 1833, 1981).
+
 - **Aspectos principales abordados:** Más información.
+
 - **Síntesis documental:** La aventura uniprovincial en Lastras de CuéllarSegovia estuvo a un solo voto de convertirse en Comunidad Autónoma.
